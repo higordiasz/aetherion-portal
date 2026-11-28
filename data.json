@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V616",
-  "cena": 824,
-  "proxima": 825,
+  "checkpoint": "V617",
+  "cena": 825,
+  "proxima": 826,
   "dia": 96,
-  "periodo": "Manha",
+  "periodo": "Fim da manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -1924,7 +1924,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas, quarto principal",
+  "local": "Luméria — Casa das Violetas",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2072,7 +2072,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Manhã96: casal acordado no quarto, momento afetuoso; Serenya perguntou sobre trabalho de ontem.",
+      "texto": "Fim da manhã96: café em casa concluído, Serenya seguiu ao Santuário, Ashborn livre para próxima ação.",
       "atual": true
     },
     {
@@ -2158,5 +2158,5 @@
     "C817: prova e identificação de ovelha entregues a Garran; marca reconhecida, contrato Vale Baixo quitado. Égide dissipou-se sem refluxo.",
     "C821: Princípio da Dissipação Seletiva de Impactos I, distinguir redirecionamento/armazenamento/dissipação e isolar sustentação na saturação. Teórico, sem bônus ou magia."
   ],
-  "retomada": "Dia96 manhã, quarto principal Casa das Violetas. Ashborn e Serenya acordados, abraçados, beijo recíproco e momento afetuoso. Serenya perguntou como foi o dia anterior e se resolveu o trabalho; resposta cabe ao jogador. HP120 MP85 PE5/50 XP405/1100 total6055 ouro39 nível12 DEF18 RD7, 1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites completas após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Lyra/Theron última presença Santuário. Nenhum café tomado, nenhuma nova noite ou alteração de recursos."
+  "retomada": "Dia96 fim da manhã, Casa das Violetas, Ashborn terminou café com Serenya, que se despediu e foi ao Santuário. Ela conhece relato geral da missão Vale Baixo, vitória sem ferimentos, Égide e Convergência II experimentais e estudo Vigília de Ferro. HP120 MP85 PE5/50 XP405/1100 total6055 ouro39 nível12 DEF18 RD7, 1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites completas após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Serenya no Santuário em atividades rotineiras; Lyra/Theron última presença Santuário. Próxima ação livre."
 }
