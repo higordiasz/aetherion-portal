@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V620",
-  "cena": 828,
-  "proxima": 829,
+  "checkpoint": "V621",
+  "cena": 829,
+  "proxima": 830,
   "dia": 96,
   "periodo": "Noite",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 85,
       "pe": 0,
       "pe_max": 50,
-      "xp_nivel": 555,
-      "xp_total": 6205,
+      "xp_nivel": 580,
+      "xp_total": 6230,
       "ouro": 38,
       "xp_proximo_nivel": 1100
     },
@@ -888,10 +888,19 @@
       "id": "economia-eterica-controle-mana-i",
       "nome": "Princípio da Economia Etérica I",
       "categoria": "conhecimento_pratico_experimental",
-      "objetivo": "Aperfeiçoar controle próprio de mana e reduzir consumo geral sem perda de desempenho.",
-      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional.",
+      "objetivo": "Passiva pessoal transversal de controle de mana, aplicável a todas magias atuais e futuras após validação, sem perda de desempenho.",
+      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional. C829: jogador esclareceu explicitamente que objetivo Economia Etérica é passiva pessoal transversal, não modificação isolada por magia. Meta Grau I: -1MP em todas magias atuais e futuras após validação representativa entre escolas, mínimo1MP; custos especiais não-magia e HP/PE não reduzidos, componentes variáveis dependem de regra própria, não desconto cumulativo. Três magias já otimizadas C828 mantêm custos3/4/1, futura passiva não descontará novamente; preservar base histórica 4/5/2 ao implementar regra transversal. Não exigir teste individual de cada magia, validar famílias representativas e estabilidade. Não adquirir passiva agora; evolução ulterior possível mediante pesquisa.",
       "efeito_atual": "Validação parcial: Projétil Arcano3MP, Barreira Rúnica4MP e Lume Errante1MP, redução incorporada sem alteração de efeito. Demais custos preservados.",
-      "condicao_para_prosseguir": "Recuperar mana e PE; repetir Levitação II5MP e Corte Rúnico4MP; testar outras famílias antes de generalizar."
+      "condicao_para_prosseguir": "Validar famílias representativas adicionais, não cada magia; implementar passiva geral sem duplicar reduções C828."
+    },
+    {
+      "id": "integracao-multiescolar-i",
+      "nome": "Princípio de Integração Multiescolar I",
+      "categoria": "conhecimento_teorico_sem_melhora_validada",
+      "objetivo": "Integrar escolas arcanas complementares em magias complexas.",
+      "progresso": "C829 noite96: Ashborn entrou em casa, revisou conhecimentos e elaborou conceitos combinando disciplinas. DT22, INT15+MetamagiaII2+Sustentação Adaptativa I2 (estabilidade de estruturas combinadas), sorteio real container Python secrets d20=18 total37 excepcional, +25XP por síntese inédita. Princípio de Integração Multiescolar I, conceitual: separar funções de cada elemento, circuito de integração e dissipação independente. Esboços: Passo das Cinzas (Grávito-Eólica+Chamas Negras, deslocamento breve por alívio gravitacional e vento, rastro breve de chamas, não teleporte); Cárcere do Eclipse (gravidade+runas+Chamas Negras, contenção localizada e chamas confinadas, sem garantia de imobilização); Lâmina do Horizonte Negro (Esgrima+Vento+Chamas Negras+Projeção Arcana, arco cortante lançado pela espada, ataque à distância). Conceitos, sem custo, dano, duração, alcance, efeito, protótipo ativo ou magia aprendida. Nenhum MP/PE ou ativação de artefato.",
+      "efeito_atual": "Três conceitos registrados, sem magia ou bônus.",
+      "condicao_para_prosseguir": "Escolher projeto e desenvolver parâmetros e ensaios após recuperação."
     }
   ],
   "inventario_guardado": [
@@ -1948,7 +1957,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas, quintal",
+  "local": "Luméria — Casa das Violetas, escritório",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2067,7 +2076,11 @@
     },
     {
       "nome": "Controle de mana — Economia Etérica I",
-      "texto": "C828 validação parcial: Projétil3MP, Barreira4MP, Lume1MP; Levitação II5MP e Corte Rúnico4MP experimentais. Recuperar recursos, reproduzir e validar outras famílias antes de generalizar."
+      "texto": "C829 objetivo confirmado pelo jogador: passiva pessoal geral -1MP em todas magias atuais e futuras, mínimo1MP, sem perda de desempenho; validar famílias representativas, não cada magia. C828 Projétil3,Barreira4,Lume1 já otimizados; não duplicar desconto. Ainda não adquirida."
+    },
+    {
+      "nome": "Integração Multiescolar I",
+      "texto": "C829 esboços Passo das Cinzas, Cárcere do Eclipse e Lâmina do Horizonte Negro; projetos conceituais sem parâmetros/efeitos validados."
     }
   ],
   "relacoes": [
@@ -2100,7 +2113,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Noite96: testes de economia concluídos por esgotamento, três magias otimizadas; MP0,PE0.",
+      "texto": "Noite96: revisão de conhecimentos e conceitos multiescolares, Serenya chegou em casa.",
       "atual": true
     },
     {
@@ -2187,7 +2200,8 @@
     "C821: Princípio da Dissipação Seletiva de Impactos I, distinguir redirecionamento/armazenamento/dissipação e isolar sustentação na saturação. Teórico, sem bônus ou magia.",
     "C826: Égide Negra I aprendida permanentemente após carga etérica6+9, esgotamento e dissipação estáveis; sem aumento de parâmetros.",
     "C827: Princípio da Economia Etérica I (dosagem, condução, estabilização); modelo teórico para reduzir desperdício sem sacrificar efeito. Nenhuma redução adquirida.",
-    "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal."
+    "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal.",
+    "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida."
   ],
-  "retomada": "Dia96 noite, quintal Casa das Violetas, ensaios de economia encerrados por esgotamento da mana. Projétil Arcano3MP, Barreira Rúnica4MP, Lume Errante1MP permanentemente otimizados, sem redução de desempenho; Levitação II5MP e Corte Rúnico4MP experimentais, custo permanente6 e5 respectivamente. HP120 MP0 PE0/50 XP555/1100 total6205 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE0/2 noites desde gasto C828. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Serenya última presença Santuário após almoço, localização atual não observada; Lyra/Theron última presença Santuário. Sem jantar ou noite completa. Próxima ação livre."
+  "retomada": "Dia96 noite, escritório Casa das Violetas. Ashborn concluiu revisão conceitual, três ideias de magias multiescolares registradas, +25XP; Serenya chegou e perguntou se ainda está estudando. HP120 MP0 PE0/50 XP580/1100 total6230 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE0/2 noites desde C828. Projétil3MP,Barreira4MP,Lume1MP; demais custos vigentes; objetivo Economia Etérica passiva geral -1MP, sem aquisição ou desconto duplicado. Casa64 tipos73 unidades, mochila7 tipos8 unidades, custódia0; cavalo junto acesso lateral, outro Santuário. Lyra/Theron última presença Santuário. Próxima decisão jogador."
 }
