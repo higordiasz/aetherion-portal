@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V619",
-  "cena": 827,
-  "proxima": 828,
+  "checkpoint": "V620",
+  "cena": 828,
+  "proxima": 829,
   "dia": 96,
-  "periodo": "Fim da tarde",
+  "periodo": "Noite",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 120,
       "hp_max": 120,
-      "mp": 47,
+      "mp": 0,
       "mp_max": 85,
-      "pe": 5,
+      "pe": 0,
       "pe_max": 50,
-      "xp_nivel": 480,
-      "xp_total": 6130,
+      "xp_nivel": 555,
+      "xp_total": 6205,
       "ouro": 38,
       "xp_proximo_nivel": 1100
     },
@@ -78,7 +78,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 1,
+      "noites": 0,
       "necessarias": 2
     }
   },
@@ -86,7 +86,7 @@
     {
       "id": "projetil-arcano",
       "nome": "Projétil Arcano",
-      "mp": 4,
+      "mp": 3,
       "efeito": "14 de dano mágico (base10, +4 potência INT15)",
       "custo_variavel": false,
       "aperfeicoamentos": [
@@ -94,6 +94,10 @@
           "condicao": "apenas contra alvo individual visível, ao efetuar teste de acerto deste feitiço",
           "bonus_acerto": 1,
           "limite": "Não modifica dano, custo MP ou outros feitiços"
+        },
+        {
+          "condicao": "Economia de dosagem própria reproduzida C828; efeito, precisão, duração e limites preservados.",
+          "limite": "Redução já incorporada ao custo, não descontar novamente."
         }
       ]
     },
@@ -114,9 +118,15 @@
     {
       "id": "barreira-runica",
       "nome": "Barreira Rúnica",
-      "mp": 5,
+      "mp": 4,
       "efeito": "Bloqueia 15 de dano (base11, +4 potência INT15)",
-      "custo_variavel": false
+      "custo_variavel": false,
+      "aperfeicoamentos": [
+        {
+          "condicao": "Economia de dosagem própria reproduzida C828; efeito, precisão, duração e limites preservados.",
+          "limite": "Redução já incorporada ao custo, não descontar novamente."
+        }
+      ]
     },
     {
       "id": "restauracao",
@@ -143,9 +153,15 @@
     {
       "id": "lume-errante",
       "nome": "Lume Errante",
-      "mp": 2,
+      "mp": 1,
       "efeito": "Luz raio 6m por10min",
-      "custo_variavel": false
+      "custo_variavel": false,
+      "aperfeicoamentos": [
+        {
+          "condicao": "Economia de dosagem própria reproduzida C828; efeito, precisão, duração e limites preservados.",
+          "limite": "Redução já incorporada ao custo, não descontar novamente."
+        }
+      ]
     },
     {
       "id": "corte-do-elo",
@@ -871,11 +887,11 @@
     {
       "id": "economia-eterica-controle-mana-i",
       "nome": "Princípio da Economia Etérica I",
-      "categoria": "conhecimento_teorico_sem_melhora_validada",
+      "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Aperfeiçoar controle próprio de mana e reduzir consumo geral sem perda de desempenho.",
-      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada.",
-      "efeito_atual": "Teoria, custos atuais inalterados, nenhum bônus.",
-      "condicao_para_prosseguir": "Ensaios comparativos e reprodução em famílias distintas, confirmar efeito, duração, segurança e precisão; não generalizar antes de validar."
+      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional.",
+      "efeito_atual": "Validação parcial: Projétil Arcano3MP, Barreira Rúnica4MP e Lume Errante1MP, redução incorporada sem alteração de efeito. Demais custos preservados.",
+      "condicao_para_prosseguir": "Recuperar mana e PE; repetir Levitação II5MP e Corte Rúnico4MP; testar outras famílias antes de generalizar."
     }
   ],
   "inventario_guardado": [
@@ -1932,7 +1948,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas, escritório",
+  "local": "Luméria — Casa das Violetas, quintal",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2051,7 +2067,7 @@
     },
     {
       "nome": "Controle de mana — Economia Etérica I",
-      "texto": "C827 teoria consolidada, meta inicial -1MP por magia permanente em famílias validadas, mínimo1MP, sem perda de desempenho. Testes comparativos e reprodução pendentes; custos atuais preservados."
+      "texto": "C828 validação parcial: Projétil3MP, Barreira4MP, Lume1MP; Levitação II5MP e Corte Rúnico4MP experimentais. Recuperar recursos, reproduzir e validar outras famílias antes de generalizar."
     }
   ],
   "relacoes": [
@@ -2084,7 +2100,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Fim da tarde96: almoço com Serenya quitado1ouro, retorno à casa e estudo teórico de economia etérica.",
+      "texto": "Noite96: testes de economia concluídos por esgotamento, três magias otimizadas; MP0,PE0.",
       "atual": true
     },
     {
@@ -2170,7 +2186,8 @@
     "C817: prova e identificação de ovelha entregues a Garran; marca reconhecida, contrato Vale Baixo quitado. Égide dissipou-se sem refluxo.",
     "C821: Princípio da Dissipação Seletiva de Impactos I, distinguir redirecionamento/armazenamento/dissipação e isolar sustentação na saturação. Teórico, sem bônus ou magia.",
     "C826: Égide Negra I aprendida permanentemente após carga etérica6+9, esgotamento e dissipação estáveis; sem aumento de parâmetros.",
-    "C827: Princípio da Economia Etérica I (dosagem, condução, estabilização); modelo teórico para reduzir desperdício sem sacrificar efeito. Nenhuma redução adquirida."
+    "C827: Princípio da Economia Etérica I (dosagem, condução, estabilização); modelo teórico para reduzir desperdício sem sacrificar efeito. Nenhuma redução adquirida.",
+    "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal."
   ],
-  "retomada": "Dia96 fim da tarde, escritório Casa das Violetas, Ashborn concluiu estudo teórico de controle de mana, Princípio da Economia Etérica I estruturado, +35XP, nenhum desconto aplicado. HP120 MP47 PE5/50 XP480/1100 total6130 ouro38 nível12 DEF18 RD7,1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalos: um junto acesso lateral, outro Santuário. Serenya no Santuário após almoço, sabe Égide aprendida sem ferimentos; Lyra/Theron última presença Santuário. Sem jantar ou noite. Próxima ação livre."
+  "retomada": "Dia96 noite, quintal Casa das Violetas, ensaios de economia encerrados por esgotamento da mana. Projétil Arcano3MP, Barreira Rúnica4MP, Lume Errante1MP permanentemente otimizados, sem redução de desempenho; Levitação II5MP e Corte Rúnico4MP experimentais, custo permanente6 e5 respectivamente. HP120 MP0 PE0/50 XP555/1100 total6205 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE0/2 noites desde gasto C828. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Serenya última presença Santuário após almoço, localização atual não observada; Lyra/Theron última presença Santuário. Sem jantar ou noite completa. Próxima ação livre."
 }
