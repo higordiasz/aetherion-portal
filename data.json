@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V622",
-  "cena": 830,
-  "proxima": 831,
-  "dia": 96,
-  "periodo": "Noite",
+  "checkpoint": "V623",
+  "cena": 831,
+  "proxima": 832,
+  "dia": 97,
+  "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 120,
       "hp_max": 120,
-      "mp": 0,
+      "mp": 85,
       "mp_max": 85,
       "pe": 0,
       "pe_max": 50,
@@ -78,7 +78,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 0,
+      "noites": 1,
       "necessarias": 2
     }
   },
@@ -631,6 +631,21 @@
         "Via assinada entregue gratuitamente por Garran C810, sem adiantamento.",
         "Espólios da criatura permitidos respeitando bens dos proprietários.",
         "C817: relatório e evidências validados por Garran, pagamento18ouro recebido."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "extratos-administrativos-rca117-c831",
+      "nome": "Extratos Administrativos RCA-117 — Consulta",
+      "categoria": "documento",
+      "descricao": "Transcrições seletivas de referências administrativas PC03, ET02, CR04, RCA117, RV117 e CI01 para consulta aos Arquivos.",
+      "restricoes": [
+        "Cópias seletivas, não originais nem prova de identidade Vaelith/Lâmina do Vazio, localização Templo ou CI01.",
+        "Sem informação de fixação distante, protocolos privados ou projeto matriz; não entregar/doar sem autorização."
+      ],
+      "propriedades": [
+        "PC03 segundo lacre e custódia provisória; ET02 encaminhamento autorizado; CR04 recebimento registrado RCA117; RV117 referência avaliação e descrição genérica de lâmina etérica e consciência sapiente; CI01 remessa anexo sem recebimento confirmado."
       ],
       "quantidade": 1,
       "equipado": false
@@ -1957,7 +1972,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas, escritório",
+  "local": "Luméria — Arquivos do Santuário",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2032,7 +2047,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "Cruzar RV117, remessas/retornos, anexos e recebimentos; solicitar índices CI01 e campos protegidos RCA117 ao Santuário. Nenhum pedido efetivado ainda."
+      "texto": "C831: extratos seletivos apresentados ao Bibliotecário; solicitar busca limitada CI01/recebimento do anexo RV117 e campos protegidos RCA117/C17. Ainda sem protocolo novo."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -2048,7 +2063,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "Comparar assinatura da fixação distante C766 com fontes do Primeiro Limiar; localização e relação ainda desconhecidas."
+      "texto": "C831: Bibliotecário oferece consulta a índices históricos de fundações/santuários antigos e referências do Primeiro Limiar; nenhuma leitura ainda. Localização desconhecida, sem revelar prancha privada."
     },
     {
       "nome": "Lar em Luméria",
@@ -2113,7 +2128,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Noite96: Serenya voltou, conversou com Ashborn e sugeriu preparar jantar juntos; decisão pendente.",
+      "texto": "Manhã97: descanso e café em casa, Serenya Santuário; Ashborn nos Arquivos com extratos seletivos, opções de consulta apresentadas.",
       "atual": true
     },
     {
@@ -2203,5 +2218,5 @@
     "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal.",
     "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida."
   ],
-  "retomada": "Dia96 noite, escritório Casa das Violetas. Serenya junto de Ashborn, perguntou se preparam jantar juntos, ainda aguardando resposta. Nenhum jantar consumido. HP120 MP0 PE0/50 XP580/1100 total6230 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE0/2 noites desde C828. Economia Etérica passiva geral ainda pendente, Projétil3MP,Barreira4MP,Lume1MP otimizados. Casa64 tipos73 unidades, mochila7 tipos8 unidades, custódia0; cavalo junto acesso lateral, outro Santuário. Lyra/Theron última presença Santuário. Próxima ação livre."
+  "retomada": "Dia97 manhã, Arquivos do Santuário de Luméria, Ashborn diante do Bibliotecário Cinzento após jantar/noite96/café com Serenya. Extratos seletivos RCA117/RV117/CI01 em posse, originais e estudos privados em casa. Bibliotecário recebeu relato limitado do percurso documental e descrição genérica de suporte etérico/consciência, ofereceu índices históricos Primeiro Limiar e catálogos de relíquias, e encaminhamento de novos pedidos limitados CI01/RCA117/C17; nenhuma consulta adicional ou protocolo ainda. HP120 MP85 PE0/50 XP580/1100 total6230 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites desde C828. Mochila8 tipos9 unidades (extratos1), casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Próxima ação escolher investigação."
 }
