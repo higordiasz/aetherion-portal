@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V621",
-  "cena": 829,
-  "proxima": 830,
+  "checkpoint": "V622",
+  "cena": 830,
+  "proxima": 831,
   "dia": 96,
   "periodo": "Noite",
   "personagem": {
@@ -2113,7 +2113,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Noite96: revisão de conhecimentos e conceitos multiescolares, Serenya chegou em casa.",
+      "texto": "Noite96: Serenya voltou, conversou com Ashborn e sugeriu preparar jantar juntos; decisão pendente.",
       "atual": true
     },
     {
@@ -2203,5 +2203,5 @@
     "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal.",
     "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida."
   ],
-  "retomada": "Dia96 noite, escritório Casa das Violetas. Ashborn concluiu revisão conceitual, três ideias de magias multiescolares registradas, +25XP; Serenya chegou e perguntou se ainda está estudando. HP120 MP0 PE0/50 XP580/1100 total6230 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE0/2 noites desde C828. Projétil3MP,Barreira4MP,Lume1MP; demais custos vigentes; objetivo Economia Etérica passiva geral -1MP, sem aquisição ou desconto duplicado. Casa64 tipos73 unidades, mochila7 tipos8 unidades, custódia0; cavalo junto acesso lateral, outro Santuário. Lyra/Theron última presença Santuário. Próxima decisão jogador."
+  "retomada": "Dia96 noite, escritório Casa das Violetas. Serenya junto de Ashborn, perguntou se preparam jantar juntos, ainda aguardando resposta. Nenhum jantar consumido. HP120 MP0 PE0/50 XP580/1100 total6230 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE0/2 noites desde C828. Economia Etérica passiva geral ainda pendente, Projétil3MP,Barreira4MP,Lume1MP otimizados. Casa64 tipos73 unidades, mochila7 tipos8 unidades, custódia0; cavalo junto acesso lateral, outro Santuário. Lyra/Theron última presença Santuário. Próxima ação livre."
 }
