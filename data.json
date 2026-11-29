@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V617",
-  "cena": 825,
-  "proxima": 826,
+  "checkpoint": "V618",
+  "cena": 826,
+  "proxima": 827,
   "dia": 96,
-  "periodo": "Fim da manha",
+  "periodo": "Meio dia",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 120,
       "hp_max": 120,
-      "mp": 85,
+      "mp": 47,
       "mp_max": 85,
       "pe": 5,
       "pe_max": 50,
-      "xp_nivel": 405,
-      "xp_total": 6055,
+      "xp_nivel": 445,
+      "xp_total": 6095,
       "ouro": 39,
       "xp_proximo_nivel": 1100
     },
@@ -191,6 +191,14 @@
       "efeito": "Esfera luminosa móvel acompanha conjurador, iluminação raio15m por até180min; dissipação segura ao término.",
       "limite": "14MP por conjuração, até3h; não atravessa obstáculos, não concede visão absoluta ou proteção; sem manutenção ilimitada. Lume convencional continua disponível.",
       "custo_variavel": false
+    },
+    {
+      "id": "manto-da-egide-negra-i",
+      "nome": "Manto da Égide Negra I",
+      "mp": 16,
+      "efeito": "+8 DEF por até6 turnos; reserva cumulativa de absorção15 pontos por conjuração, após RD quando aplicável; sustentação independente após esgotamento.",
+      "limite": "1x por combate, uso compartilhado com Manto da Chama Negra III; não acumula com Manto III nem Barreira Rúnica no mesmo impacto. Reserva não regenera, dano excedente segue normalmente, sem reflexão, conversão em MP, imunidade ou absorção de custos/condições. Encerra diante de instabilidade anormal. Manto III preservado. Carga etérica controlada demonstrada, golpe físico real ainda não recebido com Égide.",
+      "custo_variavel": false
     }
   ],
   "prototipos": [
@@ -253,15 +261,6 @@
       "efeito": "Primeira manifestação: explosão instantânea radial de Chamas Negras, raio4m centrado na palma, 34 de dano mágico à criatura dentro da área; refluxo6HP ao conjurador.",
       "custo_mp_estimado": 18,
       "limite": "Experimental, sem aquisição permanente ou conjuração segura garantida. Parâmetros do ensaio C782: sucesso34 mágico em raio4m, refluxo6HP; excepcional sem refluxo; falha dissipação sem dano ao alvo, refluxo12HP. Área indiscriminada; sem imunidade automática de aliados/conjurador, dano contínuo, ignição automática ou dano extra à couraça. Exige pesquisa, isolamento do conjurador e reprodução validada; custo/dano/raio definitivos pendentes."
-    },
-    {
-      "id": "manto-da-egide-negra-i",
-      "nome": "Manto da Égide Negra I",
-      "status": "experimental",
-      "observacao": "C808: projeto41/25, reduzido43/25, revisão36/25, refinado46/28, todos excepcionais. 28MP total; 20PE na sequência, nenhuma rerrolagem. Sem lesões, nenhuma magia permanente. C813: d20 real11+INT15+RunasIII3+Sustentação2=31/28, sem PE gasto, 16MP, primeira reprodução em combate bem-sucedida; absorção íntegra15/15, 5 turnos restantes. C817 dissipação voluntária controlada estável após combate, reserva15/15 não testada, sem refluxo; falta absorção representativa e esgotamento. C821: teoria Dissipação Seletiva de Impactos I fundamenta ensaio de saturação e isolamento; nenhuma mudança de parâmetros ou validação de absorção.",
-      "efeito": "Dois ensaios bem-sucedidos: reduzido12MP, camada dupla3 ciclos; refinado16MP,6 ciclos, amortecimento leve sem desestabilizar chamas. Alvos teóricos +8 DEF e reserva cumulativa15 de absorção, não validados em carga representativa. C813 reprodução refinada em combate, 16MP, DT28 total31, ativa +8DEF, reserva15, seis turnos iniciais. Primeira patada errou; reserva não testada sob impacto.",
-      "custo_mp_estimado": 16,
-      "limite": "Manto da Égide Negra I — protótipo: união Manto da Chama Negra III e Barreira Rúnica mediante sustentação adaptativa e reserva de absorção separada. Primeiro ensaio reduzido 12MP, +5DEF projetada, reserva8 pontos, três ciclos, camada dupla observada sob contatos leves; segundo 16MP, +8DEF projetada até6 ciclos e reserva total15 pontos, seis ciclos, amortecimento leve controlado e dissipação sem lesão. Números de DEF e absorção integral são parâmetros teóricos, não medidos sob ameaça; impactos representativos, esgotamento da reserva e reprodução independente da versão refinada pendentes. Sem aprender magia permanente. Projeto: absorção após RD física quando aplicável, até esgotar pool único por conjuração, sem regenerar; se reserva acabar Manto pode persistir até prazo se estabilidade mantida. Não acumula com Manto III nem Barreira no mesmo impacto; compartilha uso1/combate com Manto III. Não absorve custos de recurso, condições ou efeitos sem dano; sem reflexão ou imunidade. Custo16MP estimado para versão completa. Não ativar automaticamente; só ensaio explícito com parâmetros declarados. C813 reprodução bem-sucedida, ainda falta teste de carga representativa, esgotamento e dissipação; sem aquisição permanente. C817 dissipação voluntária estável observada, falta carga representativa e esgotamento; não permanente."
     },
     {
       "id": "convergencia-arcana-controlada-ii",
@@ -854,20 +853,20 @@
     {
       "id": "manto-da-egide-negra-i",
       "nome": "Manto da Égide Negra I",
-      "categoria": "prototipo_magico",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Integrar proteção defensiva sustentada com absorção de impactos em reserva independente.",
-      "progresso": "Manto da Égide Negra I — protótipo: união Manto da Chama Negra III e Barreira Rúnica mediante sustentação adaptativa e reserva de absorção separada. Primeiro ensaio reduzido 12MP, +5DEF projetada, reserva8 pontos, três ciclos, camada dupla observada sob contatos leves; segundo 16MP, +8DEF projetada até6 ciclos e reserva total15 pontos, seis ciclos, amortecimento leve controlado e dissipação sem lesão. Números de DEF e absorção integral são parâmetros teóricos, não medidos sob ameaça; impactos representativos, esgotamento da reserva e reprodução independente da versão refinada pendentes. Sem aprender magia permanente. Projeto: absorção após RD física quando aplicável, até esgotar pool único por conjuração, sem regenerar; se reserva acabar Manto pode persistir até prazo se estabilidade mantida. Não acumula com Manto III nem Barreira no mesmo impacto; compartilha uso1/combate com Manto III. Não absorve custos de recurso, condições ou efeitos sem dano; sem reflexão ou imunidade. Custo16MP estimado para versão completa. Não ativar automaticamente; só ensaio explícito com parâmetros declarados. C813–817 reprodução em combate e dissipação voluntária estável, sem absorção real. C821 estudo de dissipação seletiva, projeto teórico de isolamento sob saturação.",
-      "efeito_atual": "Protótipo experimental, nenhuma alteração permanente de magias ou atributos.",
-      "condicao_para_prosseguir": "Testar carga representativa, medir absorção e excedente, verificar esgotamento e estabilidade após saturação em condições seguras; parâmetros inalterados."
+      "progresso": "Manto da Égide Negra I — protótipo: união Manto da Chama Negra III e Barreira Rúnica mediante sustentação adaptativa e reserva de absorção separada. Primeiro ensaio reduzido 12MP, +5DEF projetada, reserva8 pontos, três ciclos, camada dupla observada sob contatos leves; segundo 16MP, +8DEF projetada até6 ciclos e reserva total15 pontos, seis ciclos, amortecimento leve controlado e dissipação sem lesão. Números de DEF e absorção integral são parâmetros teóricos, não medidos sob ameaça; impactos representativos, esgotamento da reserva e reprodução independente da versão refinada pendentes. Sem aprender magia permanente. Projeto: absorção após RD física quando aplicável, até esgotar pool único por conjuração, sem regenerar; se reserva acabar Manto pode persistir até prazo se estabilidade mantida. Não acumula com Manto III nem Barreira no mesmo impacto; compartilha uso1/combate com Manto III. Não absorve custos de recurso, condições ou efeitos sem dano; sem reflexão ou imunidade. Custo16MP estimado para versão completa. Não ativar automaticamente; só ensaio explícito com parâmetros declarados. C813–817 reprodução em combate e dissipação voluntária estável, sem absorção real. C821 estudo de dissipação seletiva, projeto teórico de isolamento sob saturação. C826 fim da manhã96: Ashborn revisou Manto da Égide Negra I no espaço livre do quintal, aplicou Dissipação Seletiva de Impactos I ao isolamento dos circuitos. DT25 d20 real14+INT15+RunasIII3+Sustentação2=34 sucesso (margem9, não excepcional segundo regra margem10); +10XP por revisão prática inédita. Sem MP nesta etapa. Primeira ativação DT28 d20 real1+20=21 falha, 16MP consumidos. Instabilidade rúnica detectada e interrompida antes da carga, nenhum dano, sem PE. Dado previamente gerado4 para etapa seguinte não utilizado, etapa não executada. Nova tentativa independente de ativação, não rerrolagem, mesma DT28 e custo16MP, d20 real9+20=29 sucesso. Duas camadas estáveis, +8DEF projetado até6 ciclos, reserva15. Nenhuma alteração de números. Ensaio experimental de pressão etérica gradual em circuito auxiliar temporário (6MP, não magia adquirida), sem atacar corpo: DT27 d20 real12+20=32 sucesso. Cargas equivalentes pós-RD aplicadas ao circuito de absorção6 e9, reserva15→9→0, ambas absorvidas integralmente. Camada externa sustentada independentemente após saturação até encerramento seguro, sem refluxo, dano ou dano ao quintal. Carga etérica representativa, não golpe físico real; regra RD antes de absorção mantida, sem afirmar resistência a tipos desconhecidos. Junto com C808, C813–817, comprova reprodução, capacidade integral, saturação e dissipação no escopo demonstrado. Manto da Égide Negra I aprendido permanentemente, 16MP,+8DEF até6 turnos, reserva cumulativa15 por conjuração, após RD quando aplicável, uso1/combate compartilhado com Manto III, não acumular com Manto III nem Barreira no mesmo impacto. Sem regeneração, reflexão, conversão MP, imunidade ou absorção de custos/condições. Manto III preservado. +30XP validação e conclusão inéditas. Nenhum bônus mecânico adicional da teoria; aplicação à Ruptura ainda pendente. Sem efeito ativo.",
+      "efeito_atual": "Magia permanente 16MP, +8DEF até6 turnos, reserva15 após RD, uso compartilhado1/combate Manto III; sem acúmulo com Manto III ou Barreira no mesmo impacto.",
+      "condicao_para_prosseguir": "Concluída; novos aprimoramentos exigem pesquisa separada."
     },
     {
       "id": "dissipacao-seletiva-impactos-i",
       "nome": "Princípio da Dissipação Seletiva de Impactos I",
       "categoria": "conhecimento_teorico_sem_melhora_validada",
       "objetivo": "Compreender refluxo e distribuir impactos preservando circuitos de sustentação.",
-      "progresso": "C821 DT20 total30 e DT25 total26, +35XP. Teoria consolidada, sem teste ativo.",
+      "progresso": "C821 DT20 total30 e DT25 total26, +35XP. Teoria consolidada, sem teste ativo. C826 aplicação à Égide validada no escopo de cargas etéricas representativas; sem bônus mecânico novo.",
       "efeito_atual": "Modelo teórico, nenhum bônus mecânico novo.",
-      "condicao_para_prosseguir": "Validar absorção/esgotamento Égide e projeto antirrefluxo Ruptura separadamente."
+      "condicao_para_prosseguir": "Aplicar e validar antirrefluxo da Ruptura separadamente."
     }
   ],
   "inventario_guardado": [
@@ -1924,7 +1923,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas",
+  "local": "Luméria — Casa das Violetas, quintal",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2031,7 +2030,7 @@
     },
     {
       "nome": "Manto da Égide Negra I",
-      "texto": "C813 reprodução em combate, C817 dissipação estável, C821 fundamentação teórica de dissipação seletiva. Validar carga representativa e esgotamento; não permanente."
+      "texto": "Concluída C826: magia permanente16MP,+8DEF6 turnos,reserva15 após RD,1/combate compartilhado Manto III, sem acúmulo com Manto III ou Barreira."
     },
     {
       "nome": "Convergência Arcana Controlada II",
@@ -2072,7 +2071,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Fim da manhã96: café em casa concluído, Serenya seguiu ao Santuário, Ashborn livre para próxima ação.",
+      "texto": "Meio-dia96: Égide Negra I validada e aprendida no quintal, MP47/85.",
       "atual": true
     },
     {
@@ -2156,7 +2155,8 @@
     "C815: primeira descarga de Convergência II bem-sucedida, +9 dano no Corte da Chama Vazia, 36 total. Sem aquisição permanente.",
     "C816: vitória contra exemplar suspeito no Vale Baixo, carcaça não examinada. Convergência II expirou estavelmente; reprodução pendente.",
     "C817: prova e identificação de ovelha entregues a Garran; marca reconhecida, contrato Vale Baixo quitado. Égide dissipou-se sem refluxo.",
-    "C821: Princípio da Dissipação Seletiva de Impactos I, distinguir redirecionamento/armazenamento/dissipação e isolar sustentação na saturação. Teórico, sem bônus ou magia."
+    "C821: Princípio da Dissipação Seletiva de Impactos I, distinguir redirecionamento/armazenamento/dissipação e isolar sustentação na saturação. Teórico, sem bônus ou magia.",
+    "C826: Égide Negra I aprendida permanentemente após carga etérica6+9, esgotamento e dissipação estáveis; sem aumento de parâmetros."
   ],
-  "retomada": "Dia96 fim da manhã, Casa das Violetas, Ashborn terminou café com Serenya, que se despediu e foi ao Santuário. Ela conhece relato geral da missão Vale Baixo, vitória sem ferimentos, Égide e Convergência II experimentais e estudo Vigília de Ferro. HP120 MP85 PE5/50 XP405/1100 total6055 ouro39 nível12 DEF18 RD7, 1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites completas após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Serenya no Santuário em atividades rotineiras; Lyra/Theron última presença Santuário. Próxima ação livre."
+  "retomada": "Dia96 meio-dia, quintal Casa das Violetas, treino Égide concluído. Manto da Égide Negra I permanente, 16MP,+8DEF até6 turnos, reserva15 cumulativa após RD quando aplicável, 1/combate compartilhado Manto III, sem acúmulo com Manto III ou Barreira no mesmo impacto. C826 falha inicial segura, reprodução e carga etérica6+9 validaram absorção/saturação/dissipação, sem golpe físico real. HP120 MP47 PE5/50 XP445/1100 total6095 ouro39 nível12 DEF18 RD7,1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Nenhum almoço ou noite. Próxima ação livre."
 }
