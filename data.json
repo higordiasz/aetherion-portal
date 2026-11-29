@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V623",
-  "cena": 831,
-  "proxima": 832,
+  "checkpoint": "V624",
+  "cena": 832,
+  "proxima": 833,
   "dia": 97,
-  "periodo": "Manha",
+  "periodo": "Fim da manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 85,
       "pe": 0,
       "pe_max": 50,
-      "xp_nivel": 580,
-      "xp_total": 6230,
+      "xp_nivel": 615,
+      "xp_total": 6265,
       "ouro": 38,
       "xp_proximo_nivel": 1100
     },
@@ -2047,7 +2047,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C831: extratos seletivos apresentados ao Bibliotecário; solicitar busca limitada CI01/recebimento do anexo RV117 e campos protegidos RCA117/C17. Ainda sem protocolo novo."
+      "texto": "C832 pedido CI01 localização/recebimento anexo e remissões encaminhado; RCA117/C17 campos protegidos também solicitados. Aguardar custodiante, sem prazo."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -2063,7 +2063,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C831: Bibliotecário oferece consulta a índices históricos de fundações/santuários antigos e referências do Primeiro Limiar; nenhuma leitura ainda. Localização desconhecida, sem revelar prancha privada."
+      "texto": "C832 FV09 vigília ritual, guardiões de selos/passagens; MV06 caminhos rituais antigos. Comparar levantamentos anteriores à reorganização de estradas. Localização e relação pessoal desconhecidas."
     },
     {
       "nome": "Lar em Luméria",
@@ -2128,7 +2128,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Manhã97: descanso e café em casa, Serenya Santuário; Ashborn nos Arquivos com extratos seletivos, opções de consulta apresentadas.",
+      "texto": "Fim manhã97: dois pedidos restritos protocolados, FV09/MV06 consultados, catálogo relíquias inconclusivo.",
       "atual": true
     },
     {
@@ -2216,7 +2216,8 @@
     "C826: Égide Negra I aprendida permanentemente após carga etérica6+9, esgotamento e dissipação estáveis; sem aumento de parâmetros.",
     "C827: Princípio da Economia Etérica I (dosagem, condução, estabilização); modelo teórico para reduzir desperdício sem sacrificar efeito. Nenhuma redução adquirida.",
     "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal.",
-    "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida."
+    "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida.",
+    "C832 FV09/MV06: Primeiro Limiar classificado vigília ritual, ordem de guardiões de selos/passagens e antigos caminhos rituais; sem localização ou identificação pessoal."
   ],
-  "retomada": "Dia97 manhã, Arquivos do Santuário de Luméria, Ashborn diante do Bibliotecário Cinzento após jantar/noite96/café com Serenya. Extratos seletivos RCA117/RV117/CI01 em posse, originais e estudos privados em casa. Bibliotecário recebeu relato limitado do percurso documental e descrição genérica de suporte etérico/consciência, ofereceu índices históricos Primeiro Limiar e catálogos de relíquias, e encaminhamento de novos pedidos limitados CI01/RCA117/C17; nenhuma consulta adicional ou protocolo ainda. HP120 MP85 PE0/50 XP580/1100 total6230 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites desde C828. Mochila8 tipos9 unidades (extratos1), casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Próxima ação escolher investigação."
+  "retomada": "Dia97 fim da manhã, sala reservada Arquivos Santuário. Dois pedidos CI01 e RCA117/C17 protocolados, aguardam custodiante sem prazo; consulta FV09/MV06 confirma classificação Primeiro Limiar como vigília ritual, ordem de guardiões dedicada a selos/passagens, referências a caminhos rituais antigos; localização e relação pessoal desconhecidas. Catálogo relíquias inconclusivo. HP120 MP85 PE0/50 XP615/1100 total6265 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites após C828. Mochila8 tipos9 unidades, extratos C831 em posse, casa64 tipos73 unidades, custódia0. Cavalos um casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Próxima decisão: seguir cotejo histórico/cartográfico ou outro foco."
 }
