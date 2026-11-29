@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V618",
-  "cena": 826,
-  "proxima": 827,
+  "checkpoint": "V619",
+  "cena": 827,
+  "proxima": 828,
   "dia": 96,
-  "periodo": "Meio dia",
+  "periodo": "Fim da tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,9 +18,9 @@
       "mp_max": 85,
       "pe": 5,
       "pe_max": 50,
-      "xp_nivel": 445,
-      "xp_total": 6095,
-      "ouro": 39,
+      "xp_nivel": 480,
+      "xp_total": 6130,
+      "ouro": 38,
       "xp_proximo_nivel": 1100
     },
     "atributos": {
@@ -867,6 +867,15 @@
       "progresso": "C821 DT20 total30 e DT25 total26, +35XP. Teoria consolidada, sem teste ativo. C826 aplicação à Égide validada no escopo de cargas etéricas representativas; sem bônus mecânico novo.",
       "efeito_atual": "Modelo teórico, nenhum bônus mecânico novo.",
       "condicao_para_prosseguir": "Aplicar e validar antirrefluxo da Ruptura separadamente."
+    },
+    {
+      "id": "economia-eterica-controle-mana-i",
+      "nome": "Princípio da Economia Etérica I",
+      "categoria": "conhecimento_teorico_sem_melhora_validada",
+      "objetivo": "Aperfeiçoar controle próprio de mana e reduzir consumo geral sem perda de desempenho.",
+      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada.",
+      "efeito_atual": "Teoria, custos atuais inalterados, nenhum bônus.",
+      "condicao_para_prosseguir": "Ensaios comparativos e reprodução em famílias distintas, confirmar efeito, duração, segurança e precisão; não generalizar antes de validar."
     }
   ],
   "inventario_guardado": [
@@ -1923,7 +1932,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas, quintal",
+  "local": "Luméria — Casa das Violetas, escritório",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2039,6 +2048,10 @@
     {
       "nome": "Biblioteca pessoal",
       "texto": "C821 Vigília de Ferro: conteúdo acessível estudado, esquema avançado compreendido; Sete Chaves parcial, percentual histórico não definido. Dois conjuntos CR04 interpretação pendente, oito documentos100% C803–806."
+    },
+    {
+      "nome": "Controle de mana — Economia Etérica I",
+      "texto": "C827 teoria consolidada, meta inicial -1MP por magia permanente em famílias validadas, mínimo1MP, sem perda de desempenho. Testes comparativos e reprodução pendentes; custos atuais preservados."
     }
   ],
   "relacoes": [
@@ -2071,7 +2084,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Meio-dia96: Égide Negra I validada e aprendida no quintal, MP47/85.",
+      "texto": "Fim da tarde96: almoço com Serenya quitado1ouro, retorno à casa e estudo teórico de economia etérica.",
       "atual": true
     },
     {
@@ -2156,7 +2169,8 @@
     "C816: vitória contra exemplar suspeito no Vale Baixo, carcaça não examinada. Convergência II expirou estavelmente; reprodução pendente.",
     "C817: prova e identificação de ovelha entregues a Garran; marca reconhecida, contrato Vale Baixo quitado. Égide dissipou-se sem refluxo.",
     "C821: Princípio da Dissipação Seletiva de Impactos I, distinguir redirecionamento/armazenamento/dissipação e isolar sustentação na saturação. Teórico, sem bônus ou magia.",
-    "C826: Égide Negra I aprendida permanentemente após carga etérica6+9, esgotamento e dissipação estáveis; sem aumento de parâmetros."
+    "C826: Égide Negra I aprendida permanentemente após carga etérica6+9, esgotamento e dissipação estáveis; sem aumento de parâmetros.",
+    "C827: Princípio da Economia Etérica I (dosagem, condução, estabilização); modelo teórico para reduzir desperdício sem sacrificar efeito. Nenhuma redução adquirida."
   ],
-  "retomada": "Dia96 meio-dia, quintal Casa das Violetas, treino Égide concluído. Manto da Égide Negra I permanente, 16MP,+8DEF até6 turnos, reserva15 cumulativa após RD quando aplicável, 1/combate compartilhado Manto III, sem acúmulo com Manto III ou Barreira no mesmo impacto. C826 falha inicial segura, reprodução e carga etérica6+9 validaram absorção/saturação/dissipação, sem golpe físico real. HP120 MP47 PE5/50 XP445/1100 total6095 ouro39 nível12 DEF18 RD7,1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalo junto acesso lateral, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Nenhum almoço ou noite. Próxima ação livre."
+  "retomada": "Dia96 fim da tarde, escritório Casa das Violetas, Ashborn concluiu estudo teórico de controle de mana, Princípio da Economia Etérica I estruturado, +35XP, nenhum desconto aplicado. HP120 MP47 PE5/50 XP480/1100 total6130 ouro38 nível12 DEF18 RD7,1ração2L tratada, zero poções, Sifão1/1, Alma Una ativa, sem corrupção ou efeitos temporários; PE1/2 noites após C814. Mochila7 tipos8 unidades, casa64 tipos73 unidades, custódia0. Cavalos: um junto acesso lateral, outro Santuário. Serenya no Santuário após almoço, sabe Égide aprendida sem ferimentos; Lyra/Theron última presença Santuário. Sem jantar ou noite. Próxima ação livre."
 }
