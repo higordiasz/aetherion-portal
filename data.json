@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "checkpoint": "V627",
-  "cena": 835,
-  "proxima": 836,
-  "dia": 97,
-  "periodo": "Inicio da tarde",
+  "checkpoint": "V628",
+  "cena": 836,
+  "proxima": 837,
+  "dia": 112,
+  "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
     "heranca": "Herança das Sombras",
-    "nivel": 12,
+    "nivel": 13,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 120,
-      "hp_max": 120,
-      "mp": 85,
-      "mp_max": 85,
-      "pe": 0,
+      "hp": 125,
+      "hp_max": 125,
+      "mp": 90,
+      "mp_max": 90,
+      "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 685,
-      "xp_total": 6335,
-      "ouro": 38,
-      "xp_proximo_nivel": 1100
+      "xp_nivel": 320,
+      "xp_total": 7070,
+      "ouro": 18,
+      "xp_proximo_nivel": 1200
     },
     "atributos": {
       "for": 6,
@@ -30,7 +30,7 @@
       "res": 11,
       "def": 18,
       "rd": 7,
-      "pontos_livres": 0
+      "pontos_livres": 2
     },
     "condicoes": [
       {
@@ -56,15 +56,21 @@
     "tecnicas": [
       {
         "id": "guarda-e-passada",
-        "nome": "Guarda e Passada — aperfeiçoada III",
+        "nome": "Guarda e Passada — aperfeiçoada IV",
         "mp": 0,
-        "efeito": "+5 nos TESTES DE ACERTO de ataques FÍSICOS BÁSICOS com espada em postura equilibrada (antes +4); NÃO aumenta dano, DEF, esquiva, acerto mágico nem outros testes."
+        "efeito": "+6 nos testes de acerto de ataques físicos básicos com espada em postura equilibrada; não aumenta dano, DEF, esquiva, acerto mágico ou outros testes."
       },
       {
         "id": "convergencia-arcana-controlada",
         "nome": "Convergência Arcana Controlada",
         "mp": 6,
         "efeito": "+2 em testes de ataque com espada por 3 turnos, +3 no dano do PRIMEIRO golpe de espada que acertar durante duração; 1 vez por combate; sem HP gasto"
+      },
+      {
+        "id": "cadencia-dupla-i",
+        "nome": "Cadência Dupla I",
+        "mp": 0,
+        "efeito": "Passiva: até duas ações de ataque por turno, físico+físico, físico+magia ou magia+magia, sem penalidade no segundo. Cada ataque resolve acerto, dano, custo MP e limites próprios. Alvos podem diferir. Não dá ação utilitária extra, não duplica reação, movimento ou usos limitados; não encadeia ações adicionais."
       }
     ],
     "aperfeicoamentos": [
@@ -75,10 +81,14 @@
       {
         "id": "sustentacao-adaptativa-i",
         "efeito": "+2 em testes futuros de pesquisa, projeto e desenvolvimento de magias em que estabilidade, recirculação ou sustentação adaptativa sejam diretamente pertinentes. Não é bônus universal de INT, acerto, dano, controle em combate ou conjuração comum; não altera feitiços automaticamente. Não duplicar o mesmo auxílio conceitual."
+      },
+      {
+        "id": "economia-eterica-iii",
+        "efeito": "Passiva universal pessoal -3MP no custo-base de toda magia atual e futura, mínimo1, sem perda de efeito; não acumula graus anteriores, custos já líquidos. Adicionais variáveis, HP/PE e técnicas não-magia não automaticamente reduzidos."
       }
     ],
     "recuperacao": {
-      "noites": 1,
+      "noites": 2,
       "necessarias": 2
     }
   },
@@ -86,7 +96,7 @@
     {
       "id": "projetil-arcano",
       "nome": "Projétil Arcano",
-      "mp": 3,
+      "mp": 1,
       "efeito": "14 de dano mágico (base10, +4 potência INT15)",
       "custo_variavel": false,
       "aperfeicoamentos": [
@@ -104,7 +114,7 @@
     {
       "id": "chama-errante",
       "nome": "Chama Errante",
-      "mp": 7,
+      "mp": 4,
       "efeito": "19 de dano de fogo (base15, +4 potência INT15)",
       "custo_variavel": false,
       "aperfeicoamentos": [
@@ -116,36 +126,23 @@
       ]
     },
     {
-      "id": "barreira-runica",
-      "nome": "Barreira Rúnica",
-      "mp": 4,
-      "efeito": "Bloqueia 15 de dano (base11, +4 potência INT15)",
-      "custo_variavel": false,
-      "aperfeicoamentos": [
-        {
-          "condicao": "Economia de dosagem própria reproduzida C828; efeito, precisão, duração e limites preservados.",
-          "limite": "Redução já incorporada ao custo, não descontar novamente."
-        }
-      ]
-    },
-    {
       "id": "restauracao",
       "nome": "Restauração",
-      "mp": 7,
+      "mp": 4,
       "efeito": "Cura 17 HP (base13, +4 potência INT15) ou retarda temporariamente corrupção, não a cura",
       "custo_variavel": false
     },
     {
       "id": "corte-runico",
       "nome": "Corte Rúnico",
-      "mp": 5,
+      "mp": 2,
       "efeito": "20 de dano mágico com espada (base16, +4 potência INT15)",
       "custo_variavel": false
     },
     {
       "id": "corte-da-chama-vazia",
       "nome": "Corte da Chama Vazia",
-      "mp": 12,
+      "mp": 9,
       "efeito": "27 de dano híbrido fogo/Vazio (base23, +4 potência INT15)",
       "limite": "1x por combate",
       "custo_variavel": false
@@ -166,54 +163,46 @@
     {
       "id": "corte-do-elo",
       "nome": "Corte do Elo",
-      "mp": 12,
-      "custo_variavel": true,
-      "efeito": "Separação espiritual experimental, custa12+MP, alto risco"
-    },
-    {
-      "id": "manto-da-chama-negra-ii",
-      "nome": "Manto da Chama Negra III",
       "mp": 9,
-      "efeito": "+8 DEF por até6 turnos (base Manto III +4DEF, +4 potência INT15)",
-      "limite": "1x por combate; inativo; encerra antes se instabilidade anormal",
-      "custo_variavel": false
+      "custo_variavel": true,
+      "efeito": "Separação espiritual experimental, custo-base efetivo9+MP variável, alto risco."
     },
     {
       "id": "levitacao-runica-ii",
       "nome": "Levitação Rúnica II",
-      "mp": 6,
+      "mp": 3,
       "efeito": "Permite levitar verticalmente o próprio corpo ou um objeto manejável e controlar subida e descida por até3 turnos; não concede deslocamento horizontal livre, transporte de outras pessoas ou de cargas pesadas.",
       "custo_variavel": false
     },
     {
       "id": "lanca-de-chama-negra-i",
       "nome": "Lança de Chama Negra I",
-      "mp": 9,
+      "mp": 6,
       "efeito": "23 de dano mágico de Chama Negra (base19 +4 potência INT15) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
       "custo_variavel": false
     },
     {
       "id": "voo-gravito-eolico-i",
-      "nome": "Voo Grávito-Eólico II",
-      "mp": 8,
-      "efeito": "Voo autônomo individual por até5 turnos, deslocamento controlado até6m/turno com curvas e realinhamentos, pouso dinâmico por desaceleração; altitude segura demonstrada até2m. NÃO voo contínuo, viagem longa, altitude alta, passageiros, tempestades, esquiva automática ou recast seguro em pleno ar.",
-      "limite": "8MP por conjuração; 5turnos, até6m/turno, altura segura até2m. Exige novas pesquisas para travessias longas, grande altitude, vento forte ou prolongamento além de5 turnos.",
+      "nome": "Voo Grávito-Eólico III",
+      "mp": 7,
+      "efeito": "Voo individual até10 turnos, até10m/turno, altitude segura5m, curvas e pouso controlado.",
+      "limite": "7MP efetivos; sem recast em pleno ar, viagem contínua, tempestades, passageiros ou esquiva automática.",
       "custo_variavel": false
     },
     {
       "id": "lume-errante-longa-duracao-i",
       "nome": "Lume Errante — Longa Duração I",
-      "mp": 14,
+      "mp": 11,
       "efeito": "Esfera luminosa móvel acompanha conjurador, iluminação raio15m por até180min; dissipação segura ao término.",
       "limite": "14MP por conjuração, até3h; não atravessa obstáculos, não concede visão absoluta ou proteção; sem manutenção ilimitada. Lume convencional continua disponível.",
       "custo_variavel": false
     },
     {
       "id": "manto-da-egide-negra-i",
-      "nome": "Manto da Égide Negra I",
-      "mp": 16,
-      "efeito": "+8 DEF por até6 turnos; reserva cumulativa de absorção15 pontos por conjuração, após RD quando aplicável; sustentação independente após esgotamento.",
-      "limite": "1x por combate, uso compartilhado com Manto da Chama Negra III; não acumula com Manto III nem Barreira Rúnica no mesmo impacto. Reserva não regenera, dano excedente segue normalmente, sem reflexão, conversão em MP, imunidade ou absorção de custos/condições. Encerra diante de instabilidade anormal. Manto III preservado. Carga etérica controlada demonstrada, golpe físico real ainda não recebido com Égide.",
+      "nome": "Manto da Égide Negra II",
+      "mp": 15,
+      "efeito": "+10 DEF por até8 turnos; reserva cumulativa25 após RD aplicável; sustentação independente após esgotamento.",
+      "limite": "15MP efetivos,1x/combate, sem regeneração, reflexão, conversão MP, imunidade, absorção de custos/condições ou acúmulo com predecessoras.",
       "custo_variavel": false
     }
   ],
@@ -292,11 +281,11 @@
     {
       "id": "chamas",
       "nome": "Chamas",
-      "titulo": "Mestre das Chamas",
-      "grau": 3,
+      "titulo": "Veterano das Chamas",
+      "grau": 4,
       "proximo_marco": "Validar fragmentação, convergência e outras aplicações variadas.",
-      "justificativa": "Manto III, Lança I, Corte da Chama Vazia, pesquisa e combate.",
-      "bonus": 3
+      "justificativa": "Manto III, Lança I, Corte da Chama Vazia, pesquisa e combate. C836 compressão e modelagem/dissipação, amplo histórico.",
+      "bonus": 4
     },
     {
       "id": "esgrima",
@@ -364,20 +353,20 @@
     {
       "id": "combate-arcano",
       "nome": "Combate Arcano",
-      "titulo": "Estudioso do Combate Arcano",
-      "grau": 2,
+      "titulo": "Mestre do Combate Arcano",
+      "grau": 3,
       "proximo_marco": "Validar uma técnica híbrida nova, repetível e adaptável.",
-      "justificativa": "Sincronia espada-magia, Convergência Controlada e aplicação real de voo e ataque.",
-      "bonus": 2
+      "justificativa": "Sincronia espada-magia, Convergência Controlada e aplicação real de voo e ataque. C836 Cadência Dupla I validada.",
+      "bonus": 3
     },
     {
       "id": "esquiva",
       "nome": "Esquiva",
-      "titulo": "Estudioso da Esquiva",
-      "grau": 2,
+      "titulo": "Mestre da Esquiva",
+      "grau": 3,
       "proximo_marco": "Validar aperfeiçoamento defensivo significativo e reprodução em condições variadas ou combate real.",
-      "justificativa": "Evasão real C470 e treino de evasões variadas C738, sucesso26/17 e excepcional28/18.",
-      "bonus": 2
+      "justificativa": "Evasão real C470 e treino de evasões variadas C738, sucesso26/17 e excepcional28/18. C836 reflexos excepcional30/18.",
+      "bonus": 3
     },
     {
       "id": "furtividade",
@@ -499,11 +488,11 @@
     {
       "id": "metamagia",
       "nome": "Metamagia",
-      "titulo": "Estudioso da Metamagia",
-      "grau": 2,
+      "titulo": "Mestre da Metamagia",
+      "grau": 3,
       "proximo_marco": "Validar modificação estrutural independente em novas famílias de feitiços.",
-      "justificativa": "Refinamento estrutural de feitiços e sustentação adaptativa em aplicações variadas.",
-      "bonus": 2
+      "justificativa": "Refinamento estrutural de feitiços e sustentação adaptativa em aplicações variadas. C836 Economia III transversal.",
+      "bonus": 3
     },
     {
       "id": "luz",
@@ -535,10 +524,55 @@
     {
       "id": "atletismo",
       "nome": "Atletismo",
-      "titulo": "Aprendiz do Atletismo",
-      "grau": 1,
+      "titulo": "Estudioso do Atletismo",
+      "grau": 2,
       "proximo_marco": "Reproduzir esforço prolongado em condições variadas, corrida, escalada ou transporte de carga pertinentes.",
-      "justificativa": "Condicionamento físico anterior C632 e treino prolongado C738 excepcional30/18, fundamentos atléticos comprovados.",
+      "justificativa": "Condicionamento físico anterior C632 e treino prolongado C738 excepcional30/18, fundamentos atléticos comprovados. C836 condicionamento reproduzido.",
+      "bonus": 2
+    },
+    {
+      "id": "agua",
+      "nome": "Água",
+      "titulo": "Aprendiz da Água",
+      "grau": 1,
+      "proximo_marco": "Aprofundar e validar aplicações próprias.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
+      "bonus": 1
+    },
+    {
+      "id": "terra",
+      "nome": "Terra",
+      "titulo": "Aprendiz da Terra",
+      "grau": 1,
+      "proximo_marco": "Aprofundar e validar aplicações próprias.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
+      "bonus": 1
+    },
+    {
+      "id": "vento",
+      "nome": "Vento",
+      "titulo": "Aprendiz do Vento",
+      "grau": 1,
+      "proximo_marco": "Aprofundar e validar aplicações próprias.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
+      "bonus": 1
+    },
+    {
+      "id": "gelo",
+      "nome": "Gelo",
+      "titulo": "Aprendiz do Gelo",
+      "grau": 1,
+      "proximo_marco": "Aprofundar e validar aplicações próprias.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
+      "bonus": 1
+    },
+    {
+      "id": "relampago",
+      "nome": "Relâmpago",
+      "titulo": "Aprendiz do Relâmpago",
+      "grau": 1,
+      "proximo_marco": "Aprofundar e validar aplicações próprias.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
       "bonus": 1
     }
   ],
@@ -680,7 +714,7 @@
       "nome": "Cartografia Interior da Alma Una I",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Compreender alma reunificada e cicatriz negra sem abrir vínculos, com referência corporal e separação de memória/observação/projeção",
-      "progresso": "C595 estudo31/20, mapeamento36/24, Limiar17/28 falha, reancoragem21/20, ressonância cicatriz35/25, retorno28/20; -52MP +35XP, 0HP/PE. C597 como suporte ao primeiro acesso liminar 39/30, XP novo da pesquisa Percepção Liminar Assistida I contado separadamente.",
+      "progresso": "C595 estudo31/20, mapeamento36/24, Limiar17/28 falha, reancoragem21/20, ressonância cicatriz35/25, retorno28/20; -52MP +35XP, 0HP/PE. C597 como suporte ao primeiro acesso liminar 39/30, XP novo da pesquisa Percepção Liminar Assistida I contado separadamente. C836: Alma Una duas tentativas inconclusivas, retorno seguro, sem novo poder. Cadência reproduzida sem PE. Alma Una, resistência prolongada e esgrima sob fadiga falharam; encerramento seguro.",
       "efeito_atual": "Compreende internamente unidade da própria essência e ressonância da cicatriz; nenhum bônus de combate, nova magia, projeção externa ou domínio de Visão do Limiar.",
       "condicao_para_prosseguir": "Cartografia usada com sucesso em C597, mas outros acessos exigem ensaio e recuperação."
     },
@@ -743,8 +777,8 @@
       "nome": "Voo Grávito-Eólico I",
       "categoria": "concluida_validada_aprendida",
       "objetivo": "Desenvolver voo próprio e pouso sem cabos.",
-      "progresso": "C602 voo guiado34/32 sob cabos. C608 auto-suspensão d20 1 total32/30, direção primeira2 total33/34 falha e rerrolagem5PE d20 19 total50/34 sucesso, pouso12 total43/30, MP8+8+7, +70XP.",
-      "efeito_atual": "Voo individual autônomo por até3 turnos, deslocamento controlado até6m/turno, altitude segura demonstrada até2m, pouso voluntário; não concede esquiva/defesa automática nem uso em altitude elevada, tempestades ou transporte de outros.",
+      "progresso": "C602 voo guiado34/32 sob cabos. C608 auto-suspensão d20 1 total32/30, direção primeira2 total33/34 falha e rerrolagem5PE d20 19 total50/34 sucesso, pouso12 total43/30, MP8+8+7, +70XP. C836: Voo III controle, curva, pouso em área aberta autorizada do Santuário,10turnos,10m/turno,5m altitude, base10MP.",
+      "efeito_atual": "Voo III,7MP,10turnos,10m/turno,5m altitude.",
       "condicao_para_prosseguir": "8MP por até3 turnos,6m/turno e2m altitude segura demonstrada, sem voo de longa distância ou transporte de terceiros."
     },
     {
@@ -886,8 +920,8 @@
       "nome": "Manto da Égide Negra I",
       "categoria": "concluida_validada_aprendida",
       "objetivo": "Integrar proteção defensiva sustentada com absorção de impactos em reserva independente.",
-      "progresso": "Manto da Égide Negra I — protótipo: união Manto da Chama Negra III e Barreira Rúnica mediante sustentação adaptativa e reserva de absorção separada. Primeiro ensaio reduzido 12MP, +5DEF projetada, reserva8 pontos, três ciclos, camada dupla observada sob contatos leves; segundo 16MP, +8DEF projetada até6 ciclos e reserva total15 pontos, seis ciclos, amortecimento leve controlado e dissipação sem lesão. Números de DEF e absorção integral são parâmetros teóricos, não medidos sob ameaça; impactos representativos, esgotamento da reserva e reprodução independente da versão refinada pendentes. Sem aprender magia permanente. Projeto: absorção após RD física quando aplicável, até esgotar pool único por conjuração, sem regenerar; se reserva acabar Manto pode persistir até prazo se estabilidade mantida. Não acumula com Manto III nem Barreira no mesmo impacto; compartilha uso1/combate com Manto III. Não absorve custos de recurso, condições ou efeitos sem dano; sem reflexão ou imunidade. Custo16MP estimado para versão completa. Não ativar automaticamente; só ensaio explícito com parâmetros declarados. C813–817 reprodução em combate e dissipação voluntária estável, sem absorção real. C821 estudo de dissipação seletiva, projeto teórico de isolamento sob saturação. C826 fim da manhã96: Ashborn revisou Manto da Égide Negra I no espaço livre do quintal, aplicou Dissipação Seletiva de Impactos I ao isolamento dos circuitos. DT25 d20 real14+INT15+RunasIII3+Sustentação2=34 sucesso (margem9, não excepcional segundo regra margem10); +10XP por revisão prática inédita. Sem MP nesta etapa. Primeira ativação DT28 d20 real1+20=21 falha, 16MP consumidos. Instabilidade rúnica detectada e interrompida antes da carga, nenhum dano, sem PE. Dado previamente gerado4 para etapa seguinte não utilizado, etapa não executada. Nova tentativa independente de ativação, não rerrolagem, mesma DT28 e custo16MP, d20 real9+20=29 sucesso. Duas camadas estáveis, +8DEF projetado até6 ciclos, reserva15. Nenhuma alteração de números. Ensaio experimental de pressão etérica gradual em circuito auxiliar temporário (6MP, não magia adquirida), sem atacar corpo: DT27 d20 real12+20=32 sucesso. Cargas equivalentes pós-RD aplicadas ao circuito de absorção6 e9, reserva15→9→0, ambas absorvidas integralmente. Camada externa sustentada independentemente após saturação até encerramento seguro, sem refluxo, dano ou dano ao quintal. Carga etérica representativa, não golpe físico real; regra RD antes de absorção mantida, sem afirmar resistência a tipos desconhecidos. Junto com C808, C813–817, comprova reprodução, capacidade integral, saturação e dissipação no escopo demonstrado. Manto da Égide Negra I aprendido permanentemente, 16MP,+8DEF até6 turnos, reserva cumulativa15 por conjuração, após RD quando aplicável, uso1/combate compartilhado com Manto III, não acumular com Manto III nem Barreira no mesmo impacto. Sem regeneração, reflexão, conversão MP, imunidade ou absorção de custos/condições. Manto III preservado. +30XP validação e conclusão inéditas. Nenhum bônus mecânico adicional da teoria; aplicação à Ruptura ainda pendente. Sem efeito ativo.",
-      "efeito_atual": "Magia permanente 16MP, +8DEF até6 turnos, reserva15 após RD, uso compartilhado1/combate Manto III; sem acúmulo com Manto III ou Barreira no mesmo impacto.",
+      "progresso": "Manto da Égide Negra I — protótipo: união Manto da Chama Negra III e Barreira Rúnica mediante sustentação adaptativa e reserva de absorção separada. Primeiro ensaio reduzido 12MP, +5DEF projetada, reserva8 pontos, três ciclos, camada dupla observada sob contatos leves; segundo 16MP, +8DEF projetada até6 ciclos e reserva total15 pontos, seis ciclos, amortecimento leve controlado e dissipação sem lesão. Números de DEF e absorção integral são parâmetros teóricos, não medidos sob ameaça; impactos representativos, esgotamento da reserva e reprodução independente da versão refinada pendentes. Sem aprender magia permanente. Projeto: absorção após RD física quando aplicável, até esgotar pool único por conjuração, sem regenerar; se reserva acabar Manto pode persistir até prazo se estabilidade mantida. Não acumula com Manto III nem Barreira no mesmo impacto; compartilha uso1/combate com Manto III. Não absorve custos de recurso, condições ou efeitos sem dano; sem reflexão ou imunidade. Custo16MP estimado para versão completa. Não ativar automaticamente; só ensaio explícito com parâmetros declarados. C813–817 reprodução em combate e dissipação voluntária estável, sem absorção real. C821 estudo de dissipação seletiva, projeto teórico de isolamento sob saturação. C826 fim da manhã96: Ashborn revisou Manto da Égide Negra I no espaço livre do quintal, aplicou Dissipação Seletiva de Impactos I ao isolamento dos circuitos. DT25 d20 real14+INT15+RunasIII3+Sustentação2=34 sucesso (margem9, não excepcional segundo regra margem10); +10XP por revisão prática inédita. Sem MP nesta etapa. Primeira ativação DT28 d20 real1+20=21 falha, 16MP consumidos. Instabilidade rúnica detectada e interrompida antes da carga, nenhum dano, sem PE. Dado previamente gerado4 para etapa seguinte não utilizado, etapa não executada. Nova tentativa independente de ativação, não rerrolagem, mesma DT28 e custo16MP, d20 real9+20=29 sucesso. Duas camadas estáveis, +8DEF projetado até6 ciclos, reserva15. Nenhuma alteração de números. Ensaio experimental de pressão etérica gradual em circuito auxiliar temporário (6MP, não magia adquirida), sem atacar corpo: DT27 d20 real12+20=32 sucesso. Cargas equivalentes pós-RD aplicadas ao circuito de absorção6 e9, reserva15→9→0, ambas absorvidas integralmente. Camada externa sustentada independentemente após saturação até encerramento seguro, sem refluxo, dano ou dano ao quintal. Carga etérica representativa, não golpe físico real; regra RD antes de absorção mantida, sem afirmar resistência a tipos desconhecidos. Junto com C808, C813–817, comprova reprodução, capacidade integral, saturação e dissipação no escopo demonstrado. Manto da Égide Negra I aprendido permanentemente, 16MP,+8DEF até6 turnos, reserva cumulativa15 por conjuração, após RD quando aplicável, uso1/combate compartilhado com Manto III, não acumular com Manto III nem Barreira no mesmo impacto. Sem regeneração, reflexão, conversão MP, imunidade ou absorção de custos/condições. Manto III preservado. +30XP validação e conclusão inéditas. Nenhum bônus mecânico adicional da teoria; aplicação à Ruptura ainda pendente. Sem efeito ativo. C836: Égide II cargas representativas, saturação e dissipação, +10DEF, reserva25 após RD,8turnos,base18MP,1/combate. Retirar Barreira e Manto III da lista ativa; nível13.",
+      "efeito_atual": "Égide II,15MP,+10DEF,8turnos,reserva25,1/combate.",
       "condicao_para_prosseguir": "Concluída; novos aprimoramentos exigem pesquisa separada."
     },
     {
@@ -902,11 +936,11 @@
     {
       "id": "economia-eterica-controle-mana-i",
       "nome": "Princípio da Economia Etérica I",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Passiva pessoal transversal de controle de mana, aplicável a todas magias atuais e futuras após validação, sem perda de desempenho.",
-      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional. C829: jogador esclareceu explicitamente que objetivo Economia Etérica é passiva pessoal transversal, não modificação isolada por magia. Meta Grau I: -1MP em todas magias atuais e futuras após validação representativa entre escolas, mínimo1MP; custos especiais não-magia e HP/PE não reduzidos, componentes variáveis dependem de regra própria, não desconto cumulativo. Três magias já otimizadas C828 mantêm custos3/4/1, futura passiva não descontará novamente; preservar base histórica 4/5/2 ao implementar regra transversal. Não exigir teste individual de cada magia, validar famílias representativas e estabilidade. Não adquirir passiva agora; evolução ulterior possível mediante pesquisa.",
-      "efeito_atual": "Validação parcial: Projétil Arcano3MP, Barreira Rúnica4MP e Lume Errante1MP, redução incorporada sem alteração de efeito. Demais custos preservados.",
-      "condicao_para_prosseguir": "Validar famílias representativas adicionais, não cada magia; implementar passiva geral sem duplicar reduções C828."
+      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional. C829: jogador esclareceu explicitamente que objetivo Economia Etérica é passiva pessoal transversal, não modificação isolada por magia. Meta Grau I: -1MP em todas magias atuais e futuras após validação representativa entre escolas, mínimo1MP; custos especiais não-magia e HP/PE não reduzidos, componentes variáveis dependem de regra própria, não desconto cumulativo. Três magias já otimizadas C828 mantêm custos3/4/1, futura passiva não descontará novamente; preservar base histórica 4/5/2 ao implementar regra transversal. Não exigir teste individual de cada magia, validar famílias representativas e estabilidade. Não adquirir passiva agora; evolução ulterior possível mediante pesquisa. C836 graus I,II,III validados.",
+      "efeito_atual": "Economia Etérica III -3MP universal mínimo1, custos líquidos.",
+      "condicao_para_prosseguir": "Concluída na meta atual."
     },
     {
       "id": "integracao-multiescolar-i",
@@ -1972,7 +2006,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Arquivos do Santuário",
+  "local": "Casa das Violetas — Luméria",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2078,8 +2112,8 @@
       "texto": "Modelo teórico de ampliação até10MP estruturado C785. Identificar fonte pura e validar transferência segura; habilidade atual permanece até5MP."
     },
     {
-      "nome": "Manto da Égide Negra I",
-      "texto": "Concluída C826: magia permanente16MP,+8DEF6 turnos,reserva15 após RD,1/combate compartilhado Manto III, sem acúmulo com Manto III ou Barreira."
+      "nome": "Manto da Égide Negra II",
+      "texto": "C836 15MP,+10DEF8turnos,reserva25 após RD,1/combate; Barreira e Manto III retirados da lista ativa."
     },
     {
       "nome": "Convergência Arcana Controlada II",
@@ -2091,11 +2125,23 @@
     },
     {
       "nome": "Controle de mana — Economia Etérica I",
-      "texto": "C829 objetivo confirmado pelo jogador: passiva pessoal geral -1MP em todas magias atuais e futuras, mínimo1MP, sem perda de desempenho; validar famílias representativas, não cada magia. C828 Projétil3,Barreira4,Lume1 já otimizados; não duplicar desconto. Ainda não adquirida."
+      "texto": "C836 Economia Etérica III permanente, -3MP mínimo1, custos líquidos."
     },
     {
       "nome": "Integração Multiescolar I",
       "texto": "C829 esboços Passo das Cinzas, Cárcere do Eclipse e Lâmina do Horizonte Negro; projetos conceituais sem parâmetros/efeitos validados."
+    },
+    {
+      "nome": "Cadência Dupla I",
+      "texto": "Passiva: até duas ações de ataque por turno, físico+físico, físico+magia ou magia+magia, sem penalidade no segundo. Cada ataque resolve acerto, dano, custo MP e limites próprios. Alvos podem diferir. Não dá ação utilitária extra, não duplica reação, movimento ou usos limitados; não encadeia ações adicionais."
+    },
+    {
+      "nome": "Voo Grávito-Eólico III",
+      "texto": "7MP,10turnos,10m/turno,5m altitude, não transporte contínuo."
+    },
+    {
+      "nome": "Fundamentos elementais",
+      "texto": "Água,Terra,Vento,Gelo,Relâmpago Aprendiz I; sem novas magias."
     }
   ],
   "relacoes": [
@@ -2128,7 +2174,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Início tarde97: rota documental a Copa Serena (~3dias montado), investigação aberta.",
+      "texto": "Dia112 manhã: treinamento concluído em Luméria; partida Nhalor pendente.",
       "atual": true
     },
     {
@@ -2219,7 +2265,8 @@
     "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida.",
     "C832 FV09/MV06: Primeiro Limiar classificado vigília ritual, ordem de guardiões de selos/passagens e antigos caminhos rituais; sem localização ou identificação pessoal.",
     "C833 LV11: referência histórica a Nhalor e passagem de duas colunas no acesso ao Primeiro Limiar; sem rota atual confirmada.",
-    "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados."
+    "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados.",
+    "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder."
   ],
-  "retomada": "Dia97 início da tarde, Arquivos Santuário. Rota documental Luméria→nordeste→Vila da Copa Serena (~3dias montado favoráveis), buscar orientação local até bifurcação de riacho e duas colunas descritas em relato antigo; identidade/estado atuais e templo desconhecidos. +50XP C834. HP120 MP85 PE0/50 XP685/1100 total6335 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites após C828. Mochila8 tipos9 unidades, extratos C831 em posse, casa64 tipos73 unidades, custódia0. Cavalos um casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Pedidos CI01 e RCA117/C17 aguardam sem prazo. Sem almoço, viagem não iniciada. C835: Ashborn pretende partir em breve após preparativos, sem data; avisará Bibliotecário antes para esboço detalhado. Bibliotecário concordou e avisará se houver resposta restrita. Nenhuma saída da sala."
+  "retomada": "Dia112 manhã, Casa das Violetas. C836: 15 dias intensivos dia97 início tarde→dia112 manhã. Economia: Levitação e Restauração reproduzidas em exercícios controlados. Economia I transversal validada em projeção, sustentação, cura, movimento e luz, -1MP. Cadência Dupla: dois golpes físicos e espada+magia em alvo inerte. Cadência Dupla I validada em três combinações, dois ataques/turno. Condicionamento, esquiva e precisão; Atletismo II, Esquiva III, Guarda e Passada IV +6 acerto físico básico. Economia II transversal -2MP, efeitos preservados. Chamas Negras compactação, modelagem e dissipação; Chamas IV +4, sem dano automático. Voo III controle, curva, pouso em área aberta autorizada do Santuário,10turnos,10m/turno,5m altitude, base10MP. Alma Una duas tentativas inconclusivas, retorno seguro, sem novo poder. Égide II cargas representativas, saturação e dissipação, +10DEF, reserva25 após RD,8turnos,base18MP,1/combate. Retirar Barreira e Manto III da lista ativa; nível13. Aldren emprestou por três dias gratuitamente Fundamentos das Correntes Elementais e Formas da Matéria e do Frio. Água e Terra prática mínima. Vento, Gelo, Relâmpago prática mínima; cinco novas escolas Aprendiz I, sem feitiços. Economia III ensaio inicial. Livros devolvidos intactos, notas retidas. Economia III validada transversalmente -3MP mínimo1, sem desconto duplo. Cadência reproduzida sem PE. Alma Una, resistência prolongada e esgrima sob fadiga falharam; encerramento seguro. Total 1315MP,350PE,+735XP,-20ouro,15 noites. HP125/125 MP90/90 PE50/50 XP320/1200 total7070 nível13,2 pontos livres,ouro18. Sem viagem, magia elemental nova, artefato ativado ou ruptura. Preparar rota com Bibliotecário; pedidos CI01/RCA117 sem resposta confirmada. Inventário, água e cavalos preservados. Serenya em casa no café; sem pernoite Lyra presumido."
 }
