@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V628",
-  "cena": 836,
-  "proxima": 837,
+  "checkpoint": "V629",
+  "cena": 837,
+  "proxima": 838,
   "dia": 112,
   "periodo": "Manha",
   "personagem": {
@@ -12,10 +12,10 @@
     "nivel": 13,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 125,
-      "hp_max": 125,
-      "mp": 90,
-      "mp_max": 90,
+      "hp": 135,
+      "hp_max": 135,
+      "mp": 100,
+      "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
       "xp_nivel": 320,
@@ -25,12 +25,12 @@
     },
     "atributos": {
       "for": 6,
-      "des": 8,
+      "des": 10,
       "int": 15,
       "res": 11,
-      "def": 18,
+      "def": 22,
       "rd": 7,
-      "pontos_livres": 2
+      "pontos_livres": 0
     },
     "condicoes": [
       {
@@ -51,6 +51,30 @@
         "usos_disponiveis": 1,
         "recuperacao_mp_max": 5,
         "condicao": "Fonte de éter comprovadamente puro; não pode sugar fonte corrupta"
+      },
+      {
+        "id": "reflexos-agucados",
+        "nome": "Reflexos Aguçados",
+        "efeito": "+2 DEF permanente; 1/combate, reação declarada antes da rolagem inimiga: +3 DEF contra um ataque percebido, sem consumir ação de ataque.",
+        "condicao": "Marco DES 10 — passiva"
+      },
+      {
+        "id": "expansao-eterica",
+        "nome": "Expansão Etérica",
+        "efeito": "+10 MP máximos e atuais; 1/combate, recuperar até2 MP de uma conjuração ofensiva que falhou totalmente, limitado ao custo pago menos1; nunca torna magia gratuita.",
+        "condicao": "Marco INT 10 — passiva"
+      },
+      {
+        "id": "mente-arcana",
+        "nome": "Mente Arcana",
+        "efeito": "+2 nos testes de pesquisa, projeto e desenvolvimento mágico (não acerto ou conjuração normal); 1/dia, após falha de pesquisa, identificar uma causa técnica plausível se houver evidência, sem transformar falha em sucesso nem ganhar XP automático.",
+        "condicao": "Marco INT 15 — passiva"
+      },
+      {
+        "id": "corpo-temperado",
+        "nome": "Corpo Temperado",
+        "efeito": "+10 HP máximos e atuais; 1/combate, reação declarada antes do dano: +2 RD contra um golpe físico direto, mínimo1 dano.",
+        "condicao": "Marco RES 10 — passiva"
       }
     ],
     "tecnicas": [
@@ -2266,7 +2290,8 @@
     "C832 FV09/MV06: Primeiro Limiar classificado vigília ritual, ordem de guardiões de selos/passagens e antigos caminhos rituais; sem localização ou identificação pessoal.",
     "C833 LV11: referência histórica a Nhalor e passagem de duas colunas no acesso ao Primeiro Limiar; sem rota atual confirmada.",
     "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados.",
-    "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder."
+    "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
+    "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES."
   ],
-  "retomada": "Dia112 manhã, Casa das Violetas. C836: 15 dias intensivos dia97 início tarde→dia112 manhã. Economia: Levitação e Restauração reproduzidas em exercícios controlados. Economia I transversal validada em projeção, sustentação, cura, movimento e luz, -1MP. Cadência Dupla: dois golpes físicos e espada+magia em alvo inerte. Cadência Dupla I validada em três combinações, dois ataques/turno. Condicionamento, esquiva e precisão; Atletismo II, Esquiva III, Guarda e Passada IV +6 acerto físico básico. Economia II transversal -2MP, efeitos preservados. Chamas Negras compactação, modelagem e dissipação; Chamas IV +4, sem dano automático. Voo III controle, curva, pouso em área aberta autorizada do Santuário,10turnos,10m/turno,5m altitude, base10MP. Alma Una duas tentativas inconclusivas, retorno seguro, sem novo poder. Égide II cargas representativas, saturação e dissipação, +10DEF, reserva25 após RD,8turnos,base18MP,1/combate. Retirar Barreira e Manto III da lista ativa; nível13. Aldren emprestou por três dias gratuitamente Fundamentos das Correntes Elementais e Formas da Matéria e do Frio. Água e Terra prática mínima. Vento, Gelo, Relâmpago prática mínima; cinco novas escolas Aprendiz I, sem feitiços. Economia III ensaio inicial. Livros devolvidos intactos, notas retidas. Economia III validada transversalmente -3MP mínimo1, sem desconto duplo. Cadência reproduzida sem PE. Alma Una, resistência prolongada e esgrima sob fadiga falharam; encerramento seguro. Total 1315MP,350PE,+735XP,-20ouro,15 noites. HP125/125 MP90/90 PE50/50 XP320/1200 total7070 nível13,2 pontos livres,ouro18. Sem viagem, magia elemental nova, artefato ativado ou ruptura. Preparar rota com Bibliotecário; pedidos CI01/RCA117 sem resposta confirmada. Inventário, água e cavalos preservados. Serenya em casa no café; sem pernoite Lyra presumido."
+  "retomada": "Dia112 manhã, Casa das Violetas, café com Serenya, Vaelith presente. C837: jogador aprovou sistema Marcos de Atributos v1 (limiares10/15/20/25/30) e destinou os dois pontos livres do Nv13 a DES8→10. Bônus normal +2DEF e +2 iniciativa; adoção dos marcos já alcançados DES10 Reflexos Aguçados (+2DEF permanente e reação +3DEF 1/combate), INT10 Expansão Etérica (+10MP e recuperação limitada em falha ofensiva), INT15 Mente Arcana (+2 pesquisa mágica e diagnóstico de falha 1/dia), RES10 Corpo Temperado (+10HP e +2RD contra golpe físico direto 1/combate). HP135/135 MP100/100 PE50/50 DEF22 RD7, FOR6 DES10 INT15 RES11,0 pontos livres, XP320/1200 total7070 ouro18. Sem alteração de tempo, gasto, XP, magia ativa ou ação ficcional. Preparar expedição a Nhalor, avisar Bibliotecário para esboço detalhado; pedidos CI01/RCA117 sem resposta confirmada. Inventário, água e cavalos preservados. Alma Una ativa, sem corrupção."
 }
