@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V629",
-  "cena": 837,
-  "proxima": 838,
+  "checkpoint": "V630",
+  "cena": 838,
+  "proxima": 839,
   "dia": 112,
   "periodo": "Manha",
   "personagem": {
@@ -2030,7 +2030,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Casa das Violetas — Luméria",
+  "local": "Quadro Público de Serviços — Santuário de Luméria",
   "agua": {
     "total": 2,
     "tratada": 2,
@@ -2096,6 +2096,39 @@
         "Apresentar evidência e relatório"
       ],
       "concluidas": 4
+    },
+    {
+      "nome": "Salteadores da Estrada das Hortas",
+      "ouro": 18,
+      "status": "Oferta preliminar — não aceita",
+      "etapas": [
+        "Confirmar briefing e contratação",
+        "Investigar relatos e cumprir objetivo",
+        "Apresentar provas e relatório para validação"
+      ],
+      "concluidas": 0
+    },
+    {
+      "nome": "A Fera das Pedreiras Abandonadas",
+      "ouro": 26,
+      "status": "Oferta preliminar — não aceita",
+      "etapas": [
+        "Confirmar briefing e contratação",
+        "Investigar relatos e cumprir objetivo",
+        "Apresentar provas e relatório para validação"
+      ],
+      "concluidas": 0
+    },
+    {
+      "nome": "Os Uivos do Bosque Cinzento",
+      "ouro": 35,
+      "status": "Oferta preliminar — não aceita",
+      "etapas": [
+        "Confirmar briefing e contratação",
+        "Investigar relatos e cumprir objetivo",
+        "Apresentar provas e relatório para validação"
+      ],
+      "concluidas": 0
     }
   ],
   "objetivos": [
@@ -2293,5 +2326,5 @@
     "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES."
   ],
-  "retomada": "Dia112 manhã, Casa das Violetas, café com Serenya, Vaelith presente. C837: jogador aprovou sistema Marcos de Atributos v1 (limiares10/15/20/25/30) e destinou os dois pontos livres do Nv13 a DES8→10. Bônus normal +2DEF e +2 iniciativa; adoção dos marcos já alcançados DES10 Reflexos Aguçados (+2DEF permanente e reação +3DEF 1/combate), INT10 Expansão Etérica (+10MP e recuperação limitada em falha ofensiva), INT15 Mente Arcana (+2 pesquisa mágica e diagnóstico de falha 1/dia), RES10 Corpo Temperado (+10HP e +2RD contra golpe físico direto 1/combate). HP135/135 MP100/100 PE50/50 DEF22 RD7, FOR6 DES10 INT15 RES11,0 pontos livres, XP320/1200 total7070 ouro18. Sem alteração de tempo, gasto, XP, magia ativa ou ação ficcional. Preparar expedição a Nhalor, avisar Bibliotecário para esboço detalhado; pedidos CI01/RCA117 sem resposta confirmada. Inventário, água e cavalos preservados. Alma Una ativa, sem corrupção."
+  "retomada": "Dia112 manhã, Quadro Público Serviços Santuário. C838 Dia112 manhã: após café, Ashborn despediu-se de Serenya e foi a pé ao Quadro Público de Serviços de Luméria no Santuário. Funcionário reconheceu Ashborn, mostrou três anúncios recentes (Salteadores Estrada Hortas18ouro, Fera Pedreiras Abandonadas26ouro, Uivos Bosque Cinzento35ouro) e mencionou preocupação com último e falta de interessado em investigação solitária; Vaelith privadamente comentou oportunidade de testar treino. Ofertas preliminares, relatos não verificados, nenhum contrato aceito, assinatura, reserva, briefing, combate, deslocamento externo, gasto, XP ou teste. Missões antigas quitadas não reofertadas. Ashborn junto ao balcão. HP135 MP100 PE50 XP320/1200 total7070 ouro18 nível13 DEF22 RD7 FOR6 DES10 INT15 RES11,0 pontos livres, Alma Una ativa sem corrupção; Cadência Dupla I, Economia III, Égide II e Voo III permanentes; marcos DES10, INT10/15, RES10 ativos sem uso. Mochila e água de viagem inalteradas, cavalos um em casa e outro Santuário. CI01/RCA117 aguardam resposta, rota Nhalor e esboço pendentes."
 }
