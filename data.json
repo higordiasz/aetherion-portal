@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V646",
-  "cena": 854,
-  "proxima": 855,
+  "checkpoint": "V647",
+  "cena": 855,
+  "proxima": 856,
   "dia": 112,
   "periodo": "Noite",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 133,
       "hp_max": 135,
-      "mp": 51,
+      "mp": 45,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2320,7 +2320,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 noite: rodada3 concluída; Égide ativa, criatura ferida a~1m,73 dano acumulado.",
+      "texto": "Dia112 noite: rodada4 concluída; Égide ativa, criatura ferida a~2m,100 dano acumulado.",
       "atual": true
     },
     {
@@ -2429,5 +2429,5 @@
     "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
     "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas."
   ],
-  "retomada": "Dia112 noite, Pedreiras Abandonadas, rodada3 concluída, criatura ativa a~1m. C854 Dia112 noite rodada3: Ashborn aproximou-se, postura de Guarda e Passada, executou Corte da Chama Vazia e deslocamento lateral ao redor parcial da criatura, retomou guarda e Corte Rúnico via Cadência Dupla I. Movimento ordinário em terreno disponível, sem ação extra, sem bônus +6 de Guarda e Passada em ataques mágicos, sem dano físico adicional da espada. DT21 DEF predefinida. Sorteio real container Python secrets [3,2,8] na ordem dois cortes e ataque inimigo. Corte da Chama Vazia d20=3+INT15+Combate ArcanoIII3=21/21, acerto27 dano híbrido fogo/Vazio, RD física não aplica,9MP, uso único consumido. HP criatura134→107/180, dano acumulado73. Corte Rúnico d20=2+INT15+Runas e Engenharia EtéricaIII3=20/21 falha,2MP pagos, nenhum dano. Energia dissipou na placa, sem resistência nova. Expansão Etérica reação opcional não declarada, sem recuperação MP automática. Criatura girou e atacou garras d20=8+11=19/DEF32, falha, nenhum dano ou absorção. Ashborn HP133 MP62→51 PE50 XP480/1200 total7230 ouro11; Égide II ativa DEF32 RD7,6turnos restantes,reserva25/25,uso consumido; Corte Chama Vazia uso consumido; Lume ~150min. Distância~1m lateral da criatura ferida ativa. Sem PE, reação, XP, item, água ou noite. Rodada3 concluída, próxima4. FOR6 DES10 INT15 RES11 Nv13. Cavalo no posto,1,6L água tratada,11rações,3forragens. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar declaração rodada4."
+  "retomada": "Dia112 noite, Pedreiras Abandonadas, rodada4 concluída, criatura ativa a~2m. C855 Dia112 noite rodada4: Ashborn declarou aguardar investida, esquivar, Guarda e Passada com golpe físico, rodear parcialmente e Lança de Chama Negra I. Cedeu primeira ação na iniciativa apenas nesta rodada, sem ataque inimigo extra; iniciativa original mantida próxima rodada. DT20 esquiva (terreno irregular e ataque amplo), DES10+EsquivaIII3; cortes e lança DT21 DEF predefinida. Sorteio real container Python secrets [10,5,15,10] ordem ataque fera, esquiva, corte, lança. Fera ataque10+11=21/DEF32 falha; esquiva5+13=18/20 falha, Égide/DEF suficiente, nenhum dano e nenhuma absorção. Ashborn recuperou postura, ataque físico básico d20=15+DES10+EsgrimaIII3+GuardaIV6=34/21 acerto,9 físico−RD5=4 efetivo. Deslocamento lateral parcial por terreno disponível, sem bônus adicional, sem ação extra. Lança via Cadência Dupla I d20=10+INT15+ChamasIV4=29/21 acerto,23 dano mágico,6MP líquidos (base9−EconomiaIII3), sem RD física, sem dano contínuo. Dano27 na rodada, criatura HP107→80/180, acumulado100, ferida ativa. Distância final~2m lateral; sem turno inimigo adicional. Ashborn HP133 MP51→45 PE50 XP480/1200 total7230 ouro11, DEF ativa32 RD7; Égide II5turnos restantes,reserva25/25, uso consumido; Corte Chama Vazia uso consumido; Lume ~150min. Nenhuma reação limitada, PE, XP, item, água ou noite. Rodada4 concluída, próxima5. FOR6 DES10 INT15 RES11 Nv13. Cavalo no posto,1,6L água tratada,11rações,3forragens. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar declaração rodada5."
 }
