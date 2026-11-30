@@ -114,6 +114,30 @@
     "recuperacao": {
       "noites": 2,
       "necessarias": 2
+    },
+    "criticos": {
+      "fisico_corpo_a_corpo": {
+        "margem": 20,
+        "multiplicador": 2
+      },
+      "fisico_distancia": {
+        "margem": 20,
+        "multiplicador": 2
+      },
+      "magico": {
+        "margem": 19,
+        "multiplicador": 2
+      },
+      "protecao_adicional_pct": 0,
+      "marcos_ativos": [
+        {
+          "atributo": "int",
+          "limiar": 15,
+          "id": "mente-arcana",
+          "campo": "reducao_margem_magica",
+          "valor": 1
+        }
+      ]
     }
   },
   "magias": [
@@ -133,7 +157,14 @@
           "condicao": "Economia de dosagem própria reproduzida C828; efeito, precisão, duração e limites preservados.",
           "limite": "Redução já incorporada ao custo, não descontar novamente."
         }
-      ]
+      ],
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
     },
     {
       "id": "chama-errante",
@@ -147,7 +178,14 @@
           "bonus_acerto": 1,
           "limite": "Não modifica dano, custo MP ou outros feitiços"
         }
-      ]
+      ],
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
     },
     {
       "id": "restauracao",
@@ -161,7 +199,14 @@
       "nome": "Corte Rúnico",
       "mp": 2,
       "efeito": "20 de dano mágico com espada (base16, +4 potência INT15)",
-      "custo_variavel": false
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
     },
     {
       "id": "corte-da-chama-vazia",
@@ -169,7 +214,14 @@
       "mp": 9,
       "efeito": "27 de dano híbrido fogo/Vazio (base23, +4 potência INT15)",
       "limite": "1x por combate",
-      "custo_variavel": false
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
     },
     {
       "id": "lume-errante",
@@ -203,7 +255,14 @@
       "nome": "Lança de Chama Negra I",
       "mp": 6,
       "efeito": "23 de dano mágico de Chama Negra (base19 +4 potência INT15) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
-      "custo_variavel": false
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
     },
     {
       "id": "voo-gravito-eolico-i",
@@ -615,7 +674,14 @@
         "Vaelith está vinculada à arma"
       ],
       "quantidade": 1,
-      "equipado": true
+      "equipado": true,
+      "critico": {
+        "tipo": "fisico_corpo_a_corpo",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 20,
+        "multiplicador": 2
+      }
     },
     {
       "id": "odre-agua",
