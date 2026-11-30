@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V664",
-  "cena": 872,
-  "proxima": 873,
-  "dia": 113,
-  "periodo": "Anoitecer",
+  "checkpoint": "V665",
+  "cena": 873,
+  "proxima": 874,
+  "dia": 114,
+  "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -12,9 +12,9 @@
     "nivel": 13,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 107,
+      "hp": 122,
       "hp_max": 135,
-      "mp": 30,
+      "mp": 100,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2223,7 +2223,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — posto de atendimento da guarda",
+  "local": "Luméria — Praça dos Artesãos",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2410,7 +2410,7 @@
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "Coproprietária Casa das Violetas; primeira noite do casal em casa C806, café Dia94. Acolhimento de Lyra mantido, nenhum novo compromisso formal."
+      "texto": "Coproprietária Casa das Violetas; reencontro C873 após viagem, cuidados básicos, noite e café juntos. Acolhimento de Lyra mantido, sem novo compromisso formal."
     },
     {
       "nome": "Lyra",
@@ -2446,7 +2446,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia113 anoitecer: três contratos quitados; guarda consultada, bens retidos, nenhuma recompensa ativa identificada preliminarmente; nova consulta opcional Dia116.",
+      "texto": "Dia114 manhã: repouso em casa concluído, cavalo no Santuário, cotação45ouro pelos espólios na Praça dos Artesãos; consulta opcional guarda Dia116.",
       "atual": true
     },
     {
@@ -2555,5 +2555,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia113 anoitecer: guarda consultada, quatro detidos sob custódia, bens retidos, nenhuma recompensa ativa identificada preliminarmente. Nova consulta opcional Dia116. Comprovante em posse, ouro90, espólios comerciais preservados, cavalo próximo. HP107 MP30 PE50 XP845/1200. Aguardar ação."
+  "retomada": "Dia114 manhã: descansou em casa com Serenya, HP122 MP100 PE50 XP845/1200 ouro90. Cavalo no Santuário. Fabricante de armaduras ofertou45ouro pelos 26 espólios comerciais das pedreiras e bosque; nenhuma venda ainda. Aguardar aceite/negociação. Guarda: consulta opcional Dia116."
 }
