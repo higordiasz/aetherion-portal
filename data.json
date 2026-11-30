@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V635",
-  "cena": 843,
-  "proxima": 844,
+  "checkpoint": "V636",
+  "cena": 844,
+  "proxima": 845,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -12,7 +12,7 @@
     "nivel": 13,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 135,
+      "hp": 133,
       "hp_max": 135,
       "mp": 100,
       "mp_max": 100,
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: confronto iniciado, arqueiro incapacitado, três suspeitos ativos.",
+      "texto": "Dia112 tarde: rodada2 concluída, arqueiro incapacitado, espadachim A gravemente ferido, B e líder ilesos.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, combate iniciado diante construção suspeita. C843 Dia112 tarde: Ashborn sacou Lâmina do Vazio, tentou aproximação final furtiva, DT18 d20 real5+DES10+Furtividade1=16 falha; arqueiro percebeu movimento e alertou demais, sem surpresa. Iniciativa individual d20+DES: Ashborn6+10=16; arqueiro13+6=19; espadachin A20+5=25; B17+5=22; líder aparente8+7=15. A e B avançaram, ainda fora alcance no próprio turno; arqueiro disparou d20 real9+6=15 contra DEF22, falha, 0 dano. Ashborn encurtou distância ~5m, Guarda e Passada IV e Cadência Dupla I: dois cortes básicos no arqueiro, d20 real11+DES10+Esgrima3+Guarda6=30/DEF14 e d20 real20+19=39/14, ambos acertaram, 9 dano físico cada (RD0), 18 total, HP inimigo18→0, incapacitado, morte não confirmada. Arco caiu. Líder gritou ordem, desembainhou e avançou; três homens ainda ativos, próximos, nenhum ataque adicional. Rodada1 completa, próxima rodada ordem A B Ashborn líder, arqueiro incapacitado. Nenhuma magia, PE, reação, ferimento, XP (avaliar ao concluir confronto), ouro, água, noite ou item alterados. HP135 MP100 PE50 XP355/1200 total7105 ouro11 Nv13 DEF22 RD7; FOR6 DES10 INT15 RES11. Todos marcos e usos limitados intactos. Cavalo na propriedade,2 cordas emprestadas. Próxima rodada: A/B próximos, líder aproximando, arqueiro incapacitado; aguardar declaração jogador antes de resolver. Interior, caixas e número total desconhecidos."
+  "retomada": "Dia112 tarde, Estrada das Hortas, rodada2 concluída. C844 Dia112 tarde rodada2: Ashborn em postura equilibrada aguardou espadachim A e declarou esquiva. Sorteio real container Python secrets: esquiva12, A11, B20, cortes4/3, líder1. A ataque11+5=16/DEF22 falhou; esquiva12+DES10+EsquivaIII3=25/DT16 sucesso, nenhuma reação especial. B ataque20+5=25/22 acerto, dano9−RD7=2HP. Ashborn contra A: dois ataques físicos básicos com Guarda e Passada IV e Cadência Dupla I, DT15, d20=4 e3, DES10+EsgrimaIII3+Guarda6=23 e22, ambos acertam; 9−RD1=8 por golpe, 16 total, HP A20→4/20, gravemente ferido mas ativo. Líder1+7=8/22 errou. Ashborn HP135→133, MP100 PE50 XP355/1200 total7105 ouro11. Rodada2 concluída, próxima3. Arqueiro incapacitado morte não confirmada, A grave, B e líder ilesos. Todos próximos, arma empunhada. Sem magia, PE, reação especial, XP, noite, item ou água. Sem crítico automático, sem nova penalidade inimiga. Corrigido controle de usos por combate que conservava valores do combate encerrado C816: Égide II, Corte da Chama Vazia e Convergência I disponíveis no encontro atual, nenhuma ativação; consistente com C843. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Interior e caixas desconhecidos. Aguardar próxima declaração antes da rodada3."
 }
