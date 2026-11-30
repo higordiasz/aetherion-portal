@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V631",
-  "cena": 839,
-  "proxima": 840,
+  "checkpoint": "V632",
+  "cena": 840,
+  "proxima": 841,
   "dia": 112,
-  "periodo": "Manha",
+  "periodo": "Inicio da tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -20,7 +20,7 @@
       "pe_max": 50,
       "xp_nivel": 320,
       "xp_total": 7070,
-      "ouro": 18,
+      "ouro": 11,
       "xp_proximo_nivel": 1200
     },
     "atributos": {
@@ -674,7 +674,7 @@
       "propriedades": [
         "Duas unidades no checkpoint V229"
       ],
-      "quantidade": 1,
+      "quantidade": 11,
       "equipado": false
     },
     {
@@ -706,6 +706,71 @@
         "PC03 segundo lacre e custódia provisória; ET02 encaminhamento autorizado; CR04 recebimento registrado RCA117; RV117 referência avaliação e descrição genérica de lâmina etérica e consciência sapiente; CI01 remessa anexo sem recebimento confirmado."
       ],
       "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "contrato-salteadores-estrada-hortas",
+      "nome": "Contrato — Salteadores da Estrada das Hortas",
+      "categoria": "documento",
+      "descricao": "Via assinada C840: 18 ouro após validação, entrega até Dia122, retorno único. Inclui esboço/orientações aproximadas do trecho e ponto de contato.",
+      "restricoes": [
+        "Não comprova relatos, espécie, identidade, número de ameaças ou cumprimento.",
+        "Sem adiantamento; pagar só após validação."
+      ],
+      "propriedades": [
+        "Contrato confirmado com Associação dos Carreteiros, Elira Voss. Mercadorias roubadas restituídas; equipamentos apreendidos submetidos às autoridades. Captura ou neutralização conforme circunstâncias, prova e relatório. Nenhum direito presumido sobre bens alheios.",
+        "Esboço do trecho e indicação da propriedade rural próxima à ponte; ~1h a cavalo desde Luméria.",
+        "Entregue gratuitamente C840; comunicar responsável local após neutralização."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "contrato-fera-pedreiras-abandonadas",
+      "nome": "Contrato — A Fera das Pedreiras Abandonadas",
+      "categoria": "documento",
+      "descricao": "Via assinada C840: 26 ouro após validação, entrega até Dia122, retorno único. Inclui esboço/orientações aproximadas do trecho e ponto de contato.",
+      "restricoes": [
+        "Não comprova relatos, espécie, identidade, número de ameaças ou cumprimento.",
+        "Sem adiantamento; pagar só após validação."
+      ],
+      "propriedades": [
+        "Contrato confirmado com encarregado da pedreira em atividade, adulto sem nome informado. Identificar e neutralizar ameaça confirmada, apresentar evidência e relatório. Materiais da criatura podem ser recolhidos respeitando propriedade alheia.",
+        "Indicação de entrada antiga e posto dos trabalhadores; caminho de ligação a partir da Estrada das Hortas assinalado de forma aproximada, não percorrido.",
+        "Entregue gratuitamente C840; comunicar responsável local após neutralização."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "contrato-uivos-bosque-cinzento",
+      "nome": "Contrato — Os Uivos do Bosque Cinzento",
+      "categoria": "documento",
+      "descricao": "Via assinada C840: 35 ouro após validação, entrega até Dia122, retorno único. Inclui esboço/orientações aproximadas do trecho e ponto de contato.",
+      "restricoes": [
+        "Não comprova relatos, espécie, identidade, número de ameaças ou cumprimento.",
+        "Sem adiantamento; pagar só após validação."
+      ],
+      "propriedades": [
+        "Contrato confirmado com representante adulto dos carvoeiros, sem nome informado. Investigar origem, neutralizar ameaças confirmadas, restabelecer segurança local; espólios de criaturas abatidas permitidos respeitando propriedade alheia.",
+        "Indicação do acampamento dos carvoeiros e ligação aproximada a partir da região das pedreiras; não percorrida.",
+        "Entregue gratuitamente C840; comunicar responsável local após neutralização."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "forragem-viagem",
+      "nome": "Forragem de viagem",
+      "categoria": "consumivel",
+      "descricao": "Porção suplementar de alimento seco para montaria, complementa pastagem adequada; não representa alimentação diária completa.",
+      "restricoes": [
+        "Verificar pastagem, água e repouso do cavalo; consumir e descontar porções quando utilizadas."
+      ],
+      "propriedades": [
+        "Três porções compradas C840 por2ouro total."
+      ],
+      "quantidade": 3,
       "equipado": false
     }
   ],
@@ -2030,10 +2095,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Quadro Público de Serviços — Santuário de Luméria",
+  "local": "Estrada das Hortas — propriedade rural indicada",
   "agua": {
-    "total": 2,
-    "tratada": 2,
+    "total": 2.2,
+    "tratada": 2.2,
     "bruta": 0
   },
   "missoes": [
@@ -2100,35 +2165,38 @@
     {
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
-      "status": "Oferta preliminar — não aceita",
+      "prazo": 122,
+      "status": "Aceita — em execução",
       "etapas": [
-        "Confirmar briefing e contratação",
-        "Investigar relatos e cumprir objetivo",
-        "Apresentar provas e relatório para validação"
+        "Briefing e contratação",
+        "Investigar relatos e cumprir objetivo; avisar responsável local",
+        "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 0
+      "concluidas": 1
     },
     {
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
-      "status": "Oferta preliminar — não aceita",
+      "prazo": 122,
+      "status": "Aceita — em execução",
       "etapas": [
-        "Confirmar briefing e contratação",
-        "Investigar relatos e cumprir objetivo",
-        "Apresentar provas e relatório para validação"
+        "Briefing e contratação",
+        "Investigar relatos e cumprir objetivo; avisar responsável local",
+        "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 0
+      "concluidas": 1
     },
     {
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
-      "status": "Oferta preliminar — não aceita",
+      "prazo": 122,
+      "status": "Aceita — em execução",
       "etapas": [
-        "Confirmar briefing e contratação",
-        "Investigar relatos e cumprir objetivo",
-        "Apresentar provas e relatório para validação"
+        "Briefing e contratação",
+        "Investigar relatos e cumprir objetivo; avisar responsável local",
+        "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 0
+      "concluidas": 1
     }
   ],
   "objetivos": [
@@ -2230,9 +2298,24 @@
   ],
   "rota": [
     {
+      "nome": "Estrada das Hortas",
+      "texto": "Dia112 início tarde: chegou ao acesso da propriedade indicada por Elira, testemunha pendente.",
+      "atual": true
+    },
+    {
+      "nome": "Pedreiras Abandonadas",
+      "texto": "Segunda etapa planejada, orientações aproximadas, não percorrida.",
+      "atual": false
+    },
+    {
+      "nome": "Bosque Cinzento",
+      "texto": "Terceira etapa planejada, acampamento dos carvoeiros indicado, não percorrido.",
+      "atual": false
+    },
+    {
       "nome": "Luméria",
       "texto": "Dia112 manhã: treinamento concluído em Luméria; partida Nhalor pendente.",
-      "atual": true
+      "atual": false
     },
     {
       "nome": "Currais do Vale Baixo",
@@ -2326,5 +2409,5 @@
     "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES."
   ],
-  "retomada": "Dia112 manhã, Quadro Público de Serviços. C839 Dia112 manhã, Quadro Público: Ashborn perguntou 'Posso aceitar as 3 tarefas?'. Funcionário respondeu afirmativamente em princípio pelo histórico favorável, ressalvou necessidade de ajustar prazos com contratantes para evitar compromissos simultâneos incompatíveis e ofereceu encaminhamento aos três responsáveis ainda nesta manhã. Valores anunciados 18+26+35=79 ouro, duração individual somada 4–7 dias estimados, não prazo garantido. Vaelith sugeriu privadamente deixar Bosque por último para avaliar habilidades antes de ameaça mais imprevisível. Pergunta de possibilidade não equivale a aceite, nenhuma contratação, reserva, briefing, viagem, teste, XP, recurso ou noite. Aguardando decisão expressa sobre encaminhamento e ordem dos briefings. HP135 MP100 PE50 XP320/1200 total7070 ouro18 nível13 DEF22 RD7 FOR6 DES10 INT15 RES11; Alma Una ativa sem corrupção. Nenhuma reação ou uso limitado gasto. CI01/RCA117 pendentes, esboço Nhalor pendente."
+  "retomada": "Dia112 início da tarde, Estrada das Hortas, entrada da propriedade rural indicada por Elira, cavalo sob Ashborn e Vaelith espectral habitual. C840 Dia112 manhã→inicio_da_tarde: funcionário encaminhou Ashborn aos três responsáveis. Vigências, termos e briefings confirmados; contratos assinados, vias com orientações gratuitas, prazo comum Dia122, retorno único após Salteadores→Pedreiras→Bosque, aviso ao responsável local após neutralização. Salteadores da Estrada das Hortas: Ataques próximos a antiga ponte de madeira; condutor acredita ter visto quatro homens, não conseguiu ver todos; propriedade rural indicada para entrevista com testemunha, ainda não realizada. Mercadorias roubadas restituídas; equipamentos apreendidos submetidos às autoridades. Captura ou neutralização conforme circunstâncias, prova e relatório. Nenhum direito presumido sobre bens alheios. Esboço do trecho e indicação da propriedade rural próxima à ponte; ~1h a cavalo desde Luméria. A Fera das Pedreiras Abandonadas: Criatura avistada nas antigas escavações, marcas nas pedras, restos de dois animais de carga; trabalhadores evitaram aquela área. Espécie, quantidade, capacidades e autoria não confirmadas. Identificar e neutralizar ameaça confirmada, apresentar evidência e relatório. Materiais da criatura podem ser recolhidos respeitando propriedade alheia. Indicação de entrada antiga e posto dos trabalhadores; caminho de ligação a partir da Estrada das Hortas assinalado de forma aproximada, não percorrido. Os Uivos do Bosque Cinzento: Uivos em pontos diferentes, rastros de tamanhos distintos, um caçador relatou luz azulada sem identificação. Sem alcateia, espécie ou magia confirmada. Investigar origem, neutralizar ameaças confirmadas, restabelecer segurança local; espólios de criaturas abatidas permitidos respeitando propriedade alheia. Indicação do acampamento dos carvoeiros e ligação aproximada a partir da região das pedreiras; não percorrida. Total proposto79ouro, pagamentos independentes após validação, zero recebido. Mercado Arcadas: comprou10 rações (5 pacotes de2 porções a1ouro, referência C739) por5ouro e 3 porções suplementares de forragem por2ouro, total7ouro, saldo11; abasteceu gratuitamente os odres2→2,5L. Avisou Serenya em casa sobre percurso e prazo, almoçaram, abraço/beijo recíprocos e despedida, sem prometer retorno exato; Vaelith segue junto. Retirou cavalo próprio estabulado no Santuário, conferiu arreios e acomodou bagagem, segundo ficou na Casa. Partiu montado após almoço e chegou cerca1h depois à entrada da propriedade rural indicada na Estrada das Hortas; consumo0,3L durante viagem, saldo2,2L tratada,11 rações e3 forragens. Nenhuma ração/forragem consumida nesta cena, refeição em casa, nenhum ataque, teste, XP, dano, mana, PE ou noite. Nenhuma entrevista ou investigação de campo iniciada. HP135 MP100 PE50 XP320/1200 total7070 ouro11 nível13 DEF22 RD7, atributos FOR6 DES10 INT15 RES11,0 pontos livres. Reações intactas. Próximo conversar com condutor testemunha, depois investigar ponte. CI01/RCA117 aguardam resposta, expedição Nhalor pendente."
 }
