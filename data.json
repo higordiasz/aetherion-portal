@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V638",
-  "cena": 846,
-  "proxima": 847,
+  "checkpoint": "V639",
+  "cena": 847,
+  "proxima": 848,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: rodada4 concluída, três suspeitos incapacitados, líder aparente único visível ativo.",
+      "texto": "Dia112 tarde: rodada5 concluída, três suspeitos incapacitados, líder ferido e ativo.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, rodada4 concluída. C846 Dia112 tarde rodada4: Ashborn manteve postura equilibrada, declarou esquivar ou bloquear e dois cortes em B. Dados reais container Python secrets lote [8,11,4,19,1] para ataque B, esquiva B, cortes1/2, ataque líder; dado adicional2 para esquiva líder. B ataque8+5=13/DEF22 falha, esquiva11+DES10+EsquivaIII3=24/DT16 sucesso. Dois ataques físicos básicos Guarda e Passada IV e Cadência Dupla I contra B, d20=4 e19 +DES10+Esgrima3+Guarda6=23 e38/DEF15, ambos acerto, 9−RD1=8 cada, 16 nominal, HP B12→0 incapacitado, morte não confirmada. Líder ataque1+7=8/DEF22 falha; esquiva2+13=15/DT18 falha, bloqueio por DEF, sem dano. Líder recuou ligeiramente, ainda ativo a curta distância, sem fuga ou rendição. Arqueiro, A e B incapacitados, morte não confirmada; líder único adversário visível ativo e ileso. HP133 MP100 PE50 XP355/1200 total7105 ouro11. Rodada4 concluída, próxima5. Sem magia, PE, reação especial, XP, noite, item ou água. Interior, caixas e número total desconhecidos. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Aguardar declaração para rodada5."
+  "retomada": "Dia112 tarde, Estrada das Hortas, rodada5 concluída. C847 Dia112 tarde rodada5: Ashborn disse 'Agora é sua hora', entrou em guarda, desferiu corte e passada lateral, recuperou postura e desferiu segundo corte com nova passada. Guarda e Passada IV e Cadência Dupla I, d20 reais container secrets [17,14,13] na ordem cortes1/2 e ataque líder. Cortes17+DES10+EsgrimaIII3+Guarda6=36/DEF16 e14+19=33/16, ambos acertos,9−RD2=7 cada,14 efetivo total, HP líder28→14/28, ferido e ativo. Passadas são movimentação narrativa, sem ação extra ou bônus DEF. Líder contra-atacou13+7=20/DEF22, bloqueado, sem dano. Arqueiro, A e B incapacitados, mortes não confirmadas. HP133 MP100 PE50 XP355/1200 total7105 ouro11, rodada5 concluída, próxima6. Sem magia, PE, reação especial, XP, item, água ou noite. Interior e caixas desconhecidos. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Aguardar declaração para rodada6."
 }
