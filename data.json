@@ -28,7 +28,7 @@
       "des": 10,
       "int": 15,
       "res": 11,
-      "def": 22,
+      "def": 15,
       "rd": 7,
       "pontos_livres": 0
     },
@@ -155,14 +155,14 @@
       },
       "ocupados": {
         "cabeca": null,
-        "capa": null,
+        "capa": "capa-comum-ashborn",
         "colar": null,
-        "torso": null,
+        "torso": "tunica-comum-ashborn",
         "luvas": null,
         "anel_1": null,
         "anel_2": null,
-        "pernas": null,
-        "botas": null,
+        "pernas": "calca-comum-ashborn",
+        "botas": "botas-comuns-ashborn",
         "mao_principal": "lamina-do-vazio",
         "mao_secundaria": null
       },
@@ -174,6 +174,14 @@
         "lendario",
         "mitico"
       ]
+    },
+    "defesa": {
+      "base": 5,
+      "destreza": 5,
+      "marcos": 2,
+      "natural": 12,
+      "equipamentos": 3,
+      "total": 15
     }
   },
   "magias": [
@@ -711,19 +719,19 @@
       ],
       "quantidade": 1,
       "equipado": true,
-      "equipamento": {
-        "slots_permitidos": [
-          "mao_principal",
-          "mao_secundaria"
-        ],
-        "duas_maos": false
-      },
       "critico": {
         "tipo": "fisico_corpo_a_corpo",
         "margem_base": 20,
         "multiplicador_base": 2,
         "margem": 20,
         "multiplicador": 2
+      },
+      "equipamento": {
+        "slots_permitidos": [
+          "mao_principal",
+          "mao_secundaria"
+        ],
+        "duas_maos": false
       }
     },
     {
@@ -1009,6 +1017,94 @@
       ],
       "quantidade": 3,
       "equipado": false
+    },
+    {
+      "id": "capa-comum-ashborn",
+      "nome": "Capa comum de viagem",
+      "categoria": "vestuario",
+      "descricao": "Capa simples do vestuário habitual de mago/espadachim; proteção leve.",
+      "restricoes": [
+        "Sem encantamento, bônus de RD ou atributos."
+      ],
+      "propriedades": [
+        "+1 DEF enquanto equipado"
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "capa"
+        ],
+        "duas_maos": false,
+        "bonus_def": 1
+      }
+    },
+    {
+      "id": "tunica-comum-ashborn",
+      "nome": "Túnica comum de espadachim",
+      "categoria": "vestuario",
+      "descricao": "Veste cotidiana de tecido, sem armadura ou encantamento.",
+      "restricoes": [
+        "Sem encantamento, bônus de RD ou atributos."
+      ],
+      "propriedades": [
+        "+1 DEF enquanto equipado"
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "torso"
+        ],
+        "duas_maos": false,
+        "bonus_def": 1
+      }
+    },
+    {
+      "id": "calca-comum-ashborn",
+      "nome": "Calça comum de viagem",
+      "categoria": "vestuario",
+      "descricao": "Calça cotidiana, sem proteção mecânica adicional.",
+      "restricoes": [
+        "Sem encantamento, bônus de RD ou atributos."
+      ],
+      "propriedades": [
+        "Sem bônus de DEF"
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "pernas"
+        ],
+        "duas_maos": false,
+        "bonus_def": 0
+      }
+    },
+    {
+      "id": "botas-comuns-ashborn",
+      "nome": "Botas comuns de viagem",
+      "categoria": "vestuario",
+      "descricao": "Calçado de viagem simples, sem encantamento.",
+      "restricoes": [
+        "Sem encantamento, bônus de RD ou atributos."
+      ],
+      "propriedades": [
+        "+1 DEF enquanto equipado"
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "botas"
+        ],
+        "duas_maos": false,
+        "bonus_def": 1
+      }
     }
   ],
   "cavalos": 2,
