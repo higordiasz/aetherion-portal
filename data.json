@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V625",
-  "cena": 833,
-  "proxima": 834,
+  "checkpoint": "V626",
+  "cena": 834,
+  "proxima": 835,
   "dia": 97,
-  "periodo": "Meio dia",
+  "periodo": "Inicio da tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 85,
       "pe": 0,
       "pe_max": 50,
-      "xp_nivel": 635,
-      "xp_total": 6285,
+      "xp_nivel": 685,
+      "xp_total": 6335,
       "ouro": 38,
       "xp_proximo_nivel": 1100
     },
@@ -2063,7 +2063,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C833 LV11 associa acesso histórico às antigas margens da Floresta de Nhalor e passagem entre duas colunas. Cotejo cartográfico inconclusivo; buscar registros regionais, viajantes e monumentos. Localização atual desconhecida."
+      "texto": "C834 rota documental a nordeste de Luméria até Vila da Copa Serena (~3 dias montado em condições favoráveis); relato histórico de duas colunas junto à bifurcação de riacho em Nhalor. Identidade/estado atual do marco e templo desconhecidos; buscar orientação local."
     },
     {
       "nome": "Lar em Luméria",
@@ -2128,7 +2128,7 @@
   "rota": [
     {
       "nome": "Luméria",
-      "texto": "Meio-dia97: LV11 consultado, pista Nhalor/duas colunas; cotejo atual inconclusivo, consulta aberta.",
+      "texto": "Início tarde97: rota documental a Copa Serena (~3dias montado), investigação aberta.",
       "atual": true
     },
     {
@@ -2218,7 +2218,8 @@
     "C828: redução permanente de1MP em Projétil Arcano, Barreira Rúnica e Lume Errante, desempenho preservado; sem desconto universal.",
     "C829: Integração Multiescolar I teórica, separar funções e circuitos de integração/dissipação; três ideias de magias, nenhuma aprendida.",
     "C832 FV09/MV06: Primeiro Limiar classificado vigília ritual, ordem de guardiões de selos/passagens e antigos caminhos rituais; sem localização ou identificação pessoal.",
-    "C833 LV11: referência histórica a Nhalor e passagem de duas colunas no acesso ao Primeiro Limiar; sem rota atual confirmada."
+    "C833 LV11: referência histórica a Nhalor e passagem de duas colunas no acesso ao Primeiro Limiar; sem rota atual confirmada.",
+    "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados."
   ],
-  "retomada": "Dia97 meio-dia, sala reservada Arquivos Santuário. C833 LV11 indica acesso histórico Primeiro Limiar associado às antigas margens Floresta de Nhalor e passagem entre duas colunas de pedra, +20XP; comparação cartográfica falhou, nenhuma localização atual ou rota definida. Bibliotecário propõe registros específicos de Nhalor e inventários/relatos de monumentos. Dois pedidos CI01 e RCA117/C17 C832 protocolados, aguardam custodiante sem prazo; catálogo relíquias inconclusivo. HP120 MP85 PE0/50 XP635/1100 total6285 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites após C828. Mochila8 tipos9 unidades, extratos C831 em posse, casa64 tipos73 unidades, custódia0. Cavalos um casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Sem almoço; próxima ação livre."
+  "retomada": "Dia97 início da tarde, Arquivos Santuário. Rota documental Luméria→nordeste→Vila da Copa Serena (~3dias montado favoráveis), buscar orientação local até bifurcação de riacho e duas colunas descritas em relato antigo; identidade/estado atuais e templo desconhecidos. +50XP C834. HP120 MP85 PE0/50 XP685/1100 total6335 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites após C828. Mochila8 tipos9 unidades, extratos C831 em posse, casa64 tipos73 unidades, custódia0. Cavalos um casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Pedidos CI01 e RCA117/C17 aguardam sem prazo. Sem almoço, viagem não iniciada."
 }
