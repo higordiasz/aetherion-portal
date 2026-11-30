@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V633",
-  "cena": 841,
-  "proxima": 842,
+  "checkpoint": "V634",
+  "cena": 842,
+  "proxima": 843,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -2109,7 +2109,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Estrada das Hortas — cobertura próxima ao esconderijo suspeito",
+  "local": "Estrada das Hortas — cobertura próxima ao arqueiro",
   "agua": {
     "total": 2.2,
     "tratada": 2.2,
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: construção rural suspeita localizada após seguir rastros; Ashborn em cobertura ~30m; cavalo na propriedade do condutor.",
+      "texto": "Dia112 tarde: Ashborn em cobertura ~5m do arqueiro na construção suspeita; cavalo na propriedade.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, cobertura vegetal a~30m da construção suspeita. C841 Dia112 início da tarde→tarde: Ashborn desmontou e conversou com condutor/proprietário adulto de meia-idade (sem nome informado), na propriedade indicada por Elira. Apresentou contrato, testemunha relatou quatro homens na ponte (dois espadas, um arco, outro dava ordens), roubaram parte da carga e seguiram lado arborizado do riacho; não conhece esconderijo. Emprestou gratuitamente duas cordas resistentes ~5m cada, a devolver quando passar pela propriedade; concordou em abrigar temporariamente cavalo e bagagem de montaria, sem taxa acordada, nenhum outro bem transferido. Ashborn foi a pé ao trecho. Rastreamento DT18 d20 real16+INT15+RastreamentoII2=33 excepcional; pegadas recentes de botas e passagem fora estrada. Furtividade DT16 d20 real1+DES10+FurtividadeI1=12 falha: dois homens armados (um arqueiro) avistados junto ponte, ruído de galho chamou atenção, examinaram vegetação sem chegar à posição ou identificar Ashborn; cautelosos. Ashborn permaneceu imóvel, esperou afastamento e seguiu vestígios; DT18 d20 real18+INT15+RastreamentoII2=35 excepcional, localizou construção rural antiga parcialmente abandonada cercada árvores; quatro homens visíveis incluindo os dois anteriores, caixas empilhadas junto à construção, conteúdo desconhecido. Posição encoberta a~30m, no momento não há indicação de detecção específica de Ashborn; vigilância cautelosa, não presumir surpresa automática. Interior, número total, identidade e autoria individual não confirmados. Nenhum ataque, iniciativa, magia, PE, reação, ferimento, pagamento, noite ou conclusão de contrato. +35XP por dois feitos inéditos de reconhecimento e localização (15+20); duas cordas portadas em empréstimo; demais recursos e água inalterados. HP135 MP100 PE50 XP355/1200 total7105 ouro11 Nv13 DEF22 RD7, FOR6 DES10 INT15 RES11,0 livres. Cavalos: um temporariamente abrigado na propriedade do condutor, outro Casa das Violetas. 11rações, 3forragens e2,2L água tratada. Três contratos ativos, prazo122, ordem Salteadores→Pedreiras→Bosque, retorno único. Devolver cordas e recolher cavalo antes de partir. CI01/RCA117 e Nhalor pendentes."
+  "retomada": "Dia112 tarde, Estrada das Hortas, cobertura vegetal a~5m do arqueiro. C842 Dia112 tarde: Ashborn aproximou-se lentamente do arqueiro visível junto à construção suspeita, utilizando cobertura vegetal, sem iniciar ataque. Teste Furtividade DT18 (aproximação mais próxima e vigilância cautelosa após ruído C841), d20 real11+DES10+FurtividadeI1=22 sucesso, sem PE. Chegou a~5m do arqueiro, encoberto, sem sinal de detecção específica. Arqueiro com arco na mão, sem flecha preparada; outros três homens continuam visíveis próximos à construção, interior/número total desconhecidos. Nenhuma surpresa automática, ataque, iniciativa, XP, dano, MP/PE, noite, item ou água alterados. Cavalo ainda na propriedade, duas cordas emprestadas portadas. HP135 MP100 PE50 XP355/1200 total7105 ouro11 Nv13 DEF22 RD7, FOR6 DES10 INT15 RES11,0 livres. Três contratos ativos prazo122; recolher cavalo e devolver cordas antes de sair."
 }
