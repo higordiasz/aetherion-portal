@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V647",
-  "cena": 855,
-  "proxima": 856,
+  "checkpoint": "V648",
+  "cena": 856,
+  "proxima": 857,
   "dia": 112,
   "periodo": "Noite",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 133,
       "hp_max": 135,
-      "mp": 45,
+      "mp": 41,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2320,7 +2320,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 noite: rodada4 concluída; Égide ativa, criatura ferida a~2m,100 dano acumulado.",
+      "texto": "Dia112 noite: rodada5 concluída; Égide ativa, criatura gravemente ferida a~1m,140 dano acumulado.",
       "atual": true
     },
     {
@@ -2429,5 +2429,5 @@
     "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
     "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas."
   ],
-  "retomada": "Dia112 noite, Pedreiras Abandonadas, rodada4 concluída, criatura ativa a~2m. C855 Dia112 noite rodada4: Ashborn declarou aguardar investida, esquivar, Guarda e Passada com golpe físico, rodear parcialmente e Lança de Chama Negra I. Cedeu primeira ação na iniciativa apenas nesta rodada, sem ataque inimigo extra; iniciativa original mantida próxima rodada. DT20 esquiva (terreno irregular e ataque amplo), DES10+EsquivaIII3; cortes e lança DT21 DEF predefinida. Sorteio real container Python secrets [10,5,15,10] ordem ataque fera, esquiva, corte, lança. Fera ataque10+11=21/DEF32 falha; esquiva5+13=18/20 falha, Égide/DEF suficiente, nenhum dano e nenhuma absorção. Ashborn recuperou postura, ataque físico básico d20=15+DES10+EsgrimaIII3+GuardaIV6=34/21 acerto,9 físico−RD5=4 efetivo. Deslocamento lateral parcial por terreno disponível, sem bônus adicional, sem ação extra. Lança via Cadência Dupla I d20=10+INT15+ChamasIV4=29/21 acerto,23 dano mágico,6MP líquidos (base9−EconomiaIII3), sem RD física, sem dano contínuo. Dano27 na rodada, criatura HP107→80/180, acumulado100, ferida ativa. Distância final~2m lateral; sem turno inimigo adicional. Ashborn HP133 MP51→45 PE50 XP480/1200 total7230 ouro11, DEF ativa32 RD7; Égide II5turnos restantes,reserva25/25, uso consumido; Corte Chama Vazia uso consumido; Lume ~150min. Nenhuma reação limitada, PE, XP, item, água ou noite. Rodada4 concluída, próxima5. FOR6 DES10 INT15 RES11 Nv13. Cavalo no posto,1,6L água tratada,11rações,3forragens. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar declaração rodada5."
+  "retomada": "Dia112 noite, Pedreiras Abandonadas, rodada5 concluída, criatura ativa a~1m. C856 Dia112 noite rodada5: Ashborn declarou dois Cortes Rúnicos. Iniciativa original Ashborn27, fera23. Aproximou de~2m a~1m para dois cortes mágicos independentes via Cadência Dupla I. DT21 DEF predefinida, INT15+Runas e Engenharia EtéricaIII3. Sorteio real container Python secrets [5,5,18] na ordem corte1,corte2,ataque fera. Ambos 5+18=23/21 acertos,20 dano mágico cada,2MP líquidos cada (base5−EconomiaIII3); sem RD física, sem dano físico da espada adicional, sem Guarda e Passada em acerto mágico. Dano40 total, criatura HP80→40/180, acumulado140, gravemente ferida, ativa, sem penalidade mecânica inventada. Fera contra-atacou d20=18+11=29/DEF32, falhou; sem dano ou consumo de absorção. Ashborn HP133 MP45→41 PE50 XP480/1200 total7230 ouro11, DEF ativa32 RD7; Égide II4turnos restantes,reserva25/25,uso consumido; Corte Chama Vazia uso consumido; Lume ~150min. Distância~1m. Nenhuma reação limitada, PE, XP, item, água ou noite. Rodada5 concluída, próxima6. FOR6 DES10 INT15 RES11 Nv13. Cavalo no posto,1,6L água tratada,11rações,3forragens. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar declaração rodada6."
 }
