@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V657",
-  "cena": 865,
-  "proxima": 866,
+  "checkpoint": "V658",
+  "cena": 866,
+  "proxima": 867,
   "dia": 113,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 107,
       "hp_max": 135,
-      "mp": 54,
+      "mp": 39,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2518,5 +2518,5 @@
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas."
   ],
-  "retomada": "Rodada5: Ruptura experimental bem-sucedida,34 dano maior,6HP refluxo,15MP gastos. Maior ferida a2m, menor caída atingida pela área, morte não verificada. Égide DEF32,6turnos,reserva3. Convergência disponível, não ativada. HP107 MP54 PE50. Aguardar ação."
+  "retomada": "Rodada6: Corte da Chama Vazia e Lança acertaram maior,50 dano total,15MP gastos. Maior ferida a2m, menor incapacitada. Égide DEF32,5turnos,reserva3. Corte Chama Vazia consumido. HP107 MP39 PE50. Aguardar ação."
 }
