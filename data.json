@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V634",
-  "cena": 842,
-  "proxima": 843,
+  "checkpoint": "V635",
+  "cena": 843,
+  "proxima": 844,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -2109,7 +2109,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Estrada das Hortas — cobertura próxima ao arqueiro",
+  "local": "Estrada das Hortas — confronto diante do esconderijo",
   "agua": {
     "total": 2.2,
     "tratada": 2.2,
@@ -2180,7 +2180,7 @@
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
       "prazo": 122,
-      "status": "Em execução — esconderijo suspeito localizado",
+      "status": "Em execução — confronto iniciado",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: Ashborn em cobertura ~5m do arqueiro na construção suspeita; cavalo na propriedade.",
+      "texto": "Dia112 tarde: confronto iniciado, arqueiro incapacitado, três suspeitos ativos.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, cobertura vegetal a~5m do arqueiro. C842 Dia112 tarde: Ashborn aproximou-se lentamente do arqueiro visível junto à construção suspeita, utilizando cobertura vegetal, sem iniciar ataque. Teste Furtividade DT18 (aproximação mais próxima e vigilância cautelosa após ruído C841), d20 real11+DES10+FurtividadeI1=22 sucesso, sem PE. Chegou a~5m do arqueiro, encoberto, sem sinal de detecção específica. Arqueiro com arco na mão, sem flecha preparada; outros três homens continuam visíveis próximos à construção, interior/número total desconhecidos. Nenhuma surpresa automática, ataque, iniciativa, XP, dano, MP/PE, noite, item ou água alterados. Cavalo ainda na propriedade, duas cordas emprestadas portadas. HP135 MP100 PE50 XP355/1200 total7105 ouro11 Nv13 DEF22 RD7, FOR6 DES10 INT15 RES11,0 livres. Três contratos ativos prazo122; recolher cavalo e devolver cordas antes de sair."
+  "retomada": "Dia112 tarde, Estrada das Hortas, combate iniciado diante construção suspeita. C843 Dia112 tarde: Ashborn sacou Lâmina do Vazio, tentou aproximação final furtiva, DT18 d20 real5+DES10+Furtividade1=16 falha; arqueiro percebeu movimento e alertou demais, sem surpresa. Iniciativa individual d20+DES: Ashborn6+10=16; arqueiro13+6=19; espadachin A20+5=25; B17+5=22; líder aparente8+7=15. A e B avançaram, ainda fora alcance no próprio turno; arqueiro disparou d20 real9+6=15 contra DEF22, falha, 0 dano. Ashborn encurtou distância ~5m, Guarda e Passada IV e Cadência Dupla I: dois cortes básicos no arqueiro, d20 real11+DES10+Esgrima3+Guarda6=30/DEF14 e d20 real20+19=39/14, ambos acertaram, 9 dano físico cada (RD0), 18 total, HP inimigo18→0, incapacitado, morte não confirmada. Arco caiu. Líder gritou ordem, desembainhou e avançou; três homens ainda ativos, próximos, nenhum ataque adicional. Rodada1 completa, próxima rodada ordem A B Ashborn líder, arqueiro incapacitado. Nenhuma magia, PE, reação, ferimento, XP (avaliar ao concluir confronto), ouro, água, noite ou item alterados. HP135 MP100 PE50 XP355/1200 total7105 ouro11 Nv13 DEF22 RD7; FOR6 DES10 INT15 RES11. Todos marcos e usos limitados intactos. Cavalo na propriedade,2 cordas emprestadas. Próxima rodada: A/B próximos, líder aproximando, arqueiro incapacitado; aguardar declaração jogador antes de resolver. Interior, caixas e número total desconhecidos."
 }
