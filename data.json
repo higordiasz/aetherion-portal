@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V648",
-  "cena": 856,
-  "proxima": 857,
+  "checkpoint": "V649",
+  "cena": 857,
+  "proxima": 858,
   "dia": 112,
   "periodo": "Noite",
   "personagem": {
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 133,
       "hp_max": 135,
-      "mp": 41,
+      "mp": 37,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 480,
-      "xp_total": 7230,
+      "xp_nivel": 580,
+      "xp_total": 7330,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2194,7 +2194,7 @@
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Em execução — combate iniciado",
+      "status": "Em execução — confronto vencido, prova pendente",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2320,7 +2320,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 noite: rodada5 concluída; Égide ativa, criatura gravemente ferida a~1m,140 dano acumulado.",
+      "texto": "Dia112 noite: confronto vencido, fera incapacitada; exame, provas e aviso ao encarregado pendentes.",
       "atual": true
     },
     {
@@ -2429,5 +2429,5 @@
     "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
     "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas."
   ],
-  "retomada": "Dia112 noite, Pedreiras Abandonadas, rodada5 concluída, criatura ativa a~1m. C856 Dia112 noite rodada5: Ashborn declarou dois Cortes Rúnicos. Iniciativa original Ashborn27, fera23. Aproximou de~2m a~1m para dois cortes mágicos independentes via Cadência Dupla I. DT21 DEF predefinida, INT15+Runas e Engenharia EtéricaIII3. Sorteio real container Python secrets [5,5,18] na ordem corte1,corte2,ataque fera. Ambos 5+18=23/21 acertos,20 dano mágico cada,2MP líquidos cada (base5−EconomiaIII3); sem RD física, sem dano físico da espada adicional, sem Guarda e Passada em acerto mágico. Dano40 total, criatura HP80→40/180, acumulado140, gravemente ferida, ativa, sem penalidade mecânica inventada. Fera contra-atacou d20=18+11=29/DEF32, falhou; sem dano ou consumo de absorção. Ashborn HP133 MP45→41 PE50 XP480/1200 total7230 ouro11, DEF ativa32 RD7; Égide II4turnos restantes,reserva25/25,uso consumido; Corte Chama Vazia uso consumido; Lume ~150min. Distância~1m. Nenhuma reação limitada, PE, XP, item, água ou noite. Rodada5 concluída, próxima6. FOR6 DES10 INT15 RES11 Nv13. Cavalo no posto,1,6L água tratada,11rações,3forragens. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar declaração rodada6."
+  "retomada": "Dia112 noite, Pedreiras Abandonadas, confronto encerrado; criatura incapacitada imóvel a~1m. C857 Dia112 noite rodada6: Ashborn declarou repetir dois Cortes Rúnicos, via Cadência Dupla I. Iniciativa fixa Ashborn27 antes fera23. DT21 DEF predefinida, INT15+Runas e Engenharia EtéricaIII3. Sorteio real container Python secrets [3,6,5]; dois primeiros usados para cortes, terceiro reservado para ataque inimigo caso ativo, não utilizado. Primeiro3+18=21/21, segundo6+18=24/21, ambos acerto,20 dano mágico cada,2MP líquidos cada, sem RD física ou dano de espada adicional. Fera HP40→20→0/180, acumulado180, desabou imóvel, incapacitada, morte ainda não verificada, sem contra-ataque. Vitória do encontro, +100XP pelo confronto de risco alto (HP180, ataque11 e dano30, seis rodadas, consumo de recursos; defesa preparada evitou dano, sem bônus por dificuldade inexistente), faixa difícil limite inferior; não duplicar XP de investigação ou conclusão contratual. Vaelith elogiou proteção que resistiu sem consumir reserva. Égide II ainda ativa 3turnos restantes e reserva25/25, não regenerada nem prolongada; duração segue tempo ficcional, dissipar após duração ou declaração, sem novo combate presumido. Lume ~150min. Ashborn HP133/135 MP41→37/100 PE50/50 XP580/1200 total7330 ouro11, DEF ativa32 RD7, Lâmina empunhada. Combate encerrado, sem nova rodada. Nenhuma prova, material, morte verificada, inspeção de restos, recompensa, cura, água ou noite. Cavalo no posto, água1,6L,11rações,3forragens. Missão exige verificar ameaça e prova, avisar encarregado. FOR6 DES10 INT15 RES11 Nv13. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar decisão de Ashborn para exame da criatura e evidências."
 }
