@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V661",
-  "cena": 869,
-  "proxima": 870,
+  "checkpoint": "V662",
+  "cena": 870,
+  "proxima": 871,
   "dia": 113,
-  "periodo": "Tarde",
+  "periodo": "Anoitecer",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 107,
       "hp_max": 135,
-      "mp": 31,
+      "mp": 30,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 825,
-      "xp_total": 7575,
+      "xp_nivel": 845,
+      "xp_total": 7595,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2251,10 +2251,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Bosque Cinzento — entrada do provável abrigo",
+  "local": "Luméria — chegada à cidade",
   "agua": {
-    "total": 1.4,
-    "tratada": 1.4,
+    "total": 0.6,
+    "tratada": 0.6,
     "bruta": 0
   },
   "missoes": [
@@ -2346,13 +2346,13 @@
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
       "prazo": 122,
-      "status": "Em execução — provas recolhidas; provável abrigo localizado, interior pendente",
+      "status": "Campo concluído — responsável avisado, provas em posse; validação e pagamento pendentes",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
         "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 1
+      "concluidas": 2
     }
   ],
   "objetivos": [
@@ -2465,13 +2465,13 @@
     },
     {
       "nome": "Bosque Cinzento",
-      "texto": "Dia113 tarde: mortes confirmadas, provas e materiais recolhidos, ~200m da clareira até entrada de provável abrigo; fungos azuis luminosos observados.",
-      "atual": true
+      "texto": "Dia113: campo concluído; covil verificado, responsável avisado, provas mantidas; retorno realizado.",
+      "atual": false
     },
     {
       "nome": "Luméria",
-      "texto": "Dia112 manhã: treinamento concluído em Luméria; partida Nhalor pendente.",
-      "atual": false
+      "texto": "Dia113 anoitecer: retorno montado após três contratos; validações, pagamentos e consulta de custódia pendentes.",
+      "atual": true
     },
     {
       "nome": "Currais do Vale Baixo",
@@ -2574,7 +2574,8 @@
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas.",
     "C868: dois lupinos incapacitados após combate, sem confirmação de morte, espécie ou autoria integral; origem dos uivos/luz azul e existência de outras ameaças ainda não verificadas.",
-    "C869: duas mortes confirmadas, duas presas de prova. Provável abrigo ~200m da clareira; nenhum rastro recente de terceira criatura semelhante no trecho. Fungos emitindo luz azul na entrada, aparentemente natural, composição desconhecida; interior não explorado."
+    "C869: duas mortes confirmadas, duas presas de prova. Provável abrigo ~200m da clareira; nenhum rastro recente de terceira criatura semelhante no trecho. Fungos emitindo luz azul na entrada, aparentemente natural, composição desconhecida; interior não explorado.",
+    "C870: covil termina em cavidade natural com duas áreas de repouso, sem outra ameaça observada; fungo não recolhido. Responsável avisado, provas preservadas, campo concluído."
   ],
-  "retomada": "Dia113 tarde: duas mortes confirmadas, materiais4,2kg e duas provas recolhidos, +35XP. Provável abrigo ~200m da clareira, fungos azuis luminosos aparentemente naturais, interior não explorado. HP107 MP31 PE50, Égide expirada, DEF22, água1,4L. Aguardar ação."
+  "retomada": "Dia113 anoitecer: chegou a Luméria montado com espólios e três provas/recibos de contratos; campo dos três concluído,79ouro condicionados a validação. Covil verificado sem outra ameaça observada; fungo não recolhido. HP107 MP30 PE50 XP845/1200, água0,6L. Nenhuma magia ativa. Aguardar destino escolhido."
 }
