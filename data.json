@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V637",
-  "cena": 845,
-  "proxima": 846,
+  "checkpoint": "V638",
+  "cena": 846,
+  "proxima": 847,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: rodada3 concluída, arqueiro e espadachim A incapacitados, B ferido e líder ileso.",
+      "texto": "Dia112 tarde: rodada4 concluída, três suspeitos incapacitados, líder aparente único visível ativo.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, rodada3 concluída. C845 Dia112 tarde rodada3: Ashborn manteve postura equilibrada e declarou esquivar dos dois espadachins, atacar A e depois B. Sorteio real Python secrets na ordem ataque A9, esquiva A7, ataque B5, esquiva B5, corte A17, corte B3, ataque líder12. A ataque9+5=14/DEF22 falha, esquiva7+DES10+EsquivaIII3=20/DT16 sucesso. B ataque5+5=10/DEF22 falha, esquiva5+13=18/16 sucesso. Sem reação especial, sem bônus acumulado. Ashborn usou Guarda e Passada IV e Cadência Dupla I: A d20=17+DES10+EsgrimaIII3+Guarda6=36/15, dano9−RD1=8 nominal, HP A4→0, incapacitado, morte não confirmada. B d20=3+19=22/15, dano8, HP B20→12, ferido ativo. Líder d20=12+7=19/DEF22, falha. Nenhum dano recebido, HP133/135 MP100 PE50 XP355/1200 total7105 ouro11. Rodada3 concluída, próxima4. Arqueiro e A incapacitados, B ferido, líder ileso, ambos ativos próximos. Sem magia, PE, reação limitada, XP, noite, item, água, captura ou morte confirmada. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Interior e caixas desconhecidos. Aguardar declaração para rodada4."
+  "retomada": "Dia112 tarde, Estrada das Hortas, rodada4 concluída. C846 Dia112 tarde rodada4: Ashborn manteve postura equilibrada, declarou esquivar ou bloquear e dois cortes em B. Dados reais container Python secrets lote [8,11,4,19,1] para ataque B, esquiva B, cortes1/2, ataque líder; dado adicional2 para esquiva líder. B ataque8+5=13/DEF22 falha, esquiva11+DES10+EsquivaIII3=24/DT16 sucesso. Dois ataques físicos básicos Guarda e Passada IV e Cadência Dupla I contra B, d20=4 e19 +DES10+Esgrima3+Guarda6=23 e38/DEF15, ambos acerto, 9−RD1=8 cada, 16 nominal, HP B12→0 incapacitado, morte não confirmada. Líder ataque1+7=8/DEF22 falha; esquiva2+13=15/DT18 falha, bloqueio por DEF, sem dano. Líder recuou ligeiramente, ainda ativo a curta distância, sem fuga ou rendição. Arqueiro, A e B incapacitados, morte não confirmada; líder único adversário visível ativo e ileso. HP133 MP100 PE50 XP355/1200 total7105 ouro11. Rodada4 concluída, próxima5. Sem magia, PE, reação especial, XP, noite, item ou água. Interior, caixas e número total desconhecidos. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Aguardar declaração para rodada5."
 }
