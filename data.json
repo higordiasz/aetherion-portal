@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V660",
-  "cena": 868,
-  "proxima": 869,
+  "checkpoint": "V661",
+  "cena": 869,
+  "proxima": 870,
   "dia": 113,
-  "periodo": "Inicio da tarde",
+  "periodo": "Tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 790,
-      "xp_total": 7540,
+      "xp_nivel": 825,
+      "xp_total": 7575,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -871,6 +871,62 @@
         "Quantidade recolhida C859: 1. Peso unitário aproximado 0.55kg."
       ],
       "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "pelagem-lupinos-bosque",
+      "nome": "Porção de pelagem cinzenta lupina",
+      "categoria": "material",
+      "descricao": "Porções aproveitáveis de pelagem espessa, uma de cada criatura abatida.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou preço garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C869: 2. Peso unitário aproximado 1.6kg."
+      ],
+      "quantidade": 2,
+      "equipado": false
+    },
+    {
+      "id": "garra-lupinos-bosque",
+      "nome": "Garra lupina do Bosque Cinzento",
+      "categoria": "material",
+      "descricao": "Garras rígidas recolhidas das duas carcaças.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou preço garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C869: 6. Peso unitário aproximado 0.08kg."
+      ],
+      "quantidade": 6,
+      "equipado": false
+    },
+    {
+      "id": "presa-lupinos-bosque",
+      "nome": "Presa lupina do Bosque Cinzento",
+      "categoria": "material",
+      "descricao": "Presas resistentes selecionadas para possível comércio artesanal.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou preço garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C869: 3. Peso unitário aproximado 0.1kg."
+      ],
+      "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "prova-uivos-bosque-cinzento",
+      "nome": "Prova dos Uivos do Bosque Cinzento",
+      "categoria": "documento",
+      "descricao": "Uma presa característica de cada criatura abatida, separadas para comprovação contratual.",
+      "restricoes": [
+        "Reservar para comprovação da missão; não vender antes de validação."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C869: 2. Peso unitário aproximado 0.1kg."
+      ],
+      "quantidade": 2,
       "equipado": false
     }
   ],
@@ -2195,10 +2251,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Bosque Cinzento — clareira após combate",
+  "local": "Bosque Cinzento — entrada do provável abrigo",
   "agua": {
-    "total": 1.8,
-    "tratada": 1.8,
+    "total": 1.4,
+    "tratada": 1.4,
     "bruta": 0
   },
   "missoes": [
@@ -2290,7 +2346,7 @@
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
       "prazo": 122,
-      "status": "Em execução — dois lupinos neutralizados; investigação pendente",
+      "status": "Em execução — provas recolhidas; provável abrigo localizado, interior pendente",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2409,7 +2465,7 @@
     },
     {
       "nome": "Bosque Cinzento",
-      "texto": "Dia113: confronto vencido na clareira, dois lupinos caídos; investigação e provas pendentes, cavalo no acampamento.",
+      "texto": "Dia113 tarde: mortes confirmadas, provas e materiais recolhidos, ~200m da clareira até entrada de provável abrigo; fungos azuis luminosos observados.",
       "atual": true
     },
     {
@@ -2517,7 +2573,8 @@
     "C860: encarregado recebeu relato e viu prova, pretende verificar toca. Alojamento simples gratuito no posto; direção geral dos carvoeiros confirmada, ligação ainda não percorrida.",
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas.",
-    "C868: dois lupinos incapacitados após combate, sem confirmação de morte, espécie ou autoria integral; origem dos uivos/luz azul e existência de outras ameaças ainda não verificadas."
+    "C868: dois lupinos incapacitados após combate, sem confirmação de morte, espécie ou autoria integral; origem dos uivos/luz azul e existência de outras ameaças ainda não verificadas.",
+    "C869: duas mortes confirmadas, duas presas de prova. Provável abrigo ~200m da clareira; nenhum rastro recente de terceira criatura semelhante no trecho. Fungos emitindo luz azul na entrada, aparentemente natural, composição desconhecida; interior não explorado."
   ],
-  "retomada": "Dia113 início tarde: vitória sobre dois lupinos, ambos caídos imóveis, morte não verificada. +150XP,4MP gastos. HP107 MP31 PE50 XP790/1200. Égide DEF32,3turnos,reserva3. Investigar origem dos incidentes e outras ameaças, provas e aviso pendentes. Aguardar ação."
+  "retomada": "Dia113 tarde: duas mortes confirmadas, materiais4,2kg e duas provas recolhidos, +35XP. Provável abrigo ~200m da clareira, fungos azuis luminosos aparentemente naturais, interior não explorado. HP107 MP31 PE50, Égide expirada, DEF22, água1,4L. Aguardar ação."
 }
