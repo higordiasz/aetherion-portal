@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V640",
-  "cena": 848,
-  "proxima": 849,
+  "checkpoint": "V641",
+  "cena": 849,
+  "proxima": 850,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 425,
-      "xp_total": 7175,
+      "xp_nivel": 450,
+      "xp_total": 7200,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -785,6 +785,62 @@
         "2 unidades de ~5m cada, empréstimo gratuito C841."
       ],
       "quantidade": 2,
+      "equipado": false
+    },
+    {
+      "id": "espada-apreendida-hortas",
+      "nome": "Espada comum apreendida",
+      "categoria": "arma",
+      "descricao": "Três espadas comuns dos suspeitos, recolhidas C849, condições exatas e valor não avaliados.",
+      "restricoes": [
+        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
+      ],
+      "propriedades": [
+        "C849 recolhido no esconderijo dos suspeitos; quantidade 3."
+      ],
+      "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "arco-apreendido-hortas",
+      "nome": "Arco apreendido",
+      "categoria": "arma",
+      "descricao": "Arco comum do arqueiro detido, recolhido C849, não avaliado.",
+      "restricoes": [
+        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
+      ],
+      "propriedades": [
+        "C849 recolhido no esconderijo dos suspeitos; quantidade 1."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "bolsa-moedas-apreendida-hortas",
+      "nome": "Bolsa de moedas apreendida (14 ouro)",
+      "categoria": "documento",
+      "descricao": "Bolsa de couro com 14 moedas de ouro contadas e separadas como evidência; procedência não confirmada, não integra ouro pessoal.",
+      "restricoes": [
+        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
+      ],
+      "propriedades": [
+        "C849 recolhido no esconderijo dos suspeitos; quantidade 1."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "anotacoes-comerciais-hortas",
+      "nome": "Anotações comerciais dos salteadores",
+      "categoria": "documento",
+      "descricao": "Folha com quantidades, valores e três marcas de dia relacionadas à próxima entrega; interpretação preliminar, sem identidade comprovada do comprador.",
+      "restricoes": [
+        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
+      ],
+      "propriedades": [
+        "C849 recolhido no esconderijo dos suspeitos; quantidade 1."
+      ],
+      "quantidade": 1,
       "equipado": false
     }
   ],
@@ -2109,7 +2165,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Estrada das Hortas — esconderijo suspeito, confronto encerrado",
+  "local": "Estrada das Hortas — esconderijo examinado",
   "agua": {
     "total": 2.2,
     "tratada": 2.2,
@@ -2180,7 +2236,7 @@
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
       "prazo": 122,
-      "status": "Em execução — quatro suspeitos detidos, investigação pendente",
+      "status": "Em execução — quatro detidos, evidências e mercadorias localizadas",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2313,7 +2369,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: confronto encerrado, quatro detidos vivos, líder rendido; investigação das caixas e interior pendente.",
+      "texto": "Dia112 tarde: esconderijo examinado, quatro detidos vivos; armas e evidências recolhidas, mercadorias aguardam retirada.",
       "atual": true
     },
     {
@@ -2422,7 +2478,8 @@
     "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados.",
     "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
-    "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
+    "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos.",
+    "C849: líder alega comprador itinerante de mercadorias e retorno Dia115, não confirmado. Construção examinada, quatro leitos; bens comerciais localizados, armas e bolsa14ouro sob custódia, anotações recolhidas."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, diante construção suspeita. C848 Dia112 tarde rodada6: Ashborn ofereceu rendição ao líder: 'Desista agora, ou então não continuará vivo por mais um dia.' DT12 Intimidação, FOR6+IntimidaçãoI1+vantagem4 (três aliados do alvo incapacitados, líder ferido, superioridade física demonstrada), d20 real13 sorteado via Python secrets=24, excepcional. Líder largou espada, ergueu mãos, aceitou rendição. Sem ataques adicionais, nenhuma magia/PE/reação. Combate encerrado por vitória e rendição. Ashborn afastou armas dos quatro e utilizou duas cordas emprestadas para manter os quatro sob custódia no local; não transferiu propriedade, não cortou cordas, ambas em uso indisponíveis para outro fim até liberação. Verificou que os três incapacitados respiram, feridos, nenhum óbito constatado; líder consciente ferido. Nenhum tratamento, interrogatório, revista, inspeção caixas ou interior, entrega à autoridade ou recuperação de mercadorias nesta cena. Vaelith elogiou privadamente treinamento de espada. +70XP vitória em confronto moderado contra quatro armados (alto limite da faixa30–70, seis rodadas, apenas2HP perdidos, sem magia, todos vivos); sem bônus adicional de XP pela mesma rendição, sem XP de conclusão, zero ouro pago. HP133 MP100 PE50 XP425/1200 total7175 ouro11. Sem noite, água ou forragem consumidas. Cavalo na propriedade, duas cordas em uso, ainda devem ser devolvidas; nenhum reforço observado, interior desconhecido. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Quatro detidos, três incapacitados vivos, líder rendido consciente; armas afastadas, custódia ainda de Ashborn, 2 cordas emprestadas em uso. Cavalo na propriedade. Próximo decidir tratamento/interrogatório/inspeção e encaminhamento às autoridades, avisar responsável local. Três contratos prazo122, pagamentos pendentes."
+  "retomada": "Dia112 tarde, Estrada das Hortas, construção examinada, quatro detidos vivos no exterior. C849 Dia112 tarde: Ashborn recolheu as três espadas comuns e um arco dos quatro detidos, custódia provisória para entrega às autoridades conforme C840, não propriedade nem armas equipadas. Interrogou líder sobre bens roubados, moedas e outros ocupantes. Intimidação DT15, d20 real16 (container Python secrets)+FOR6+IntimidaçãoI1+vantagem2=25 sucesso excepcional. Líder alegou mercadorias em caixas e interior, bolsa de moedas num baú, somente quatro ocupantes, roubos por semanas, comprador itinerante de mercadorias de nome verdadeiro desconhecido, retorno previsto em três dias (Dia115) segundo relato, não corroborado. Ashborn examinou caixas e entrou cautelosamente com Lâmina desembainhada, DT18 d20 real3+INT15+RastreamentoII2=20 sucesso; dois cômodos, quatro leitos improvisados, alimentos, mercadorias, baú, nenhum outro ocupante encontrado. Caixas: dois lotes de tecidos com marcas comerciais, um lote de ferramentas agrícolas; dentro, saco de grãos e pequenos volumes de mercadorias de origem incerta. Separou bens para restituição, volumes pesados permanecem reunidos no local, não creditados ao inventário pessoal, necessidade transporte/retirada. Baú: bolsa com14 moedas de ouro, recolhida lacrada como evidência sob custódia temporária, procedência incerta, não creditada ao saldo. Folha com anotações de quantidades, valores e próxima entrega indicada por três marcas de dia, recolhida como evidência, não identidade comprovada do comprador. Nenhum outro espólio de propriedade livre confirmado, nenhum artefato. Quatro detidos vivos permanecem amarrados no exterior, sem fuga percebida, armas afastadas e recolhidas, líder consciente. +25XP (10 interrogatório e15 evidências novas), sem XP repetido de vitória ou conclusão, ouro pessoal11, HP133 MP100 PE50 XP450/1200 total7200. Nenhuma magia, PE, cura, transferência à autoridade, noite, água ou ração. Cavalo na propriedade, cordas em uso. Próximo encaminhar detidos e recuperação de carga, comunicar responsável, sem retorno obrigatório à cidade entre missões. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Três contratos prazo122. Recolher cavalo e devolver cordas após liberação. CI01/RCA117 e expedição Nhalor pendentes."
 }
