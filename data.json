@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V652",
-  "cena": 860,
-  "proxima": 861,
+  "checkpoint": "V653",
+  "cena": 861,
+  "proxima": 862,
   "dia": 113,
-  "periodo": "Manha",
+  "periodo": "Inicio da tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 620,
-      "xp_total": 7370,
+      "xp_nivel": 640,
+      "xp_total": 7390,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2195,10 +2195,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Pedreiras Abandonadas — posto dos trabalhadores",
+  "local": "Bosque Cinzento — elevação junto à clareira",
   "agua": {
-    "total": 2.5,
-    "tratada": 2.5,
+    "total": 1.8,
+    "tratada": 1.8,
     "bruta": 0
   },
   "missoes": [
@@ -2290,7 +2290,7 @@
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
       "prazo": 122,
-      "status": "Aceita — em execução",
+      "status": "Em execução — duas criaturas avistadas; investigação em curso",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2405,12 +2405,12 @@
     {
       "nome": "Pedreiras Abandonadas",
       "texto": "Manhã113: campo concluído, encarregado avisado, descanso concluído no posto; prova em posse.",
-      "atual": true
+      "atual": false
     },
     {
       "nome": "Bosque Cinzento",
-      "texto": "Terceira etapa planejada, acampamento dos carvoeiros indicado, não percorrido.",
-      "atual": false
+      "texto": "Dia113: ligação ~3h montado até acampamento, ~35min a pé seguindo rastros até elevação; duas criaturas avistadas.",
+      "atual": true
     },
     {
       "nome": "Luméria",
@@ -2514,7 +2514,8 @@
     "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas.",
     "C858: morte da fera confirmada, câmara natural ~35m além da carcaça com ossos, arreios, picareta e fragmentos de placas, sem indício recente de outra criatura; demais setores não avaliados.",
     "C859: couraça rígida, espinhos, garras e presas aproveitáveis; prova separada, nenhum núcleo arcano exposto. Picareta/arreios na toca, informar trabalhadores.",
-    "C860: encarregado recebeu relato e viu prova, pretende verificar toca. Alojamento simples gratuito no posto; direção geral dos carvoeiros confirmada, ligação ainda não percorrida."
+    "C860: encarregado recebeu relato e viu prova, pretende verificar toca. Alojamento simples gratuito no posto; direção geral dos carvoeiros confirmada, ligação ainda não percorrida.",
+    "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada."
   ],
-  "retomada": "C860 Dia112 noite→Dia113 manhã: Ashborn retornou pela passagem conhecida, Lume Longa ativo, alcançou a superfície sem incidente percebido. No posto encontrou dois trabalhadores, inclusive o encarregado; informou morte da fera, mostrou espinho de prova sem entregá-lo e descreveu toca, ossos, arreios e picareta deixados, sem afirmar segurança integral ou autoria de todos os ataques. Encarregado agradeceu, pretende verificar local pela manhã e poderá atestar relato quando solicitado; vistoria não realizada nesta cena. Campo concluído, +10XP pelo encaminhamento local distinto da vitória/coleta, validação e pagamento26ouro pendentes em Luméria até Dia122. Ofereceu gratuitamente cama em alojamento simples do posto, água potável e cercado com pastagem e água para cavalo. Ashborn recuperou acesso à montaria, acomodou espólios e consumiu1 ração diária distribuída entre jantar/café,1 suplemento forragem para cavalo; bebeu água fornecida no posto sem descontar dos odres. Noite112 completa e adequada, Lume dissipado naturalmente, HP+2 por ferimentos superficiais, MP restaurado+63, PE já integral. Manhã113 abasteceu gratuitamente odres1,6→2,5L tratada (+0,9L), preparou cavalo e recebeu confirmação da direção geral do acampamento dos carvoeiros, sem percorrer trecho. HP135/135 MP100/100 PE50/50 XP620/1200 total7370 ouro11, 10 rações,2 forragens,2,5L tratada. Espólios/prova mantidos, nenhum pagamento, venda ou nova conjuração. Ashborn e Vaelith no posto, montaria pronta; terceira missão ainda não iniciada no campo."
+  "retomada": "C861 Dia113 manhã→inicio_da_tarde: Ashborn partiu montado do posto das Pedreiras Abandonadas seguindo indicação recebida, ~3h até acampamento dos carvoeiros próximo à entrada do Bosque Cinzento, sem incidente percebido. Dois trabalhadores confirmaram uivos após escurecer e pegadas encontradas ontem junto às pilhas de madeira durante o dia; indicaram trilha usada por caçadores. Cavalo e bagagem pesada/espólios acomodados temporariamente no acampamento com consentimento, prova preservada; sem venda ou entrega de itens. Ashborn seguiu a pé com Vaelith. Rastreamento DT20 INT15+RastreamentoII2, d20 real11 (container secrets)=28 sucesso: pegadas semelhantes a grandes lobos e maiores, pelos acinzentados, marcas de garras em troncos e restos recentes de pequeno animal, trilha convergente ~35min. Furtividade DT15 DES10+FurtividadeI1, d20 real16=27 excepcional: aproximação sob cobertura sem detecção percebida. Da elevação avistou dois quadrúpedes lupinos na clareira: menor ~1,8m pelagem cinzenta espessa e garras escuras a~22m, farejando restos de carcaça; maior ~3m corpo robusto, presas salientes, dorso escuro, a~30m deitado junto a árvore. Nenhuma luminosidade azulada observada, espécie, capacidades, hostilidade, número total e autoria dos incidentes não confirmados. Nenhum combate iniciado, iniciativa/estatísticas não expostas. +20XP único por rastreamento e reconhecimento furtivo inéditos, nenhum XP de combate. Consumo0,7L água tratada na viagem e caminhada, saldo1,8L,10 rações,2 forragens. HP135 MP100 PE50 XP640/1200 total7390 ouro11; sem noite, magia, PE, dano, pagamento ou coleta. Ashborn oculto atrás de cobertura, Vaelith espectral junto; próxima decisão do jogador."
 }
