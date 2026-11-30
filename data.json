@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V626",
-  "cena": 834,
-  "proxima": 835,
+  "checkpoint": "V627",
+  "cena": 835,
+  "proxima": 836,
   "dia": 97,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -2063,7 +2063,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C834 rota documental a nordeste de Luméria até Vila da Copa Serena (~3 dias montado em condições favoráveis); relato histórico de duas colunas junto à bifurcação de riacho em Nhalor. Identidade/estado atual do marco e templo desconhecidos; buscar orientação local."
+      "texto": "C834 rota documental a nordeste de Luméria até Vila da Copa Serena (~3 dias montado em condições favoráveis); relato histórico de duas colunas junto à bifurcação de riacho em Nhalor. Identidade/estado atual do marco e templo desconhecidos; buscar orientação local. C835: preparar expedição sem data; avisar Bibliotecário antes da partida para esboço detalhado."
     },
     {
       "nome": "Lar em Luméria",
@@ -2221,5 +2221,5 @@
     "C833 LV11: referência histórica a Nhalor e passagem de duas colunas no acesso ao Primeiro Limiar; sem rota atual confirmada.",
     "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados."
   ],
-  "retomada": "Dia97 início da tarde, Arquivos Santuário. Rota documental Luméria→nordeste→Vila da Copa Serena (~3dias montado favoráveis), buscar orientação local até bifurcação de riacho e duas colunas descritas em relato antigo; identidade/estado atuais e templo desconhecidos. +50XP C834. HP120 MP85 PE0/50 XP685/1100 total6335 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites após C828. Mochila8 tipos9 unidades, extratos C831 em posse, casa64 tipos73 unidades, custódia0. Cavalos um casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Pedidos CI01 e RCA117/C17 aguardam sem prazo. Sem almoço, viagem não iniciada."
+  "retomada": "Dia97 início da tarde, Arquivos Santuário. Rota documental Luméria→nordeste→Vila da Copa Serena (~3dias montado favoráveis), buscar orientação local até bifurcação de riacho e duas colunas descritas em relato antigo; identidade/estado atuais e templo desconhecidos. +50XP C834. HP120 MP85 PE0/50 XP685/1100 total6335 ouro38 nível12 DEF18 RD7,1ração2L tratada,zero poções,Sifão1/1,Alma Una ativa, sem corrupção/efeitos temporários; PE1/2 noites após C828. Mochila8 tipos9 unidades, extratos C831 em posse, casa64 tipos73 unidades, custódia0. Cavalos um casa, outro Santuário. Serenya no Santuário, Lyra/Theron última presença Santuário. Pedidos CI01 e RCA117/C17 aguardam sem prazo. Sem almoço, viagem não iniciada. C835: Ashborn pretende partir em breve após preparativos, sem data; avisará Bibliotecário antes para esboço detalhado. Bibliotecário concordou e avisará se houver resposta restrita. Nenhuma saída da sala."
 }
