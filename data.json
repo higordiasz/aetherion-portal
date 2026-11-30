@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V658",
-  "cena": 866,
-  "proxima": 867,
+  "checkpoint": "V659",
+  "cena": 867,
+  "proxima": 868,
   "dia": 113,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 107,
       "hp_max": 135,
-      "mp": 39,
+      "mp": 35,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2518,5 +2518,5 @@
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas."
   ],
-  "retomada": "Rodada6: Corte da Chama Vazia e Lança acertaram maior,50 dano total,15MP gastos. Maior ferida a2m, menor incapacitada. Égide DEF32,5turnos,reserva3. Corte Chama Vazia consumido. HP107 MP39 PE50. Aguardar ação."
+  "retomada": "Rodada7: dois Cortes Rúnicos acertaram maior,40 dano,4MP gastos. Maior gravemente ferida a2m, menor incapacitada. Égide DEF32,4turnos,reserva3. HP107 MP35 PE50. Aguardar ação."
 }
