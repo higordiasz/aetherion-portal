@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V663",
-  "cena": 871,
-  "proxima": 872,
+  "checkpoint": "V664",
+  "cena": 872,
+  "proxima": 873,
   "dia": 113,
   "periodo": "Anoitecer",
   "personagem": {
@@ -2223,7 +2223,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Associação dos Carreteiros",
+  "local": "Luméria — posto de atendimento da guarda",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2395,6 +2395,10 @@
     {
       "nome": "Fundamentos elementais",
       "texto": "Água,Terra,Vento,Gelo,Relâmpago Aprendiz I; sem novas magias."
+    },
+    {
+      "nome": "Consultar guarda — Salteadores",
+      "texto": "Nova consulta opcional Dia116 sobre liberação dos bens e eventual resultado da apuração de recompensas. Nenhum direito ou pagamento garantido."
     }
   ],
   "relacoes": [
@@ -2442,7 +2446,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia113 anoitecer: retorno e entrega dos três contratos na Associação, todos quitados79ouro. Cavalo no pátio; consulta opcional à guarda pendente.",
+      "texto": "Dia113 anoitecer: três contratos quitados; guarda consultada, bens retidos, nenhuma recompensa ativa identificada preliminarmente; nova consulta opcional Dia116.",
       "atual": true
     },
     {
@@ -2548,7 +2552,8 @@
     "C868: dois lupinos incapacitados após combate, sem confirmação de morte, espécie ou autoria integral; origem dos uivos/luz azul e existência de outras ameaças ainda não verificadas.",
     "C869: duas mortes confirmadas, duas presas de prova. Provável abrigo ~200m da clareira; nenhum rastro recente de terceira criatura semelhante no trecho. Fungos emitindo luz azul na entrada, aparentemente natural, composição desconhecida; interior não explorado.",
     "C870: covil termina em cavidade natural com duas áreas de repouso, sem outra ameaça observada; fungo não recolhido. Responsável avisado, provas preservadas, campo concluído.",
-    "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional."
+    "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
+    "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia113 anoitecer: três contratos validados e quitados,79ouro recebidos, saldo90. Espinho e duas presas de prova entregues, comprovante guarda mantido; consulta opcional à guarda sem recompensa extra confirmada. Espólios comerciais preservados, cavalo no pátio. HP107 MP30 PE50 XP845/1200. Aguardar ação."
+  "retomada": "Dia113 anoitecer: guarda consultada, quatro detidos sob custódia, bens retidos, nenhuma recompensa ativa identificada preliminarmente. Nova consulta opcional Dia116. Comprovante em posse, ouro90, espólios comerciais preservados, cavalo próximo. HP107 MP30 PE50 XP845/1200. Aguardar ação."
 }
