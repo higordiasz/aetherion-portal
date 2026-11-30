@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V662",
-  "cena": 870,
-  "proxima": 871,
+  "checkpoint": "V663",
+  "cena": 871,
+  "proxima": 872,
   "dia": 113,
   "periodo": "Anoitecer",
   "personagem": {
@@ -20,7 +20,7 @@
       "pe_max": 50,
       "xp_nivel": 845,
       "xp_total": 7595,
-      "ouro": 11,
+      "ouro": 90,
       "xp_proximo_nivel": 1200
     },
     "atributos": {
@@ -860,20 +860,6 @@
       "equipado": false
     },
     {
-      "id": "prova-fera-pedreiras",
-      "nome": "Prova da Fera das Pedreiras",
-      "categoria": "documento",
-      "descricao": "Espinho dorsal característico separado exclusivamente para comprovação da missão.",
-      "restricoes": [
-        "Reservar para comprovação da missão; não vender antes de validação."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C859: 1. Peso unitário aproximado 0.55kg."
-      ],
-      "quantidade": 1,
-      "equipado": false
-    },
-    {
       "id": "pelagem-lupinos-bosque",
       "nome": "Porção de pelagem cinzenta lupina",
       "categoria": "material",
@@ -913,20 +899,6 @@
         "Quantidade recolhida C869: 3. Peso unitário aproximado 0.1kg."
       ],
       "quantidade": 3,
-      "equipado": false
-    },
-    {
-      "id": "prova-uivos-bosque-cinzento",
-      "nome": "Prova dos Uivos do Bosque Cinzento",
-      "categoria": "documento",
-      "descricao": "Uma presa característica de cada criatura abatida, separadas para comprovação contratual.",
-      "restricoes": [
-        "Reservar para comprovação da missão; não vender antes de validação."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C869: 2. Peso unitário aproximado 0.1kg."
-      ],
-      "quantidade": 2,
       "equipado": false
     }
   ],
@@ -2251,7 +2223,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — chegada à cidade",
+  "local": "Luméria — Associação dos Carreteiros",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2322,37 +2294,37 @@
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
       "prazo": 122,
-      "status": "Campo concluído — validação e pagamento pendentes",
+      "status": "Concluída, validada e quitada — 18 ouro",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
         "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 2
+      "concluidas": 3
     },
     {
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Campo concluído — validação e pagamento pendentes",
+      "status": "Concluída, validada e quitada — 26 ouro",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
         "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 2
+      "concluidas": 3
     },
     {
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
       "prazo": 122,
-      "status": "Campo concluído — responsável avisado, provas em posse; validação e pagamento pendentes",
+      "status": "Concluída, validada e quitada — 35 ouro",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
         "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 2
+      "concluidas": 3
     }
   ],
   "objetivos": [
@@ -2470,7 +2442,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia113 anoitecer: retorno montado após três contratos; validações, pagamentos e consulta de custódia pendentes.",
+      "texto": "Dia113 anoitecer: retorno e entrega dos três contratos na Associação, todos quitados79ouro. Cavalo no pátio; consulta opcional à guarda pendente.",
       "atual": true
     },
     {
@@ -2575,7 +2547,8 @@
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas.",
     "C868: dois lupinos incapacitados após combate, sem confirmação de morte, espécie ou autoria integral; origem dos uivos/luz azul e existência de outras ameaças ainda não verificadas.",
     "C869: duas mortes confirmadas, duas presas de prova. Provável abrigo ~200m da clareira; nenhum rastro recente de terceira criatura semelhante no trecho. Fungos emitindo luz azul na entrada, aparentemente natural, composição desconhecida; interior não explorado.",
-    "C870: covil termina em cavidade natural com duas áreas de repouso, sem outra ameaça observada; fungo não recolhido. Responsável avisado, provas preservadas, campo concluído."
+    "C870: covil termina em cavidade natural com duas áreas de repouso, sem outra ameaça observada; fungo não recolhido. Responsável avisado, provas preservadas, campo concluído.",
+    "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional."
   ],
-  "retomada": "Dia113 anoitecer: chegou a Luméria montado com espólios e três provas/recibos de contratos; campo dos três concluído,79ouro condicionados a validação. Covil verificado sem outra ameaça observada; fungo não recolhido. HP107 MP30 PE50 XP845/1200, água0,6L. Nenhuma magia ativa. Aguardar destino escolhido."
+  "retomada": "Dia113 anoitecer: três contratos validados e quitados,79ouro recebidos, saldo90. Espinho e duas presas de prova entregues, comprovante guarda mantido; consulta opcional à guarda sem recompensa extra confirmada. Espólios comerciais preservados, cavalo no pátio. HP107 MP30 PE50 XP845/1200. Aguardar ação."
 }
