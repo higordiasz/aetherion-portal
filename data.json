@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V636",
-  "cena": 844,
-  "proxima": 845,
+  "checkpoint": "V637",
+  "cena": 845,
+  "proxima": 846,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: rodada2 concluída, arqueiro incapacitado, espadachim A gravemente ferido, B e líder ilesos.",
+      "texto": "Dia112 tarde: rodada3 concluída, arqueiro e espadachim A incapacitados, B ferido e líder ileso.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, rodada2 concluída. C844 Dia112 tarde rodada2: Ashborn em postura equilibrada aguardou espadachim A e declarou esquiva. Sorteio real container Python secrets: esquiva12, A11, B20, cortes4/3, líder1. A ataque11+5=16/DEF22 falhou; esquiva12+DES10+EsquivaIII3=25/DT16 sucesso, nenhuma reação especial. B ataque20+5=25/22 acerto, dano9−RD7=2HP. Ashborn contra A: dois ataques físicos básicos com Guarda e Passada IV e Cadência Dupla I, DT15, d20=4 e3, DES10+EsgrimaIII3+Guarda6=23 e22, ambos acertam; 9−RD1=8 por golpe, 16 total, HP A20→4/20, gravemente ferido mas ativo. Líder1+7=8/22 errou. Ashborn HP135→133, MP100 PE50 XP355/1200 total7105 ouro11. Rodada2 concluída, próxima3. Arqueiro incapacitado morte não confirmada, A grave, B e líder ilesos. Todos próximos, arma empunhada. Sem magia, PE, reação especial, XP, noite, item ou água. Sem crítico automático, sem nova penalidade inimiga. Corrigido controle de usos por combate que conservava valores do combate encerrado C816: Égide II, Corte da Chama Vazia e Convergência I disponíveis no encontro atual, nenhuma ativação; consistente com C843. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Interior e caixas desconhecidos. Aguardar próxima declaração antes da rodada3."
+  "retomada": "Dia112 tarde, Estrada das Hortas, rodada3 concluída. C845 Dia112 tarde rodada3: Ashborn manteve postura equilibrada e declarou esquivar dos dois espadachins, atacar A e depois B. Sorteio real Python secrets na ordem ataque A9, esquiva A7, ataque B5, esquiva B5, corte A17, corte B3, ataque líder12. A ataque9+5=14/DEF22 falha, esquiva7+DES10+EsquivaIII3=20/DT16 sucesso. B ataque5+5=10/DEF22 falha, esquiva5+13=18/16 sucesso. Sem reação especial, sem bônus acumulado. Ashborn usou Guarda e Passada IV e Cadência Dupla I: A d20=17+DES10+EsgrimaIII3+Guarda6=36/15, dano9−RD1=8 nominal, HP A4→0, incapacitado, morte não confirmada. B d20=3+19=22/15, dano8, HP B20→12, ferido ativo. Líder d20=12+7=19/DEF22, falha. Nenhum dano recebido, HP133/135 MP100 PE50 XP355/1200 total7105 ouro11. Rodada3 concluída, próxima4. Arqueiro e A incapacitados, B ferido, líder ileso, ambos ativos próximos. Sem magia, PE, reação limitada, XP, noite, item, água, captura ou morte confirmada. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Interior e caixas desconhecidos. Aguardar declaração para rodada4."
 }
