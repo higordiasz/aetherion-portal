@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V639",
-  "cena": 847,
-  "proxima": 848,
+  "checkpoint": "V640",
+  "cena": 848,
+  "proxima": 849,
   "dia": 112,
   "periodo": "Tarde",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 355,
-      "xp_total": 7105,
+      "xp_nivel": 425,
+      "xp_total": 7175,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2109,7 +2109,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Estrada das Hortas — confronto diante do esconderijo",
+  "local": "Estrada das Hortas — esconderijo suspeito, confronto encerrado",
   "agua": {
     "total": 2.2,
     "tratada": 2.2,
@@ -2180,7 +2180,7 @@
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
       "prazo": 122,
-      "status": "Em execução — confronto iniciado",
+      "status": "Em execução — quatro suspeitos detidos, investigação pendente",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2313,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: rodada5 concluída, três suspeitos incapacitados, líder ferido e ativo.",
+      "texto": "Dia112 tarde: confronto encerrado, quatro detidos vivos, líder rendido; investigação das caixas e interior pendente.",
       "atual": true
     },
     {
@@ -2424,5 +2424,5 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, rodada5 concluída. C847 Dia112 tarde rodada5: Ashborn disse 'Agora é sua hora', entrou em guarda, desferiu corte e passada lateral, recuperou postura e desferiu segundo corte com nova passada. Guarda e Passada IV e Cadência Dupla I, d20 reais container secrets [17,14,13] na ordem cortes1/2 e ataque líder. Cortes17+DES10+EsgrimaIII3+Guarda6=36/DEF16 e14+19=33/16, ambos acertos,9−RD2=7 cada,14 efetivo total, HP líder28→14/28, ferido e ativo. Passadas são movimentação narrativa, sem ação extra ou bônus DEF. Líder contra-atacou13+7=20/DEF22, bloqueado, sem dano. Arqueiro, A e B incapacitados, mortes não confirmadas. HP133 MP100 PE50 XP355/1200 total7105 ouro11, rodada5 concluída, próxima6. Sem magia, PE, reação especial, XP, item, água ou noite. Interior e caixas desconhecidos. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Cavalo na propriedade,2 cordas emprestadas, três contratos prazo122. Aguardar declaração para rodada6."
+  "retomada": "Dia112 tarde, Estrada das Hortas, diante construção suspeita. C848 Dia112 tarde rodada6: Ashborn ofereceu rendição ao líder: 'Desista agora, ou então não continuará vivo por mais um dia.' DT12 Intimidação, FOR6+IntimidaçãoI1+vantagem4 (três aliados do alvo incapacitados, líder ferido, superioridade física demonstrada), d20 real13 sorteado via Python secrets=24, excepcional. Líder largou espada, ergueu mãos, aceitou rendição. Sem ataques adicionais, nenhuma magia/PE/reação. Combate encerrado por vitória e rendição. Ashborn afastou armas dos quatro e utilizou duas cordas emprestadas para manter os quatro sob custódia no local; não transferiu propriedade, não cortou cordas, ambas em uso indisponíveis para outro fim até liberação. Verificou que os três incapacitados respiram, feridos, nenhum óbito constatado; líder consciente ferido. Nenhum tratamento, interrogatório, revista, inspeção caixas ou interior, entrega à autoridade ou recuperação de mercadorias nesta cena. Vaelith elogiou privadamente treinamento de espada. +70XP vitória em confronto moderado contra quatro armados (alto limite da faixa30–70, seis rodadas, apenas2HP perdidos, sem magia, todos vivos); sem bônus adicional de XP pela mesma rendição, sem XP de conclusão, zero ouro pago. HP133 MP100 PE50 XP425/1200 total7175 ouro11. Sem noite, água ou forragem consumidas. Cavalo na propriedade, duas cordas em uso, ainda devem ser devolvidas; nenhum reforço observado, interior desconhecido. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Quatro detidos, três incapacitados vivos, líder rendido consciente; armas afastadas, custódia ainda de Ashborn, 2 cordas emprestadas em uso. Cavalo na propriedade. Próximo decidir tratamento/interrogatório/inspeção e encaminhamento às autoridades, avisar responsável local. Três contratos prazo122, pagamentos pendentes."
 }
