@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V655",
-  "cena": 863,
-  "proxima": 864,
+  "checkpoint": "V656",
+  "cena": 864,
+  "proxima": 865,
   "dia": 113,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 113,
       "hp_max": 135,
-      "mp": 84,
+      "mp": 69,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2518,5 +2518,5 @@
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas."
   ],
-  "retomada": "Rodada3: menor caída e imóvel, morte não verificada; maior intacta em alcance2m. Dois Cortes Rúnicos acertaram,4MP gastos; mordida maior causou22HP após RD. Ashborn empunha Lâmina do Vazio. Aguardar ação."
+  "retomada": "Rodada4: Égide Negra II ativa, DEF32, reserva3/25 e7turnos. Mordida maior totalmente absorvida. Maior intacta a2m, menor incapacitada, morte não verificada. HP113 MP69 PE50. Aguardar ação."
 }
