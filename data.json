@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V653",
-  "cena": 861,
-  "proxima": 862,
+  "checkpoint": "V654",
+  "cena": 862,
+  "proxima": 863,
   "dia": 113,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 135,
       "hp_max": 135,
-      "mp": 100,
+      "mp": 88,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2195,7 +2195,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Bosque Cinzento — elevação junto à clareira",
+  "local": "Bosque Cinzento — combate na clareira",
   "agua": {
     "total": 1.8,
     "tratada": 1.8,
@@ -2290,7 +2290,7 @@
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
       "prazo": 122,
-      "status": "Em execução — duas criaturas avistadas; investigação em curso",
+      "status": "Em execução — confronto com duas criaturas",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2409,7 +2409,7 @@
     },
     {
       "nome": "Bosque Cinzento",
-      "texto": "Dia113: ligação ~3h montado até acampamento, ~35min a pé seguindo rastros até elevação; duas criaturas avistadas.",
+      "texto": "Dia113 início da tarde: combate iniciado na clareira, duas criaturas ativas; cavalo no acampamento.",
       "atual": true
     },
     {
@@ -2515,7 +2515,8 @@
     "C858: morte da fera confirmada, câmara natural ~35m além da carcaça com ossos, arreios, picareta e fragmentos de placas, sem indício recente de outra criatura; demais setores não avaliados.",
     "C859: couraça rígida, espinhos, garras e presas aproveitáveis; prova separada, nenhum núcleo arcano exposto. Picareta/arreios na toca, informar trabalhadores.",
     "C860: encarregado recebeu relato e viu prova, pretende verificar toca. Alojamento simples gratuito no posto; direção geral dos carvoeiros confirmada, ligação ainda não percorrida.",
-    "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada."
+    "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
+    "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas."
   ],
-  "retomada": "C861 Dia113 manhã→inicio_da_tarde: Ashborn partiu montado do posto das Pedreiras Abandonadas seguindo indicação recebida, ~3h até acampamento dos carvoeiros próximo à entrada do Bosque Cinzento, sem incidente percebido. Dois trabalhadores confirmaram uivos após escurecer e pegadas encontradas ontem junto às pilhas de madeira durante o dia; indicaram trilha usada por caçadores. Cavalo e bagagem pesada/espólios acomodados temporariamente no acampamento com consentimento, prova preservada; sem venda ou entrega de itens. Ashborn seguiu a pé com Vaelith. Rastreamento DT20 INT15+RastreamentoII2, d20 real11 (container secrets)=28 sucesso: pegadas semelhantes a grandes lobos e maiores, pelos acinzentados, marcas de garras em troncos e restos recentes de pequeno animal, trilha convergente ~35min. Furtividade DT15 DES10+FurtividadeI1, d20 real16=27 excepcional: aproximação sob cobertura sem detecção percebida. Da elevação avistou dois quadrúpedes lupinos na clareira: menor ~1,8m pelagem cinzenta espessa e garras escuras a~22m, farejando restos de carcaça; maior ~3m corpo robusto, presas salientes, dorso escuro, a~30m deitado junto a árvore. Nenhuma luminosidade azulada observada, espécie, capacidades, hostilidade, número total e autoria dos incidentes não confirmados. Nenhum combate iniciado, iniciativa/estatísticas não expostas. +20XP único por rastreamento e reconhecimento furtivo inéditos, nenhum XP de combate. Consumo0,7L água tratada na viagem e caminhada, saldo1,8L,10 rações,2 forragens. HP135 MP100 PE50 XP640/1200 total7390 ouro11; sem noite, magia, PE, dano, pagamento ou coleta. Ashborn oculto atrás de cobertura, Vaelith espectral junto; próxima decisão do jogador."
+  "retomada": "Rodada2: criatura menor gravemente ferida a aproximadamente2m e maior intacta a8m. Ashborn revelado, ambas ativas. Duas lanças acertaram,12MP gastos, nenhum dano recebido. Cavalo e bagagem pesada no acampamento. Aguardar ação."
 }
