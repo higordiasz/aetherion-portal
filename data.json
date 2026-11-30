@@ -138,6 +138,42 @@
           "valor": 1
         }
       ]
+    },
+    "equipamentos": {
+      "slots": {
+        "cabeca": "Cabeça",
+        "capa": "Capa",
+        "colar": "Colar",
+        "torso": "Torso",
+        "luvas": "Luvas",
+        "anel_1": "Anel I",
+        "anel_2": "Anel II",
+        "pernas": "Calça (pernas)",
+        "botas": "Botas",
+        "mao_principal": "Mão Principal",
+        "mao_secundaria": "Mão Secundária"
+      },
+      "ocupados": {
+        "cabeca": null,
+        "capa": null,
+        "colar": null,
+        "torso": null,
+        "luvas": null,
+        "anel_1": null,
+        "anel_2": null,
+        "pernas": null,
+        "botas": null,
+        "mao_principal": "lamina-do-vazio",
+        "mao_secundaria": null
+      },
+      "raridades": [
+        "comum",
+        "incomum",
+        "raro",
+        "epico",
+        "lendario",
+        "mitico"
+      ]
     }
   },
   "magias": [
@@ -675,6 +711,13 @@
       ],
       "quantidade": 1,
       "equipado": true,
+      "equipamento": {
+        "slots_permitidos": [
+          "mao_principal",
+          "mao_secundaria"
+        ],
+        "duas_maos": false
+      },
       "critico": {
         "tipo": "fisico_corpo_a_corpo",
         "margem_base": 20,
