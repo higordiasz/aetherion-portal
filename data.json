@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V659",
-  "cena": 867,
-  "proxima": 868,
+  "checkpoint": "V660",
+  "cena": 868,
+  "proxima": 869,
   "dia": 113,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 107,
       "hp_max": 135,
-      "mp": 35,
+      "mp": 31,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 640,
-      "xp_total": 7390,
+      "xp_nivel": 790,
+      "xp_total": 7540,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2195,7 +2195,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Bosque Cinzento — combate na clareira",
+  "local": "Bosque Cinzento — clareira após combate",
   "agua": {
     "total": 1.8,
     "tratada": 1.8,
@@ -2290,7 +2290,7 @@
       "nome": "Os Uivos do Bosque Cinzento",
       "ouro": 35,
       "prazo": 122,
-      "status": "Em execução — criatura menor caída; maior em combate",
+      "status": "Em execução — dois lupinos neutralizados; investigação pendente",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2409,7 +2409,7 @@
     },
     {
       "nome": "Bosque Cinzento",
-      "texto": "Dia113: combate na clareira, menor incapacitada, maior ativa; cavalo no acampamento.",
+      "texto": "Dia113: confronto vencido na clareira, dois lupinos caídos; investigação e provas pendentes, cavalo no acampamento.",
       "atual": true
     },
     {
@@ -2516,7 +2516,8 @@
     "C859: couraça rígida, espinhos, garras e presas aproveitáveis; prova separada, nenhum núcleo arcano exposto. Picareta/arreios na toca, informar trabalhadores.",
     "C860: encarregado recebeu relato e viu prova, pretende verificar toca. Alojamento simples gratuito no posto; direção geral dos carvoeiros confirmada, ligação ainda não percorrida.",
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
-    "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas."
+    "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas.",
+    "C868: dois lupinos incapacitados após combate, sem confirmação de morte, espécie ou autoria integral; origem dos uivos/luz azul e existência de outras ameaças ainda não verificadas."
   ],
-  "retomada": "Rodada7: dois Cortes Rúnicos acertaram maior,40 dano,4MP gastos. Maior gravemente ferida a2m, menor incapacitada. Égide DEF32,4turnos,reserva3. HP107 MP35 PE50. Aguardar ação."
+  "retomada": "Dia113 início tarde: vitória sobre dois lupinos, ambos caídos imóveis, morte não verificada. +150XP,4MP gastos. HP107 MP31 PE50 XP790/1200. Égide DEF32,3turnos,reserva3. Investigar origem dos incidentes e outras ameaças, provas e aviso pendentes. Aguardar ação."
 }
