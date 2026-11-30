@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V650",
-  "cena": 858,
-  "proxima": 859,
+  "checkpoint": "V651",
+  "cena": 859,
+  "proxima": 860,
   "dia": 112,
   "periodo": "Noite",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 600,
-      "xp_total": 7350,
+      "xp_nivel": 610,
+      "xp_total": 7360,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -785,6 +785,90 @@
         "Emitido gratuitamente Dia112 pela guarda responsável pela região.",
         "Quatro detidos entregues vivos; bens sob custódia da guarda; informação sobre suposto comprador Dia115 recebida.",
         "Pedido de apuração de recompensas adicionais e eventual liberação dos bens registrado."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "fragmento-couraca-fera-pedreiras",
+      "nome": "Fragmento de couraça da fera das pedreiras",
+      "categoria": "material",
+      "descricao": "Fragmentos naturais em bom estado recolhidos na toca; material rígido, sem propriedade mágica confirmada.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C859: 3. Peso unitário aproximado 0.25kg."
+      ],
+      "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "placa-couraca-fera-pedreiras",
+      "nome": "Placa de couraça da fera das pedreiras",
+      "categoria": "material",
+      "descricao": "Placas naturais preservadas extraídas cuidadosamente, rígidas, potencial uso em armaduras, sem RD ou encantamento conferido.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C859: 3. Peso unitário aproximado 1.6kg."
+      ],
+      "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "espinho-fera-pedreiras",
+      "nome": "Espinho dorsal da fera das pedreiras",
+      "categoria": "material",
+      "descricao": "Espinhos dorsais rígidos preservados, potencial manufatura, propriedades arcanas não avaliadas.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C859: 3. Peso unitário aproximado 0.55kg."
+      ],
+      "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "garra-fera-pedreiras",
+      "nome": "Garra da fera das pedreiras",
+      "categoria": "material",
+      "descricao": "Garras curvas aproveitáveis, extraídas da carcaça.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C859: 4. Peso unitário aproximado 0.18kg."
+      ],
+      "quantidade": 4,
+      "equipado": false
+    },
+    {
+      "id": "presa-fera-pedreiras",
+      "nome": "Presa da fera das pedreiras",
+      "categoria": "material",
+      "descricao": "Presas robustas preservadas, potencial manufatura.",
+      "restricoes": [
+        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C859: 2. Peso unitário aproximado 0.22kg."
+      ],
+      "quantidade": 2,
+      "equipado": false
+    },
+    {
+      "id": "prova-fera-pedreiras",
+      "nome": "Prova da Fera das Pedreiras",
+      "categoria": "documento",
+      "descricao": "Espinho dorsal característico separado exclusivamente para comprovação da missão.",
+      "restricoes": [
+        "Reservar para comprovação da missão; não vender antes de validação."
+      ],
+      "propriedades": [
+        "Quantidade recolhida C859: 1. Peso unitário aproximado 0.55kg."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2111,7 +2195,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Pedreiras Abandonadas — câmara natural",
+  "local": "Pedreiras Abandonadas — carcaça examinada",
   "agua": {
     "total": 1.6,
     "tratada": 1.6,
@@ -2194,7 +2278,7 @@
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Em execução — fera morta confirmada, prova pendente",
+      "status": "Em execução — prova recolhida, aviso local pendente",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2320,7 +2404,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 noite: morte da fera confirmada; câmara natural examinada, nenhum indício recente de outra fera no trecho; prova e aviso pendentes.",
+      "texto": "Dia112 noite: prova e espólios recolhidos, aviso ao encarregado pendente.",
       "atual": true
     },
     {
@@ -2428,7 +2512,8 @@
     "C849: líder alega comprador itinerante de mercadorias e retorno Dia115, não confirmado. Construção examinada, quatro leitos; bens comerciais localizados, armas e bolsa14ouro sob custódia, anotações recolhidas.",
     "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
     "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas.",
-    "C858: morte da fera confirmada, câmara natural ~35m além da carcaça com ossos, arreios, picareta e fragmentos de placas, sem indício recente de outra criatura; demais setores não avaliados."
+    "C858: morte da fera confirmada, câmara natural ~35m além da carcaça com ossos, arreios, picareta e fragmentos de placas, sem indício recente de outra criatura; demais setores não avaliados.",
+    "C859: couraça rígida, espinhos, garras e presas aproveitáveis; prova separada, nenhum núcleo arcano exposto. Picareta/arreios na toca, informar trabalhadores."
   ],
-  "retomada": "Dia112 noite, Pedreiras Abandonadas, câmara natural ao fim da passagem ~35m além da carcaça, morte confirmada. C858 Dia112 noite: Ashborn aproximou-se com Lâmina do Vazio empunhada, verificou respiração e ausência de reação/sinais vitais da fera incapacitada e confirmou morte, sem novo ataque ou gasto. Prosseguiu com Vaelith e Lume Longa pela passagem adiante, ~35m até câmara natural usada aparentemente como toca. DT18 investigação de vestígios em passagem iluminada, INT15+RastreamentoII2; dado real12 sorteado via container Python secrets, total29/18 excepcional. Observou ossos de animais, restos de arreios, picareta abandonada e fragmentos de placas naturais espalhados; nenhum ovo, filhote, rastro recente de segunda criatura ou passagem adicional visível, câmara termina em parede rochosa. Evidências compatíveis com abrigo da fera e ataques aos animais, sem garantia absoluta sobre outras áreas da pedreira, identidade da espécie ou autoria de todos incidentes. Vaelith comentou ausência de indícios de outra fera naquele trecho. Nenhum item recolhido, nenhum espólio avaliado, prova física ainda pendente. Aproximadamente15min de exame e exploração, Lume resta~135min, Égide expirou naturalmente sem consumir reserva, DEF retorna22 RD7, sem recuperação de MP ou reinício de uso no encontro encerrado. +20XP por exame e exploração inédita excepcional, sem duplicar vitória. HP133 MP37 PE50 XP600/1200 total7350 ouro11. Água1,6L,11rações,3forragens, cavalo no posto. Nenhuma noite, cura, pagamento, nova ameaça ou coleta. Ashborn na câmara, carcaça ~35m atrás pela passagem percorrida. FOR6 DES10 INT15 RES11 Nv13. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Próximo decidir recolher prova e materiais, inspecionar restos, retornar ao encarregado ou outra ação."
+  "retomada": "Dia112 noite, Pedreiras Abandonadas, junto à carcaça morta e parcialmente coletada. C859 Dia112 noite: Ashborn verificou toca, recolheu3 fragmentos naturais de couraça em bom estado; deixou picareta e arreios de possível propriedade dos trabalhadores para informar encarregado, sem apropriação. Retornou ~35m à carcaça, avaliação DT18 INT15+SobrevivênciaII2, d20 real19 (container Python secrets)=36 excepcional; placas naturalmente resistentes, espinhos rígidos, garras e presas aproveitáveis, nenhum núcleo arcano exposto ou poder especial confirmado. Extração cuidadosa com faca pequena DT18 DES10+SobrevivênciaII2, d20 real12=24 sucesso. Rendimento:3 placas íntegras,3 espinhos comerciais,4 garras,2 presas, além de1 espinho separado para prova contratual e3 fragmentos da toca. Peso total estimado8,9kg (fragmentos0,75+placas4,8+espinhos1,65+garras0,72+presas0,44+prova0,55=8,91), transportáveis, guardados separadamente da prova. Não extraiu toda carcaça, sem núcleo, sem propriedade arcana confirmada, sem preço assegurado. Limpeza/conservação e avaliação artesanal pendentes. +10XP pela avaliação anatômica inédita, sem duplicar vitória ou conclusão contratual. ~35min transcorridos, Lume135→100min, nenhuma outra magia ou PE. HP133 MP37 PE50 XP610/1200 total7360 ouro11, DEF22 RD7. Água1,6L,11rações,3forragens; cavalo no posto. Sem noite, venda, pagamento, retorno ao encarregado ou conclusão de campo ainda. Ashborn junto à carcaça após coleta. FOR6 DES10 INT15 RES11 Nv13. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Próximo avisar encarregado, recuperar cavalo, decidir descanso ou partida."
 }
