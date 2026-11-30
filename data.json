@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V630",
-  "cena": 838,
-  "proxima": 839,
+  "checkpoint": "V631",
+  "cena": 839,
+  "proxima": 840,
   "dia": 112,
   "periodo": "Manha",
   "personagem": {
@@ -2326,5 +2326,5 @@
     "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES."
   ],
-  "retomada": "Dia112 manhã, Quadro Público Serviços Santuário. C838 Dia112 manhã: após café, Ashborn despediu-se de Serenya e foi a pé ao Quadro Público de Serviços de Luméria no Santuário. Funcionário reconheceu Ashborn, mostrou três anúncios recentes (Salteadores Estrada Hortas18ouro, Fera Pedreiras Abandonadas26ouro, Uivos Bosque Cinzento35ouro) e mencionou preocupação com último e falta de interessado em investigação solitária; Vaelith privadamente comentou oportunidade de testar treino. Ofertas preliminares, relatos não verificados, nenhum contrato aceito, assinatura, reserva, briefing, combate, deslocamento externo, gasto, XP ou teste. Missões antigas quitadas não reofertadas. Ashborn junto ao balcão. HP135 MP100 PE50 XP320/1200 total7070 ouro18 nível13 DEF22 RD7 FOR6 DES10 INT15 RES11,0 pontos livres, Alma Una ativa sem corrupção; Cadência Dupla I, Economia III, Égide II e Voo III permanentes; marcos DES10, INT10/15, RES10 ativos sem uso. Mochila e água de viagem inalteradas, cavalos um em casa e outro Santuário. CI01/RCA117 aguardam resposta, rota Nhalor e esboço pendentes."
+  "retomada": "Dia112 manhã, Quadro Público de Serviços. C839 Dia112 manhã, Quadro Público: Ashborn perguntou 'Posso aceitar as 3 tarefas?'. Funcionário respondeu afirmativamente em princípio pelo histórico favorável, ressalvou necessidade de ajustar prazos com contratantes para evitar compromissos simultâneos incompatíveis e ofereceu encaminhamento aos três responsáveis ainda nesta manhã. Valores anunciados 18+26+35=79 ouro, duração individual somada 4–7 dias estimados, não prazo garantido. Vaelith sugeriu privadamente deixar Bosque por último para avaliar habilidades antes de ameaça mais imprevisível. Pergunta de possibilidade não equivale a aceite, nenhuma contratação, reserva, briefing, viagem, teste, XP, recurso ou noite. Aguardando decisão expressa sobre encaminhamento e ordem dos briefings. HP135 MP100 PE50 XP320/1200 total7070 ouro18 nível13 DEF22 RD7 FOR6 DES10 INT15 RES11; Alma Una ativa sem corrupção. Nenhuma reação ou uso limitado gasto. CI01/RCA117 pendentes, esboço Nhalor pendente."
 }
