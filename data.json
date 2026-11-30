@@ -321,7 +321,7 @@
       "nome": "Lume Errante — Longa Duração I",
       "mp": 11,
       "efeito": "Esfera luminosa móvel acompanha conjurador, iluminação raio15m por até180min; dissipação segura ao término.",
-      "limite": "14MP por conjuração, até3h; não atravessa obstáculos, não concede visão absoluta ou proteção; sem manutenção ilimitada. Lume convencional continua disponível.",
+      "limite": "14MP base; 11MP efetivos com Economia Etérica III (−3MP já incorporados, não descontar novamente). Até3h; não atravessa obstáculos, não concede visão absoluta ou proteção; sem manutenção ilimitada. Lume convencional continua disponível.",
       "custo_variavel": false
     },
     {
@@ -2760,5 +2760,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: contraproposta50ouro recusada, Comércio19/20; fabricante mantém45ouro por26 unidades/porções. Nenhuma venda, saldo90. HP122 MP100 PE50 XP845/1200. Cavalo Santuário; consulta guarda opcional Dia116. Aguardar escolha."
+  "retomada": "Dia114 manhã: contraproposta50ouro recusada, Comércio19/20; fabricante mantém45ouro por26 unidades/porções. Nenhuma venda, saldo90. HP122 MP100 PE50 XP845/1200. DEF atual15 (natural12 + equipamentos3), RD7; DEF22 pertence ao registro histórico da C874. Cavalo Santuário; consulta guarda opcional Dia116. Aguardar escolha."
 }
