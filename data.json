@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V641",
-  "cena": 849,
-  "proxima": 850,
+  "checkpoint": "V642",
+  "cena": 850,
+  "proxima": 851,
   "dia": 112,
-  "periodo": "Tarde",
+  "periodo": "Anoitecer",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 450,
-      "xp_total": 7200,
+      "xp_nivel": 465,
+      "xp_total": 7215,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -774,71 +774,17 @@
       "equipado": false
     },
     {
-      "id": "corda-emprestada-hortas",
-      "nome": "Corda resistente emprestada",
-      "categoria": "equipamento",
-      "descricao": "Corda comum resistente, aproximadamente cinco metros cada; duas unidades emprestadas pelo condutor.",
-      "restricoes": [
-        "Devolver ao proprietário ao retornar à propriedade; não vender ou tratar como propriedade de Ashborn."
-      ],
-      "propriedades": [
-        "2 unidades de ~5m cada, empréstimo gratuito C841."
-      ],
-      "quantidade": 2,
-      "equipado": false
-    },
-    {
-      "id": "espada-apreendida-hortas",
-      "nome": "Espada comum apreendida",
-      "categoria": "arma",
-      "descricao": "Três espadas comuns dos suspeitos, recolhidas C849, condições exatas e valor não avaliados.",
-      "restricoes": [
-        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
-      ],
-      "propriedades": [
-        "C849 recolhido no esconderijo dos suspeitos; quantidade 3."
-      ],
-      "quantidade": 3,
-      "equipado": false
-    },
-    {
-      "id": "arco-apreendido-hortas",
-      "nome": "Arco apreendido",
-      "categoria": "arma",
-      "descricao": "Arco comum do arqueiro detido, recolhido C849, não avaliado.",
-      "restricoes": [
-        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
-      ],
-      "propriedades": [
-        "C849 recolhido no esconderijo dos suspeitos; quantidade 1."
-      ],
-      "quantidade": 1,
-      "equipado": false
-    },
-    {
-      "id": "bolsa-moedas-apreendida-hortas",
-      "nome": "Bolsa de moedas apreendida (14 ouro)",
+      "id": "comprovante-entrega-salteadores-hortas",
+      "nome": "Comprovante de entrega — Salteadores da Estrada das Hortas",
       "categoria": "documento",
-      "descricao": "Bolsa de couro com 14 moedas de ouro contadas e separadas como evidência; procedência não confirmada, não integra ouro pessoal.",
+      "descricao": "Comprovante emitido pela guarda C850, recebimento de quatro detidos vivos, 3 espadas,1 arco, bolsa14ouro, anotações e carga recuperada. Registra Ashborn como responsável pela captura, solicitação de comparação com procurados de Luméria e avaliação de eventual liberação dos bens.",
       "restricoes": [
-        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
+        "Não autoriza apropriação de bens, recompensa extra, pagamento antecipado ou confirma identidade do comprador; restituição de mercadorias ainda pendente."
       ],
       "propriedades": [
-        "C849 recolhido no esconderijo dos suspeitos; quantidade 1."
-      ],
-      "quantidade": 1,
-      "equipado": false
-    },
-    {
-      "id": "anotacoes-comerciais-hortas",
-      "nome": "Anotações comerciais dos salteadores",
-      "categoria": "documento",
-      "descricao": "Folha com quantidades, valores e três marcas de dia relacionadas à próxima entrega; interpretação preliminar, sem identidade comprovada do comprador.",
-      "restricoes": [
-        "Não vender, equipar, gastar ou tratar como propriedade pessoal antes de autorização e apuração de procedência."
-      ],
-      "propriedades": [
-        "C849 recolhido no esconderijo dos suspeitos; quantidade 1."
+        "Emitido gratuitamente Dia112 pela guarda responsável pela região.",
+        "Quatro detidos entregues vivos; bens sob custódia da guarda; informação sobre suposto comprador Dia115 recebida.",
+        "Pedido de apuração de recompensas adicionais e eventual liberação dos bens registrado."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2165,10 +2111,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Estrada das Hortas — esconderijo examinado",
+  "local": "Pedreiras Abandonadas — posto dos trabalhadores",
   "agua": {
-    "total": 2.2,
-    "tratada": 2.2,
+    "total": 1.8,
+    "tratada": 1.8,
     "bruta": 0
   },
   "missoes": [
@@ -2236,19 +2182,19 @@
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
       "prazo": 122,
-      "status": "Em execução — quatro detidos, evidências e mercadorias localizadas",
+      "status": "Campo concluído — validação e pagamento pendentes",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
         "Apresentar evidências e relatório para validação"
       ],
-      "concluidas": 1
+      "concluidas": 2
     },
     {
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Aceita — em execução",
+      "status": "Em execução — chegou ao posto dos trabalhadores",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2369,13 +2315,13 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 tarde: esconderijo examinado, quatro detidos vivos; armas e evidências recolhidas, mercadorias aguardam retirada.",
-      "atual": true
+      "texto": "Dia112: campo concluído; detidos e bens entregues à guarda, cordas devolvidas, comprovante recebido.",
+      "atual": false
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Segunda etapa planejada, orientações aproximadas, não percorrida.",
-      "atual": false
+      "texto": "Dia112 anoitecer: chegou ao posto dos trabalhadores, briefing local pendente.",
+      "atual": true
     },
     {
       "nome": "Bosque Cinzento",
@@ -2479,7 +2425,8 @@
     "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos.",
-    "C849: líder alega comprador itinerante de mercadorias e retorno Dia115, não confirmado. Construção examinada, quatro leitos; bens comerciais localizados, armas e bolsa14ouro sob custódia, anotações recolhidas."
+    "C849: líder alega comprador itinerante de mercadorias e retorno Dia115, não confirmado. Construção examinada, quatro leitos; bens comerciais localizados, armas e bolsa14ouro sob custódia, anotações recolhidas.",
+    "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada."
   ],
-  "retomada": "Dia112 tarde, Estrada das Hortas, construção examinada, quatro detidos vivos no exterior. C849 Dia112 tarde: Ashborn recolheu as três espadas comuns e um arco dos quatro detidos, custódia provisória para entrega às autoridades conforme C840, não propriedade nem armas equipadas. Interrogou líder sobre bens roubados, moedas e outros ocupantes. Intimidação DT15, d20 real16 (container Python secrets)+FOR6+IntimidaçãoI1+vantagem2=25 sucesso excepcional. Líder alegou mercadorias em caixas e interior, bolsa de moedas num baú, somente quatro ocupantes, roubos por semanas, comprador itinerante de mercadorias de nome verdadeiro desconhecido, retorno previsto em três dias (Dia115) segundo relato, não corroborado. Ashborn examinou caixas e entrou cautelosamente com Lâmina desembainhada, DT18 d20 real3+INT15+RastreamentoII2=20 sucesso; dois cômodos, quatro leitos improvisados, alimentos, mercadorias, baú, nenhum outro ocupante encontrado. Caixas: dois lotes de tecidos com marcas comerciais, um lote de ferramentas agrícolas; dentro, saco de grãos e pequenos volumes de mercadorias de origem incerta. Separou bens para restituição, volumes pesados permanecem reunidos no local, não creditados ao inventário pessoal, necessidade transporte/retirada. Baú: bolsa com14 moedas de ouro, recolhida lacrada como evidência sob custódia temporária, procedência incerta, não creditada ao saldo. Folha com anotações de quantidades, valores e próxima entrega indicada por três marcas de dia, recolhida como evidência, não identidade comprovada do comprador. Nenhum outro espólio de propriedade livre confirmado, nenhum artefato. Quatro detidos vivos permanecem amarrados no exterior, sem fuga percebida, armas afastadas e recolhidas, líder consciente. +25XP (10 interrogatório e15 evidências novas), sem XP repetido de vitória ou conclusão, ouro pessoal11, HP133 MP100 PE50 XP450/1200 total7200. Nenhuma magia, PE, cura, transferência à autoridade, noite, água ou ração. Cavalo na propriedade, cordas em uso. Próximo encaminhar detidos e recuperação de carga, comunicar responsável, sem retorno obrigatório à cidade entre missões. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Três contratos prazo122. Recolher cavalo e devolver cordas após liberação. CI01/RCA117 e expedição Nhalor pendentes."
+  "retomada": "Dia112 anoitecer, posto dos trabalhadores junto à pedreira ativa e às antigas escavações, Ashborn montado com Vaelith. C850 Dia112 tarde→anoitecer: Ashborn solicitou a trabalhador de passagem avisar guarda responsável pela região sem abandonar custódia. Patrulha chegou acompanhada de carroça, encarregado ouviu relato, examinou quatro detidos vivos e organizou remoção e atendimento aos feridos sob responsabilidade da guarda. Ashborn entregou 3 espadas,1 arco, bolsa14ouro e folha de anotações como evidências; guarda recolheu cargas reunidas (2 lotes tecidos,1 lote ferramentas,1 saco grãos e pequenos volumes diversos), identificação de proprietários e restituição pendentes sob autoridade. Recebeu comprovante gratuito de entrega e pedido de avaliação de eventual liberação dos bens após apuração, sem direito/pagamento assegurado. Guarda informou nenhum mandado identificado nos registros locais para quatro detidos, registrou Ashborn como responsável pela captura e solicitação de comparação com procurados de Luméria, recompensa adicional não confirmada. Informou relato do suposto comprador Dia115 e entregou anotações, investigação posterior da guarda; não confirmou identidade ou novo contrato. Recuperou duas cordas intactas quando guarda assumiu custódia, devolveu ao proprietário rural, avisou captura e entrega, recuperou cavalo e pertences, sem cobrança. Campo Salteadores concluído, relatório/recibo e validação18ouro em Luméria até Dia122 pendentes; +15XP pela entrega formal, preservação das evidências e encaminhamento local, distinto da vitória e investigação anteriores; sem pagamento. Partiu montado pela orientação de ligação às pedreiras, aproximadamente1h30 de percurso observado; chegou ao posto dos trabalhadores ao anoitecer, sem incidente percebido, investigação da criatura ainda não iniciada. Consumiu0,4L água no deslocamento, saldo1,8L tratada; 11 rações e3 suplementos preservados, nenhum pernoite, HP133 MP100 PE50 XP465/1200 total7215 ouro11. Segundo cavalo na Casa das Violetas; primeiro com Ashborn no posto. Nenhuma magia, PE, teste, ataque, compra, cura ou noite. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Próximo falar com trabalhadores e decidir pouso ou investigação. Ordem Pedreiras→Bosque→Luméria até122. Salteadores campo concluído, comprovante e relatório final pendentes, consulta de recompensa e eventual liberação dos bens em aberto. CI01/RCA117, Nhalor pendentes."
 }
