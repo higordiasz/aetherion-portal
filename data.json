@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V649",
-  "cena": 857,
-  "proxima": 858,
+  "checkpoint": "V650",
+  "cena": 858,
+  "proxima": 859,
   "dia": 112,
   "periodo": "Noite",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 580,
-      "xp_total": 7330,
+      "xp_nivel": 600,
+      "xp_total": 7350,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2111,7 +2111,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Pedreiras Abandonadas — combate na passagem rochosa",
+  "local": "Pedreiras Abandonadas — câmara natural",
   "agua": {
     "total": 1.6,
     "tratada": 1.6,
@@ -2194,7 +2194,7 @@
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Em execução — confronto vencido, prova pendente",
+      "status": "Em execução — fera morta confirmada, prova pendente",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2320,7 +2320,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 noite: confronto vencido, fera incapacitada; exame, provas e aviso ao encarregado pendentes.",
+      "texto": "Dia112 noite: morte da fera confirmada; câmara natural examinada, nenhum indício recente de outra fera no trecho; prova e aviso pendentes.",
       "atual": true
     },
     {
@@ -2427,7 +2427,8 @@
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos.",
     "C849: líder alega comprador itinerante de mercadorias e retorno Dia115, não confirmado. Construção examinada, quatro leitos; bens comerciais localizados, armas e bolsa14ouro sob custódia, anotações recolhidas.",
     "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
-    "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas."
+    "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas.",
+    "C858: morte da fera confirmada, câmara natural ~35m além da carcaça com ossos, arreios, picareta e fragmentos de placas, sem indício recente de outra criatura; demais setores não avaliados."
   ],
-  "retomada": "Dia112 noite, Pedreiras Abandonadas, confronto encerrado; criatura incapacitada imóvel a~1m. C857 Dia112 noite rodada6: Ashborn declarou repetir dois Cortes Rúnicos, via Cadência Dupla I. Iniciativa fixa Ashborn27 antes fera23. DT21 DEF predefinida, INT15+Runas e Engenharia EtéricaIII3. Sorteio real container Python secrets [3,6,5]; dois primeiros usados para cortes, terceiro reservado para ataque inimigo caso ativo, não utilizado. Primeiro3+18=21/21, segundo6+18=24/21, ambos acerto,20 dano mágico cada,2MP líquidos cada, sem RD física ou dano de espada adicional. Fera HP40→20→0/180, acumulado180, desabou imóvel, incapacitada, morte ainda não verificada, sem contra-ataque. Vitória do encontro, +100XP pelo confronto de risco alto (HP180, ataque11 e dano30, seis rodadas, consumo de recursos; defesa preparada evitou dano, sem bônus por dificuldade inexistente), faixa difícil limite inferior; não duplicar XP de investigação ou conclusão contratual. Vaelith elogiou proteção que resistiu sem consumir reserva. Égide II ainda ativa 3turnos restantes e reserva25/25, não regenerada nem prolongada; duração segue tempo ficcional, dissipar após duração ou declaração, sem novo combate presumido. Lume ~150min. Ashborn HP133/135 MP41→37/100 PE50/50 XP580/1200 total7330 ouro11, DEF ativa32 RD7, Lâmina empunhada. Combate encerrado, sem nova rodada. Nenhuma prova, material, morte verificada, inspeção de restos, recompensa, cura, água ou noite. Cavalo no posto, água1,6L,11rações,3forragens. Missão exige verificar ameaça e prova, avisar encarregado. FOR6 DES10 INT15 RES11 Nv13. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Aguardar decisão de Ashborn para exame da criatura e evidências."
+  "retomada": "Dia112 noite, Pedreiras Abandonadas, câmara natural ao fim da passagem ~35m além da carcaça, morte confirmada. C858 Dia112 noite: Ashborn aproximou-se com Lâmina do Vazio empunhada, verificou respiração e ausência de reação/sinais vitais da fera incapacitada e confirmou morte, sem novo ataque ou gasto. Prosseguiu com Vaelith e Lume Longa pela passagem adiante, ~35m até câmara natural usada aparentemente como toca. DT18 investigação de vestígios em passagem iluminada, INT15+RastreamentoII2; dado real12 sorteado via container Python secrets, total29/18 excepcional. Observou ossos de animais, restos de arreios, picareta abandonada e fragmentos de placas naturais espalhados; nenhum ovo, filhote, rastro recente de segunda criatura ou passagem adicional visível, câmara termina em parede rochosa. Evidências compatíveis com abrigo da fera e ataques aos animais, sem garantia absoluta sobre outras áreas da pedreira, identidade da espécie ou autoria de todos incidentes. Vaelith comentou ausência de indícios de outra fera naquele trecho. Nenhum item recolhido, nenhum espólio avaliado, prova física ainda pendente. Aproximadamente15min de exame e exploração, Lume resta~135min, Égide expirou naturalmente sem consumir reserva, DEF retorna22 RD7, sem recuperação de MP ou reinício de uso no encontro encerrado. +20XP por exame e exploração inédita excepcional, sem duplicar vitória. HP133 MP37 PE50 XP600/1200 total7350 ouro11. Água1,6L,11rações,3forragens, cavalo no posto. Nenhuma noite, cura, pagamento, nova ameaça ou coleta. Ashborn na câmara, carcaça ~35m atrás pela passagem percorrida. FOR6 DES10 INT15 RES11 Nv13. Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes; três contratos prazo122. Próximo decidir recolher prova e materiais, inspecionar restos, retornar ao encarregado ou outra ação."
 }
