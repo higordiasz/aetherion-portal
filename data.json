@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V665",
-  "cena": 873,
-  "proxima": 874,
+  "checkpoint": "V666",
+  "cena": 874,
+  "proxima": 875,
   "dia": 114,
   "periodo": "Manha",
   "personagem": {
@@ -2446,7 +2446,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia114 manhã: repouso em casa concluído, cavalo no Santuário, cotação45ouro pelos espólios na Praça dos Artesãos; consulta opcional guarda Dia116.",
+      "texto": "Dia114 manhã: cotação45ouro pelos espólios, contraproposta50 recusada C874; nenhuma venda. Consulta opcional guarda Dia116.",
       "atual": true
     },
     {
@@ -2555,5 +2555,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: descansou em casa com Serenya, HP122 MP100 PE50 XP845/1200 ouro90. Cavalo no Santuário. Fabricante de armaduras ofertou45ouro pelos 26 espólios comerciais das pedreiras e bosque; nenhuma venda ainda. Aguardar aceite/negociação. Guarda: consulta opcional Dia116."
+  "retomada": "Dia114 manhã: contraproposta50ouro recusada, Comércio19/20; fabricante mantém45ouro por26 unidades/porções. Nenhuma venda, saldo90. HP122 MP100 PE50 XP845/1200. Cavalo Santuário; consulta guarda opcional Dia116. Aguardar escolha."
 }
