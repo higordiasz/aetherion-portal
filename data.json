@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V642",
-  "cena": 850,
-  "proxima": 851,
+  "checkpoint": "V643",
+  "cena": 851,
+  "proxima": 852,
   "dia": 112,
-  "periodo": "Anoitecer",
+  "periodo": "Noite",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 133,
       "hp_max": 135,
-      "mp": 100,
+      "mp": 89,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 465,
-      "xp_total": 7215,
+      "xp_nivel": 480,
+      "xp_total": 7230,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -2111,10 +2111,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Pedreiras Abandonadas — posto dos trabalhadores",
+  "local": "Pedreiras Abandonadas — passagem diante da criatura",
   "agua": {
-    "total": 1.8,
-    "tratada": 1.8,
+    "total": 1.6,
+    "tratada": 1.6,
     "bruta": 0
   },
   "missoes": [
@@ -2194,7 +2194,7 @@
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Em execução — chegou ao posto dos trabalhadores",
+      "status": "Em execução — criatura suspeita localizada",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2320,7 +2320,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 anoitecer: chegou ao posto dos trabalhadores, briefing local pendente.",
+      "texto": "Dia112 noite: rastros seguidos até depressão rochosa, criatura suspeita avistada a~14m, alerta à luz. Cavalo no posto.",
       "atual": true
     },
     {
@@ -2426,7 +2426,8 @@
     "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
     "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos.",
     "C849: líder alega comprador itinerante de mercadorias e retorno Dia115, não confirmado. Construção examinada, quatro leitos; bens comerciais localizados, armas e bolsa14ouro sob custódia, anotações recolhidas.",
-    "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada."
+    "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
+    "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas."
   ],
-  "retomada": "Dia112 anoitecer, posto dos trabalhadores junto à pedreira ativa e às antigas escavações, Ashborn montado com Vaelith. C850 Dia112 tarde→anoitecer: Ashborn solicitou a trabalhador de passagem avisar guarda responsável pela região sem abandonar custódia. Patrulha chegou acompanhada de carroça, encarregado ouviu relato, examinou quatro detidos vivos e organizou remoção e atendimento aos feridos sob responsabilidade da guarda. Ashborn entregou 3 espadas,1 arco, bolsa14ouro e folha de anotações como evidências; guarda recolheu cargas reunidas (2 lotes tecidos,1 lote ferramentas,1 saco grãos e pequenos volumes diversos), identificação de proprietários e restituição pendentes sob autoridade. Recebeu comprovante gratuito de entrega e pedido de avaliação de eventual liberação dos bens após apuração, sem direito/pagamento assegurado. Guarda informou nenhum mandado identificado nos registros locais para quatro detidos, registrou Ashborn como responsável pela captura e solicitação de comparação com procurados de Luméria, recompensa adicional não confirmada. Informou relato do suposto comprador Dia115 e entregou anotações, investigação posterior da guarda; não confirmou identidade ou novo contrato. Recuperou duas cordas intactas quando guarda assumiu custódia, devolveu ao proprietário rural, avisou captura e entrega, recuperou cavalo e pertences, sem cobrança. Campo Salteadores concluído, relatório/recibo e validação18ouro em Luméria até Dia122 pendentes; +15XP pela entrega formal, preservação das evidências e encaminhamento local, distinto da vitória e investigação anteriores; sem pagamento. Partiu montado pela orientação de ligação às pedreiras, aproximadamente1h30 de percurso observado; chegou ao posto dos trabalhadores ao anoitecer, sem incidente percebido, investigação da criatura ainda não iniciada. Consumiu0,4L água no deslocamento, saldo1,8L tratada; 11 rações e3 suplementos preservados, nenhum pernoite, HP133 MP100 PE50 XP465/1200 total7215 ouro11. Segundo cavalo na Casa das Violetas; primeiro com Ashborn no posto. Nenhuma magia, PE, teste, ataque, compra, cura ou noite. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Próximo falar com trabalhadores e decidir pouso ou investigação. Ordem Pedreiras→Bosque→Luméria até122. Salteadores campo concluído, comprovante e relatório final pendentes, consulta de recompensa e eventual liberação dos bens em aberto. CI01/RCA117, Nhalor pendentes."
+  "retomada": "Dia112 noite, antigas escavações das Pedreiras Abandonadas, Ashborn na passagem de pedra a~14m da criatura suspeita, Lume ativo ~150min. C851 Dia112 anoitecer→noite: Ashborn apresentou-se aos trabalhadores e entrevistou dois adultos sem nomes informados. Um responsável por transporte relatou primeira mula desaparecida há4dias, outra encontrada praticamente devorada perto escavação antiga; outro relatou criatura maior que cavalo, quadrúpede, espinhos dorsais, som de pedras arrastadas na retirada. Indicaram passagem descendente a níveis inferiores; consentiram abrigo temporário do cavalo próprio no cercado do posto, sem taxa. Ashborn conjurou Lume Errante — Longa Duração I permanente por11MP líquidos (base14−Economia III3, não descontar novamente), esfera móvel raio15m duração180min, sem teste de conjuração rotineira. Rastreamento DT20 terreno rochoso, d20 real6 sorteado via container Python secrets +INT15+RastreamentoII2=23 sucesso. Observou sulcos profundos, fragmentos escuros semelhantes escamas (não recolhidos), marcas arrasto até depressão. Após cerca30min, ouviu respiração pesada; luz revelou quadrúpede robusto ~3,5m comprimento, corpo revestido de placas escuras irregulares, espinhos dorsais, patas grossas e garras curvas, junto a ossos e restos de animal de carga, a~14m em depressão rochosa. Ergueu a cabeça em direção à luz, em alerta, não avançou/atacou; não presumir furtividade, espécie, número, vulnerabilidade, capacidades, autoria integral ou hostilidade irreversível. Ashborn em passagem de pedra com acesso de retorno, espada ainda não desembainhada nesta cena (não declarar ação de ataque), Vaelith espectral acompanhando. +15XP por rastreamento e avistamento inéditos, sem vitória ou pagamento. HP133 MP89 PE50 XP480/1200 total7230 ouro11, 11rações,3forragens, consumo0,2L água tratada, saldo1,6L. Lume ativo, restam~150min, não atravessa obstáculos nem garante furtividade. Sem combate, iniciativa, magia adicional, PE, ferimento, coleta ou pernoite. Cavalo no cercado, segundo Casa das Violetas. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Três contratos prazo122, Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes. Próximo decidir observar, aproximar, atacar, recuar ou outra ação; não iniciar combate automaticamente."
 }
