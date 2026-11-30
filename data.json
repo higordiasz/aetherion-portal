@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V643",
-  "cena": 851,
-  "proxima": 852,
+  "checkpoint": "V644",
+  "cena": 852,
+  "proxima": 853,
   "dia": 112,
   "periodo": "Noite",
   "personagem": {
@@ -14,7 +14,7 @@
     "recursos": {
       "hp": 133,
       "hp_max": 135,
-      "mp": 89,
+      "mp": 77,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -2111,7 +2111,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Pedreiras Abandonadas — passagem diante da criatura",
+  "local": "Pedreiras Abandonadas — combate na passagem rochosa",
   "agua": {
     "total": 1.6,
     "tratada": 1.6,
@@ -2194,7 +2194,7 @@
       "nome": "A Fera das Pedreiras Abandonadas",
       "ouro": 26,
       "prazo": 122,
-      "status": "Em execução — criatura suspeita localizada",
+      "status": "Em execução — combate iniciado",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2320,7 +2320,7 @@
     },
     {
       "nome": "Pedreiras Abandonadas",
-      "texto": "Dia112 noite: rastros seguidos até depressão rochosa, criatura suspeita avistada a~14m, alerta à luz. Cavalo no posto.",
+      "texto": "Dia112 noite: combate iniciado, duas lanças acertaram fera, distância final~8m.",
       "atual": true
     },
     {
@@ -2429,5 +2429,5 @@
     "C850: guarda recebeu quatro detidos e bens, comprovante emitido; consulta de recompensas adicionais e eventual liberação de bens registrada, sem valor confirmado. Informação do comprador Dia115 encaminhada.",
     "C851: relatos locais e rastros nas antigas pedreiras; quadrúpede robusto ~3,5m, placas escuras e espinhos dorsais, junto a restos de animal de carga, sem espécie ou capacidades confirmadas."
   ],
-  "retomada": "Dia112 noite, antigas escavações das Pedreiras Abandonadas, Ashborn na passagem de pedra a~14m da criatura suspeita, Lume ativo ~150min. C851 Dia112 anoitecer→noite: Ashborn apresentou-se aos trabalhadores e entrevistou dois adultos sem nomes informados. Um responsável por transporte relatou primeira mula desaparecida há4dias, outra encontrada praticamente devorada perto escavação antiga; outro relatou criatura maior que cavalo, quadrúpede, espinhos dorsais, som de pedras arrastadas na retirada. Indicaram passagem descendente a níveis inferiores; consentiram abrigo temporário do cavalo próprio no cercado do posto, sem taxa. Ashborn conjurou Lume Errante — Longa Duração I permanente por11MP líquidos (base14−Economia III3, não descontar novamente), esfera móvel raio15m duração180min, sem teste de conjuração rotineira. Rastreamento DT20 terreno rochoso, d20 real6 sorteado via container Python secrets +INT15+RastreamentoII2=23 sucesso. Observou sulcos profundos, fragmentos escuros semelhantes escamas (não recolhidos), marcas arrasto até depressão. Após cerca30min, ouviu respiração pesada; luz revelou quadrúpede robusto ~3,5m comprimento, corpo revestido de placas escuras irregulares, espinhos dorsais, patas grossas e garras curvas, junto a ossos e restos de animal de carga, a~14m em depressão rochosa. Ergueu a cabeça em direção à luz, em alerta, não avançou/atacou; não presumir furtividade, espécie, número, vulnerabilidade, capacidades, autoria integral ou hostilidade irreversível. Ashborn em passagem de pedra com acesso de retorno, espada ainda não desembainhada nesta cena (não declarar ação de ataque), Vaelith espectral acompanhando. +15XP por rastreamento e avistamento inéditos, sem vitória ou pagamento. HP133 MP89 PE50 XP480/1200 total7230 ouro11, 11rações,3forragens, consumo0,2L água tratada, saldo1,6L. Lume ativo, restam~150min, não atravessa obstáculos nem garante furtividade. Sem combate, iniciativa, magia adicional, PE, ferimento, coleta ou pernoite. Cavalo no cercado, segundo Casa das Violetas. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Três contratos prazo122, Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes. Próximo decidir observar, aproximar, atacar, recuar ou outra ação; não iniciar combate automaticamente."
+  "retomada": "Dia112 noite, Pedreiras Abandonadas, rodada1 concluída, criatura ativa a~8m de Ashborn. C852 Dia112 noite rodada1: Ashborn declarou recuo gradual e duas Lanças de Chama Negra I. Adjudicação prévia: criatura quadrúpede robusta HP180 DEF21 RD5 física DES7 ataque11 dano físico bruto30, deslocamento normal10m/rodada em terreno irregular, alcance corpo a corpo2m; sem resistência mágica especial confirmada, nenhum poder extra revelado. Ashborn DES10, DEF22 RD7. Sorteio real container Python secrets [17,16,2,16], ordem iniciativa Ashborn, criatura, lança1 e2. Iniciativa Ashborn17+10=27, criatura16+7=23; Ashborn primeiro. Iniciou recuo gradual, conjurou as duas lanças enquanto alvo ainda visível na iluminação até15m, completou deslocamento total4m pela passagem após disparos, distância14→18m; sem aumentar raio de Lume ou presumir visão além de obstáculos. Duas conjurações independentes via Cadência Dupla I, cada6MP líquidos (base9−Economia III3), d20=2+INT15+ChamasIV4=21/DEF21 e16+19=35/21, acertos,23 dano mágico cada,46 total, HP criatura180→134, RD física não aplica, nenhum crítico/ignição/efeito adicional. Criatura rugiu, avançou10m pela passagem rochosa, distância final~8m, fora alcance físico, sem ataque. HP Ashborn133 MP89→77 PE50 XP480/1200 total7230 ouro11. Lume segue ativo ~150min (uma rodada curta, sem arredondamento para minutos inteiros consumidos), cavalo no posto, água1,6L,11rações,3forragens. Sem magia adicional, PE, reação especial, ferimento, XP, item, noite. Rodada1 concluída, próxima2; ameaça ativa, sem autoria integral ou espécie confirmada. DEF22 RD7 Nv13 FOR6 DES10 INT15 RES11. Três contratos prazo122, Salteadores campo concluído, comprovante/validação e consulta de recompensa/liberação pendentes. Aguardar declaração para rodada2."
 }
