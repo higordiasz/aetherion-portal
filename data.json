@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V656",
-  "cena": 864,
-  "proxima": 865,
+  "checkpoint": "V657",
+  "cena": 865,
+  "proxima": 866,
   "dia": 113,
   "periodo": "Inicio da tarde",
   "personagem": {
@@ -12,9 +12,9 @@
     "nivel": 13,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 113,
+      "hp": 107,
       "hp_max": 135,
-      "mp": 69,
+      "mp": 54,
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
@@ -286,7 +286,7 @@
       "id": "ruptura-infernal",
       "nome": "Ruptura Infernal",
       "status": "experimental",
-      "observacao": "DT25, d20 real7+INT14+ChamasIII3+Sustentação Adaptativa I2=26 sucesso; 5PE reservados não gastos. 18MP e6HP de refluxo, +20XP por primeira demonstração.",
+      "observacao": "DT25, d20 real7+INT14+ChamasIII3+Sustentação Adaptativa I2=26 sucesso; 5PE reservados não gastos. 18MP e6HP de refluxo, +20XP por primeira demonstração. C865 segunda manifestação28/25,15MP líquidos (base18),34 dano mágico,6HP refluxo. Nenhuma validação antirrefluxo ou aquisição permanente.",
       "efeito": "Primeira manifestação: explosão instantânea radial de Chamas Negras, raio4m centrado na palma, 34 de dano mágico à criatura dentro da área; refluxo6HP ao conjurador.",
       "custo_mp_estimado": 18,
       "limite": "Experimental, sem aquisição permanente ou conjuração segura garantida. Parâmetros do ensaio C782: sucesso34 mágico em raio4m, refluxo6HP; excepcional sem refluxo; falha dissipação sem dano ao alvo, refluxo12HP. Área indiscriminada; sem imunidade automática de aliados/conjurador, dano contínuo, ignição automática ou dano extra à couraça. Exige pesquisa, isolamento do conjurador e reprodução validada; custo/dano/raio definitivos pendentes."
@@ -1091,8 +1091,8 @@
       "nome": "Ruptura Infernal",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Desenvolver explosão radial autoral de Chamas Negras por compressão e liberação instantânea; estabilizar contenção e proteger o conjurador.",
-      "progresso": "C782 primeira manifestação DT25 total26,18MP,6HP refluxo,34 dano mágico em criatura a2m, raio4m, +20XP. Nenhuma rerrolagem usada.",
-      "efeito_atual": "Protótipo experimental Ruptura Infernal: raio4m, 34 mágico,18MP no ensaio, refluxo6HP. Não permanente.",
+      "progresso": "C782 primeira manifestação DT25 total26,18MP,6HP refluxo,34 dano mágico em criatura a2m, raio4m, +20XP. Nenhuma rerrolagem usada. C865 segunda manifestação em combate DT25 total28,15MP líquidos (base18),34 mágico em raio4m,6HP refluxo interno; repetibilidade de manifestação demonstrada, segurança/antirrefluxo ainda não validados.",
+      "efeito_atual": "Protótipo experimental: raio4m,34 mágico, custo experimental18 base/15 líquido com Economia III, refluxo6HP em sucesso comum. Não permanente.",
       "condicao_para_prosseguir": "Após combate e recuperação, estudar isolamento/antirrefluxo, testar em área segura sem aliados, reproduzir e validar estabilidade e parâmetros; não presumir aprendizado."
     },
     {
@@ -2330,7 +2330,7 @@
     },
     {
       "nome": "Ruptura Infernal",
-      "texto": "Primeiro ensaio bem-sucedido C782; estudar antirrefluxo e validar reprodução segura após combate e recuperação."
+      "texto": "C782 e C865: duas manifestações experimentais bem-sucedidas, ainda com refluxo6HP. Estudar isolamento/antirrefluxo e validar segurança em área controlada antes de aquisição permanente."
     },
     {
       "nome": "Sifão de Éter Puro II",
@@ -2518,5 +2518,5 @@
     "C861: dois quadrúpedes lupinos (~1,8m e ~3m) avistados na clareira, sem detecção percebida; espécie, capacidades, autoria e número total desconhecidos. Nenhuma luz azul observada.",
     "C862: duas criaturas reagiram ao ataque de Ashborn; menor gravemente ferida, ambas ativas. Sem espécie ou autoria integral confirmadas."
   ],
-  "retomada": "Rodada4: Égide Negra II ativa, DEF32, reserva3/25 e7turnos. Mordida maior totalmente absorvida. Maior intacta a2m, menor incapacitada, morte não verificada. HP113 MP69 PE50. Aguardar ação."
+  "retomada": "Rodada5: Ruptura experimental bem-sucedida,34 dano maior,6HP refluxo,15MP gastos. Maior ferida a2m, menor caída atingida pela área, morte não verificada. Égide DEF32,6turnos,reserva3. Convergência disponível, não ativada. HP107 MP54 PE50. Aguardar ação."
 }
