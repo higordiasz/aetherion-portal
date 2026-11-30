@@ -69,7 +69,8 @@ function combatView(D,search="",filter=""){
   const empty='<p class="empty">Nenhuma ação encontrada neste grupo.</p>';
   const left=group("physical")+group("magic");
   const middle=group("defense")+group("mobility")+group("special",rows.filter(x=>norm(x.name).includes("corte do elo")));
-  const right=group("passive")+group("reaction")+group("technique",rows,techCard)+group("special",rows.filter(x=>!norm(x.name).includes("corte do elo")))+quick;
+  const actionRules=`<section class="quick-combos"><h3 class="combat-group-title">Ações por rodada</h3>${combo("Movimento","1","Deslocamento conforme alcance e terreno")}${combo("Ação principal","1","Ataque, magia, cura, técnica ativa ou troca de equipamento")}${combo("Reação","1","Somente com gatilho e habilidade aplicáveis")}<p class="combo-note">Cadência Dupla: até dois ataques em uma principal. Passivas automáticas e exceções expressas.</p></section>`;
+  const right=actionRules+group("passive")+group("reaction")+group("technique",rows,techCard)+group("special",rows.filter(x=>!norm(x.name).includes("corte do elo")))+quick;
   return `<div class="combat-board">${lane("offense","Ataques","Espada e magias ofensivas",left||empty)}${lane("support","Defesa e suporte","Cura, proteção e mobilidade",middle||empty)}${lane("tech","Passivas e técnicas","Automáticas, usos declarados e bônus de referência",right)}</div>`;
 }
   return renderBoard();
