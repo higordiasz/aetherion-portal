@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V632",
-  "cena": 840,
-  "proxima": 841,
+  "checkpoint": "V633",
+  "cena": 841,
+  "proxima": 842,
   "dia": 112,
-  "periodo": "Inicio da tarde",
+  "periodo": "Tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 320,
-      "xp_total": 7070,
+      "xp_nivel": 355,
+      "xp_total": 7105,
       "ouro": 11,
       "xp_proximo_nivel": 1200
     },
@@ -771,6 +771,20 @@
         "Três porções compradas C840 por2ouro total."
       ],
       "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "corda-emprestada-hortas",
+      "nome": "Corda resistente emprestada",
+      "categoria": "equipamento",
+      "descricao": "Corda comum resistente, aproximadamente cinco metros cada; duas unidades emprestadas pelo condutor.",
+      "restricoes": [
+        "Devolver ao proprietário ao retornar à propriedade; não vender ou tratar como propriedade de Ashborn."
+      ],
+      "propriedades": [
+        "2 unidades de ~5m cada, empréstimo gratuito C841."
+      ],
+      "quantidade": 2,
       "equipado": false
     }
   ],
@@ -2095,7 +2109,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Estrada das Hortas — propriedade rural indicada",
+  "local": "Estrada das Hortas — cobertura próxima ao esconderijo suspeito",
   "agua": {
     "total": 2.2,
     "tratada": 2.2,
@@ -2166,7 +2180,7 @@
       "nome": "Salteadores da Estrada das Hortas",
       "ouro": 18,
       "prazo": 122,
-      "status": "Aceita — em execução",
+      "status": "Em execução — esconderijo suspeito localizado",
       "etapas": [
         "Briefing e contratação",
         "Investigar relatos e cumprir objetivo; avisar responsável local",
@@ -2299,7 +2313,7 @@
   "rota": [
     {
       "nome": "Estrada das Hortas",
-      "texto": "Dia112 início tarde: chegou ao acesso da propriedade indicada por Elira, testemunha pendente.",
+      "texto": "Dia112 tarde: construção rural suspeita localizada após seguir rastros; Ashborn em cobertura ~30m; cavalo na propriedade do condutor.",
       "atual": true
     },
     {
@@ -2407,7 +2421,8 @@
     "C833 LV11: referência histórica a Nhalor e passagem de duas colunas no acesso ao Primeiro Limiar; sem rota atual confirmada.",
     "C834: carta regional indica Vila da Copa Serena a nordeste de Luméria (~3 dias a cavalo em condições favoráveis); relato de duas colunas junto à bifurcação de riacho, uma erguida e outra parcialmente caída. Identidade e estado atuais não comprovados.",
     "C836 Economia III, Cadência Dupla I, Égide II, Voo III, fundamentos cinco elementos; Alma Una sem novo poder.",
-    "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES."
+    "C837: marcos de atributos v1 adotados; DES10, INT10/15 e RES10 ativos. Dois pontos em DES.",
+    "C841: testemunha dos roubos entrevistada, rastros seguidos até construção rural com quatro homens visíveis e caixas; interior e número total desconhecidos."
   ],
-  "retomada": "Dia112 início da tarde, Estrada das Hortas, entrada da propriedade rural indicada por Elira, cavalo sob Ashborn e Vaelith espectral habitual. C840 Dia112 manhã→inicio_da_tarde: funcionário encaminhou Ashborn aos três responsáveis. Vigências, termos e briefings confirmados; contratos assinados, vias com orientações gratuitas, prazo comum Dia122, retorno único após Salteadores→Pedreiras→Bosque, aviso ao responsável local após neutralização. Salteadores da Estrada das Hortas: Ataques próximos a antiga ponte de madeira; condutor acredita ter visto quatro homens, não conseguiu ver todos; propriedade rural indicada para entrevista com testemunha, ainda não realizada. Mercadorias roubadas restituídas; equipamentos apreendidos submetidos às autoridades. Captura ou neutralização conforme circunstâncias, prova e relatório. Nenhum direito presumido sobre bens alheios. Esboço do trecho e indicação da propriedade rural próxima à ponte; ~1h a cavalo desde Luméria. A Fera das Pedreiras Abandonadas: Criatura avistada nas antigas escavações, marcas nas pedras, restos de dois animais de carga; trabalhadores evitaram aquela área. Espécie, quantidade, capacidades e autoria não confirmadas. Identificar e neutralizar ameaça confirmada, apresentar evidência e relatório. Materiais da criatura podem ser recolhidos respeitando propriedade alheia. Indicação de entrada antiga e posto dos trabalhadores; caminho de ligação a partir da Estrada das Hortas assinalado de forma aproximada, não percorrido. Os Uivos do Bosque Cinzento: Uivos em pontos diferentes, rastros de tamanhos distintos, um caçador relatou luz azulada sem identificação. Sem alcateia, espécie ou magia confirmada. Investigar origem, neutralizar ameaças confirmadas, restabelecer segurança local; espólios de criaturas abatidas permitidos respeitando propriedade alheia. Indicação do acampamento dos carvoeiros e ligação aproximada a partir da região das pedreiras; não percorrida. Total proposto79ouro, pagamentos independentes após validação, zero recebido. Mercado Arcadas: comprou10 rações (5 pacotes de2 porções a1ouro, referência C739) por5ouro e 3 porções suplementares de forragem por2ouro, total7ouro, saldo11; abasteceu gratuitamente os odres2→2,5L. Avisou Serenya em casa sobre percurso e prazo, almoçaram, abraço/beijo recíprocos e despedida, sem prometer retorno exato; Vaelith segue junto. Retirou cavalo próprio estabulado no Santuário, conferiu arreios e acomodou bagagem, segundo ficou na Casa. Partiu montado após almoço e chegou cerca1h depois à entrada da propriedade rural indicada na Estrada das Hortas; consumo0,3L durante viagem, saldo2,2L tratada,11 rações e3 forragens. Nenhuma ração/forragem consumida nesta cena, refeição em casa, nenhum ataque, teste, XP, dano, mana, PE ou noite. Nenhuma entrevista ou investigação de campo iniciada. HP135 MP100 PE50 XP320/1200 total7070 ouro11 nível13 DEF22 RD7, atributos FOR6 DES10 INT15 RES11,0 pontos livres. Reações intactas. Próximo conversar com condutor testemunha, depois investigar ponte. CI01/RCA117 aguardam resposta, expedição Nhalor pendente."
+  "retomada": "Dia112 tarde, Estrada das Hortas, cobertura vegetal a~30m da construção suspeita. C841 Dia112 início da tarde→tarde: Ashborn desmontou e conversou com condutor/proprietário adulto de meia-idade (sem nome informado), na propriedade indicada por Elira. Apresentou contrato, testemunha relatou quatro homens na ponte (dois espadas, um arco, outro dava ordens), roubaram parte da carga e seguiram lado arborizado do riacho; não conhece esconderijo. Emprestou gratuitamente duas cordas resistentes ~5m cada, a devolver quando passar pela propriedade; concordou em abrigar temporariamente cavalo e bagagem de montaria, sem taxa acordada, nenhum outro bem transferido. Ashborn foi a pé ao trecho. Rastreamento DT18 d20 real16+INT15+RastreamentoII2=33 excepcional; pegadas recentes de botas e passagem fora estrada. Furtividade DT16 d20 real1+DES10+FurtividadeI1=12 falha: dois homens armados (um arqueiro) avistados junto ponte, ruído de galho chamou atenção, examinaram vegetação sem chegar à posição ou identificar Ashborn; cautelosos. Ashborn permaneceu imóvel, esperou afastamento e seguiu vestígios; DT18 d20 real18+INT15+RastreamentoII2=35 excepcional, localizou construção rural antiga parcialmente abandonada cercada árvores; quatro homens visíveis incluindo os dois anteriores, caixas empilhadas junto à construção, conteúdo desconhecido. Posição encoberta a~30m, no momento não há indicação de detecção específica de Ashborn; vigilância cautelosa, não presumir surpresa automática. Interior, número total, identidade e autoria individual não confirmados. Nenhum ataque, iniciativa, magia, PE, reação, ferimento, pagamento, noite ou conclusão de contrato. +35XP por dois feitos inéditos de reconhecimento e localização (15+20); duas cordas portadas em empréstimo; demais recursos e água inalterados. HP135 MP100 PE50 XP355/1200 total7105 ouro11 Nv13 DEF22 RD7, FOR6 DES10 INT15 RES11,0 livres. Cavalos: um temporariamente abrigado na propriedade do condutor, outro Casa das Violetas. 11rações, 3forragens e2,2L água tratada. Três contratos ativos, prazo122, ordem Salteadores→Pedreiras→Bosque, retorno único. Devolver cordas e recolher cavalo antes de partir. CI01/RCA117 e Nhalor pendentes."
 }
