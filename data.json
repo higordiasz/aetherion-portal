@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V668",
-  "cena": 876,
-  "proxima": 877,
+  "checkpoint": "V669",
+  "cena": 877,
+  "proxima": 878,
   "dia": 114,
   "periodo": "Manha",
   "personagem": {
@@ -2316,7 +2316,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Quadro Público de Serviços (Santuário)",
+  "local": "Luméria — Santuário, ala de cuidados",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2648,5 +2648,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: no Quadro Público, três anúncios preliminares: Runas do Aqueduto 8ouro, Predador da Ravina 24ouro, Túneis da Mina Esquecida 42ouro. Nenhuma contratação. Aguardar escolha. Ouro135 HP122 MP100 PE50 XP845/1200."
+  "retomada": "Dia114 manhã: recusou os contratos por enquanto e encontrou Serenya em suas atividades no Santuário. Ela perguntou pela venda e planos do dia. Aguardar resposta. Ouro135 HP122 MP100 PE50 XP845/1200."
 }
