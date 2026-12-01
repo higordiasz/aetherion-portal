@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V673",
-  "cena": 881,
-  "proxima": 882,
-  "dia": 114,
-  "periodo": "Meio dia",
+  "checkpoint": "V674",
+  "cena": 882,
+  "proxima": 883,
+  "dia": 116,
+  "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -12,11 +12,11 @@
     "nivel": 13,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 122,
+      "hp": 135,
       "hp_max": 135,
       "mp": 100,
       "mp_max": 100,
-      "pe": 40,
+      "pe": 50,
       "pe_max": 50,
       "xp_nivel": 970,
       "xp_total": 7720,
@@ -112,7 +112,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 0,
+      "noites": 2,
       "necessarias": 2
     },
     "criticos": {
@@ -2333,7 +2333,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Arquivos do Santuário",
+  "local": "Luméria — Casa das Violetas",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2460,11 +2460,11 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C881 esboço: Luméria→Copa Serena (~3dias montado favoráveis), orientação local em Nhalor, procurar bifurcação de riacho e duas colunas; via CI01 separada como linha de busca sem posição relativa comprovada. Preparar logística, nenhuma viagem."
+      "texto": "C881 esboço: Luméria→Copa Serena (~3dias montado favoráveis), orientação local em Nhalor, procurar bifurcação de riacho e duas colunas; via CI01 separada como linha de busca sem posição relativa comprovada. Preparar logística, nenhuma viagem. C882 plano revisado em casa, preparar equipamentos/provisões/orçamento, Copa Serena como base proposta; nenhuma partida."
     },
     {
       "nome": "Lar em Luméria",
-      "texto": "Primeira noite do casal em casa Dia93→94 C806; café com mantimentos de Serenya. Lyra não pernoitou, quarto reservado e estudos preservados; horários a combinar. Depósito64 tipos/73 unidades, mochila6 tipos, custódia0. Roupas de cama adicionais e pertences pendentes."
+      "texto": "C882 descanso em casa noites114/115, primeira estadia voluntária de Lyra noite115, café dos três manhã116. Quarto reservado, estudos preservados, sem mudança definitiva ou nova compra; dinheiro doméstico ainda não transferido."
     },
     {
       "nome": "Ruptura Infernal",
@@ -2520,17 +2520,17 @@
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "Coproprietária Casa das Violetas; C878 soube da intenção de viagem mais longa e de deixar dinheiro em casa, sem valor ou transferência. Abraço e beijo recíprocos; espera jantar juntos hoje, sem horário combinado. Acolhimento de Lyra mantido."
+      "texto": "Coproprietária Casa das Violetas; C882 dois dias de descanso juntos, primeira estadia de Lyra e café dos três manhã116. Intenção de viagem futura e de deixar moedas em casa, sem transferência ou data de partida."
     },
     {
       "nome": "Lyra",
       "tipo": "Irmã adotiva",
-      "texto": "Irmã adotiva,13 anos. Lume comum independente10min uma vez, variante avançada não dominada. Quarto reservado na Casa das Violetas, pode vir quando quiser, deseja trazer livros. Estadias e horários a combinar."
+      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C882 primeira estadia voluntária no quarto reservado noite115, café manhã116; estudos e horários habituais preservados. Sem mudança definitiva. Lume comum independente10min uma vez, variante avançada não dominada."
     },
     {
       "nome": "Theron",
       "tipo": "Mentor",
-      "texto": "Mentor de Ashborn e Lyra. Conheceu a casa e concordou com acolhimento de Lyra, preservando horários de aulas e práticas."
+      "texto": "Mentor de Ashborn e Lyra. C882 combinou com Lyra manutenção dos horários e estudos durante primeira estadia na Casa das Violetas."
     },
     {
       "nome": "Aldren",
@@ -2556,7 +2556,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia114 meio-dia: Arquivos, esboço expedição Nhalor em preparação; venda C875 quitada, consulta guarda opcional Dia116.",
+      "texto": "Dia116 manhã: Casa das Violetas, descanso completo e plano Nhalor revisado. Consulta guarda opcional hoje; compras e partida pendentes.",
       "atual": true
     },
     {
@@ -2678,5 +2678,5 @@
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
   ],
-  "retomada": "Dia114 meio-dia: RI04 consultado, referências CI01 a via de serviço a montante, passagem rochosa e marco três sulcos. Esboço de busca dos dois locais em Nhalor sem localização atual; CI07 não identificada. +50XP, sem PE. Ouro135 HP122 MP100 PE40 XP970/1200."
+  "retomada": "Dia116 manhã: duas noites adequadas, HP135 MP100 PE50 XP970/1200 ouro135. Plano Nhalor revisado, compras/partida ainda pendentes. Café com Serenya e Lyra após primeira estadia voluntária. Consulta guarda opcional hoje."
 }
