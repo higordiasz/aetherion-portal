@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V674",
-  "cena": 882,
-  "proxima": 883,
+  "checkpoint": "V675",
+  "cena": 883,
+  "proxima": 884,
   "dia": 116,
   "periodo": "Manha",
   "personagem": {
@@ -2333,7 +2333,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas",
+  "local": "Luméria — Posto de atendimento da guarda",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2520,17 +2520,17 @@
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "Coproprietária Casa das Violetas; C882 dois dias de descanso juntos, primeira estadia de Lyra e café dos três manhã116. Intenção de viagem futura e de deixar moedas em casa, sem transferência ou data de partida."
+      "texto": "Coproprietária Casa das Violetas; C882 dois dias de descanso juntos, primeira estadia de Lyra e café dos três manhã116. Intenção de viagem futura e de deixar moedas em casa, sem transferência ou data de partida. C883: caminhou de mãos dadas com Ashborn e Lyra ao Santuário, retomou deveres."
     },
     {
       "nome": "Lyra",
       "tipo": "Irmã adotiva",
-      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C882 primeira estadia voluntária no quarto reservado noite115, café manhã116; estudos e horários habituais preservados. Sem mudança definitiva. Lume comum independente10min uma vez, variante avançada não dominada."
+      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C882 primeira estadia voluntária no quarto reservado noite115, café manhã116; estudos e horários habituais preservados. Sem mudança definitiva. Lume comum independente10min uma vez, variante avançada não dominada. C883: voltou ao Santuário de mãos dadas com irmão e Serenya, convidada a refeições e visitas mais frequentes; retomou estudos com Theron."
     },
     {
       "nome": "Theron",
       "tipo": "Mentor",
-      "texto": "Mentor de Ashborn e Lyra. C882 combinou com Lyra manutenção dos horários e estudos durante primeira estadia na Casa das Violetas."
+      "texto": "Mentor de Ashborn e Lyra. C882 combinou com Lyra manutenção dos horários e estudos durante primeira estadia na Casa das Violetas. C883: acolheu Lyra nos estudos e concordou com visitas frequentes sem abandonar exercícios."
     },
     {
       "nome": "Aldren",
@@ -2556,7 +2556,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia116 manhã: Casa das Violetas, descanso completo e plano Nhalor revisado. Consulta guarda opcional hoje; compras e partida pendentes.",
+      "texto": "Dia116 manhã: posto de atendimento da guarda. Autorizada retirada de 3 espadas e 1 arco, termo ainda não assinado; 14ouro e anotações retidos. Preparativos Nhalor pendentes.",
       "atual": true
     },
     {
@@ -2678,5 +2678,5 @@
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
   ],
-  "retomada": "Dia116 manhã: duas noites adequadas, HP135 MP100 PE50 XP970/1200 ouro135. Plano Nhalor revisado, compras/partida ainda pendentes. Café com Serenya e Lyra após primeira estadia voluntária. Consulta guarda opcional hoje."
+  "retomada": "Dia116 manhã: caminhou ao Santuário com Serenya e Lyra, convidou irmã a visitas frequentes. Guarda autorizou retirada de 3 espadas e 1 arco mediante assinatura/entrega; ainda não recebidos, bolsa14ouro e anotações retidas, sem recompensa adicional. Ouro135 HP135 MP100 PE50 XP970/1200."
 }
