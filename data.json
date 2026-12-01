@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V677",
-  "cena": 885,
-  "proxima": 886,
+  "checkpoint": "V678",
+  "cena": 886,
+  "proxima": 887,
   "dia": 116,
   "periodo": "Manha",
   "personagem": {
@@ -16,11 +16,11 @@
       "hp_max": 135,
       "mp": 100,
       "mp_max": 100,
-      "pe": 50,
+      "pe": 40,
       "pe_max": 50,
       "xp_nivel": 970,
       "xp_total": 7720,
-      "ouro": 160,
+      "ouro": 123,
       "xp_proximo_nivel": 1200
     },
     "atributos": {
@@ -28,7 +28,7 @@
       "des": 10,
       "int": 15,
       "res": 11,
-      "def": 15,
+      "def": 24,
       "rd": 7,
       "pontos_livres": 0
     },
@@ -112,7 +112,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 2,
+      "noites": 0,
       "necessarias": 2
     },
     "criticos": {
@@ -144,8 +144,8 @@
       "destreza": 5,
       "marcos": 2,
       "natural": 12,
-      "equipamentos": 3,
-      "total": 15
+      "equipamentos": 12,
+      "total": 24
     },
     "equipamentos": {
       "slots": {
@@ -162,15 +162,15 @@
         "mao_secundaria": "Mão Secundária"
       },
       "ocupados": {
-        "cabeca": null,
-        "capa": "capa-comum-ashborn",
+        "cabeca": "elmo-aberto-aco-praca",
+        "capa": "capa-viagem-reforcada-praca",
         "colar": null,
-        "torso": "tunica-comum-ashborn",
-        "luvas": null,
+        "torso": "armadura-couro-reforcado-praca",
+        "luvas": "luvas-couro-reforcado-praca",
         "anel_1": null,
         "anel_2": null,
-        "pernas": "calca-comum-ashborn",
-        "botas": "botas-comuns-ashborn",
+        "pernas": "calcas-couro-reforcado-praca",
+        "botas": "botas-reforcadas-praca",
         "mao_principal": "lamina-do-vazio",
         "mao_secundaria": null
       },
@@ -907,94 +907,6 @@
       "equipado": false
     },
     {
-      "id": "capa-comum-ashborn",
-      "nome": "Capa comum de viagem",
-      "categoria": "vestuario",
-      "descricao": "Capa simples do vestuário habitual de mago/espadachim; proteção leve.",
-      "restricoes": [
-        "Sem encantamento, bônus de RD ou atributos."
-      ],
-      "propriedades": [
-        "+1 DEF enquanto equipado"
-      ],
-      "quantidade": 1,
-      "equipado": true,
-      "raridade": "comum",
-      "equipamento": {
-        "slots_permitidos": [
-          "capa"
-        ],
-        "duas_maos": false,
-        "bonus_def": 1
-      }
-    },
-    {
-      "id": "tunica-comum-ashborn",
-      "nome": "Túnica comum de espadachim",
-      "categoria": "vestuario",
-      "descricao": "Veste cotidiana de tecido, sem armadura ou encantamento.",
-      "restricoes": [
-        "Sem encantamento, bônus de RD ou atributos."
-      ],
-      "propriedades": [
-        "+1 DEF enquanto equipado"
-      ],
-      "quantidade": 1,
-      "equipado": true,
-      "raridade": "comum",
-      "equipamento": {
-        "slots_permitidos": [
-          "torso"
-        ],
-        "duas_maos": false,
-        "bonus_def": 1
-      }
-    },
-    {
-      "id": "calca-comum-ashborn",
-      "nome": "Calça comum de viagem",
-      "categoria": "vestuario",
-      "descricao": "Calça cotidiana, sem proteção mecânica adicional.",
-      "restricoes": [
-        "Sem encantamento, bônus de RD ou atributos."
-      ],
-      "propriedades": [
-        "Sem bônus de DEF"
-      ],
-      "quantidade": 1,
-      "equipado": true,
-      "raridade": "comum",
-      "equipamento": {
-        "slots_permitidos": [
-          "pernas"
-        ],
-        "duas_maos": false,
-        "bonus_def": 0
-      }
-    },
-    {
-      "id": "botas-comuns-ashborn",
-      "nome": "Botas comuns de viagem",
-      "categoria": "vestuario",
-      "descricao": "Calçado de viagem simples, sem encantamento.",
-      "restricoes": [
-        "Sem encantamento, bônus de RD ou atributos."
-      ],
-      "propriedades": [
-        "+1 DEF enquanto equipado"
-      ],
-      "quantidade": 1,
-      "equipado": true,
-      "raridade": "comum",
-      "equipamento": {
-        "slots_permitidos": [
-          "botas"
-        ],
-        "duas_maos": false,
-        "bonus_def": 1
-      }
-    },
-    {
       "id": "notas-consulta-ci01-c17-c880",
       "nome": "Anotações da Consulta CI-01 e C-17",
       "categoria": "documento",
@@ -1010,6 +922,144 @@
       ],
       "quantidade": 1,
       "equipado": false
+    },
+    {
+      "id": "armadura-couro-reforcado-praca",
+      "nome": "Armadura de Couro Reforçado",
+      "categoria": "armadura",
+      "descricao": "Couro reforçado, leve e flexível para viagem.",
+      "restricoes": [
+        "Sem encantamento ativo, bônus RD, outros atributos ou efeito mecânico adicional. Bônus DEF somente enquanto equipado."
+      ],
+      "propriedades": [
+        "Bônus +3 DEF somente equipado no slot torso.",
+        "Oferta C885: 14ouro, uma unidade/conjunto."
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "torso"
+        ],
+        "duas_maos": false,
+        "bonus_def": 3
+      }
+    },
+    {
+      "id": "elmo-aberto-aco-praca",
+      "nome": "Elmo aberto de aço",
+      "categoria": "armadura",
+      "descricao": "Elmo aberto de aço.",
+      "restricoes": [
+        "Sem encantamento ativo, bônus RD, outros atributos ou efeito mecânico adicional. Bônus DEF somente enquanto equipado."
+      ],
+      "propriedades": [
+        "Bônus +2 DEF somente equipado no slot cabeca.",
+        "Oferta C885: 8ouro, uma unidade/conjunto."
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "cabeca"
+        ],
+        "duas_maos": false,
+        "bonus_def": 2
+      }
+    },
+    {
+      "id": "luvas-couro-reforcado-praca",
+      "nome": "Luvas de couro reforçado",
+      "categoria": "armadura",
+      "descricao": "Par de luvas de couro reforçado.",
+      "restricoes": [
+        "Sem encantamento ativo, bônus RD, outros atributos ou efeito mecânico adicional. Bônus DEF somente enquanto equipado."
+      ],
+      "propriedades": [
+        "Bônus +1 DEF somente equipado no slot luvas.",
+        "Oferta C885: 5ouro, uma unidade/conjunto."
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "luvas"
+        ],
+        "duas_maos": false,
+        "bonus_def": 1
+      }
+    },
+    {
+      "id": "botas-reforcadas-praca",
+      "nome": "Botas reforçadas",
+      "categoria": "armadura",
+      "descricao": "Par de botas reforçadas.",
+      "restricoes": [
+        "Sem encantamento ativo, bônus RD, outros atributos ou efeito mecânico adicional. Bônus DEF somente enquanto equipado."
+      ],
+      "propriedades": [
+        "Bônus +2 DEF somente equipado no slot botas.",
+        "Oferta C885: 7ouro, uma unidade/conjunto."
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "botas"
+        ],
+        "duas_maos": false,
+        "bonus_def": 2
+      }
+    },
+    {
+      "id": "calcas-couro-reforcado-praca",
+      "nome": "Calças de couro reforçado",
+      "categoria": "armadura",
+      "descricao": "Calças de couro reforçado.",
+      "restricoes": [
+        "Sem encantamento ativo, bônus RD, outros atributos ou efeito mecânico adicional. Bônus DEF somente enquanto equipado."
+      ],
+      "propriedades": [
+        "Bônus +2 DEF somente equipado no slot pernas.",
+        "Oferta C885: 9ouro, uma unidade/conjunto."
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "pernas"
+        ],
+        "duas_maos": false,
+        "bonus_def": 2
+      }
+    },
+    {
+      "id": "capa-viagem-reforcada-praca",
+      "nome": "Capa de viagem reforçada",
+      "categoria": "armadura",
+      "descricao": "Capa de viagem de tecido reforçado.",
+      "restricoes": [
+        "Sem encantamento ativo, bônus RD, outros atributos ou efeito mecânico adicional. Bônus DEF somente enquanto equipado."
+      ],
+      "propriedades": [
+        "Bônus +2 DEF somente equipado no slot capa.",
+        "Oferta C885: 8ouro, uma unidade/conjunto."
+      ],
+      "quantidade": 1,
+      "equipado": true,
+      "raridade": "comum",
+      "equipamento": {
+        "slots_permitidos": [
+          "capa"
+        ],
+        "duas_maos": false,
+        "bonus_def": 2
+      }
     }
   ],
   "cavalos": 2,
@@ -2556,7 +2606,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia116 manhã: Praça dos Artesãos. Venda das armas por25ouro concluída; saldo160. Armaduras e acessórios cotados, compra pendente. Bolsa14ouro retida na guarda.",
+      "texto": "Dia116 manhã: Praça dos Artesãos, conjunto de couro reforçado adquirido/equipado por37ouro líquidos, DEF24, saldo123, PE40. Preparativos Nhalor pendentes.",
       "atual": true
     },
     {
@@ -2678,5 +2728,5 @@
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
   ],
-  "retomada": "Dia116 manhã: negociação28/24, armas vendidas por25ouro, saldo160. Nove peças de proteção cotadas no estoque C885, nenhuma compra/equipagem. HP135 MP100 PE50 XP970/1200 DEF15 RD7. Aguardar decisão."
+  "retomada": "Dia116 manhã: conjunto couro reforçado + elmo, luvas, botas, calças, capa adquirido/equipado por37ouro líquidos, troca roupas antigas. DEF24 RD7, ouro123 PE40 HP135 MP100 XP970/1200. Preparativos Nhalor pendentes."
 }
