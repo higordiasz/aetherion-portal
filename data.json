@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "checkpoint": "V680",
-  "cena": 888,
-  "proxima": 889,
-  "dia": 116,
-  "periodo": "Fim da manha",
+  "checkpoint": "V681",
+  "cena": 889,
+  "proxima": 890,
+  "dia": 120,
+  "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
     "heranca": "Herança das Sombras",
-    "nivel": 13,
+    "nivel": 14,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 135,
-      "hp_max": 135,
-      "mp": 100,
-      "mp_max": 100,
-      "pe": 40,
+      "hp": 140,
+      "hp_max": 140,
+      "mp": 105,
+      "mp_max": 105,
+      "pe": 50,
       "pe_max": 50,
-      "xp_nivel": 970,
-      "xp_total": 7720,
-      "ouro": 115,
-      "xp_proximo_nivel": 1200
+      "xp_nivel": 15,
+      "xp_total": 7965,
+      "ouro": 117,
+      "xp_proximo_nivel": 1300
     },
     "atributos": {
       "for": 6,
@@ -30,7 +30,7 @@
       "res": 11,
       "def": 24,
       "rd": 7,
-      "pontos_livres": 0
+      "pontos_livres": 2
     },
     "condicoes": [
       {
@@ -86,15 +86,15 @@
       },
       {
         "id": "convergencia-arcana-controlada",
-        "nome": "Convergência Arcana Controlada",
-        "mp": 6,
-        "efeito": "+2 em testes de ataque com espada por 3 turnos, +3 no dano do PRIMEIRO golpe de espada que acertar durante duração; 1 vez por combate; sem HP gasto"
+        "nome": "Convergência Arcana Controlada II",
+        "mp": 10,
+        "efeito": "Convergência Arcana Controlada II: técnica ativa 10MP (não feitiço com desconto), +3 nos acertos de ataques com espada por três turnos incluindo ativação, +9 de dano uma única vez no primeiro golpe com espada que acerte; 1/combate, substitui versão anterior, não acumula. Descarga não multiplica por número de impactos, +9 integra dano do golpe antes da mitigação conforme perfil, não afeta projéteis sem espada. Sem HP gasto; estruturas encerradas ao final do prazo."
       },
       {
-        "id": "cadencia-dupla-i",
-        "nome": "Cadência Dupla I",
+        "id": "cadencia-dupla-ii",
+        "nome": "Cadência Dupla II",
         "mp": 0,
-        "efeito": "Passiva: até duas ações de ataque por turno, físico+físico, físico+magia ou magia+magia, sem penalidade no segundo. Cada ataque resolve acerto, dano, custo MP e limites próprios. Alvos podem diferir. Não dá ação utilitária extra, não duplica reação, movimento ou usos limitados; não encadeia ações adicionais."
+        "efeito": "Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução."
       }
     ],
     "aperfeicoamentos": [
@@ -112,7 +112,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 0,
+      "noites": 2,
       "necessarias": 2
     },
     "criticos": {
@@ -393,15 +393,6 @@
       "efeito": "Primeira manifestação: explosão instantânea radial de Chamas Negras, raio4m centrado na palma, 34 de dano mágico à criatura dentro da área; refluxo6HP ao conjurador.",
       "custo_mp_estimado": 18,
       "limite": "Experimental, sem aquisição permanente ou conjuração segura garantida. Parâmetros do ensaio C782: sucesso34 mágico em raio4m, refluxo6HP; excepcional sem refluxo; falha dissipação sem dano ao alvo, refluxo12HP. Área indiscriminada; sem imunidade automática de aliados/conjurador, dano contínuo, ignição automática ou dano extra à couraça. Exige pesquisa, isolamento do conjurador e reprodução validada; custo/dano/raio definitivos pendentes."
-    },
-    {
-      "id": "convergencia-arcana-controlada-ii",
-      "nome": "Convergência Arcana Controlada II",
-      "status": "experimental",
-      "observacao": "DT28 d20=6 total26 falha, rerrolagem18 total38 excepcional, 5PE gastos, segunda preservada; ativação estável junto à Égide. Ainda não houve golpe para validar descarga. C815 golpe híbrido confirmado com +3 acerto e +9 dano, reserva consumida, resta1 turno de +3 acerto. C816: último turno +3 acerto no Corte Rúnico, término natural estável, sem refluxo; +20XP pela primeira demonstração completa C814–816, reprodução independente pendente.",
-      "efeito": "Primeiro ensaio em combate bem-sucedido: 10MP, +3 nos testes de acerto com espada por três turnos iniciais, +9 no dano do primeiro golpe de espada que acertar durante duração. C815: primeira descarga bem-sucedida, Corte da Chama Vazia27+9=36 efetivo, acerto25/18, sem refluxo observado. C816: dissipação natural estável após terceiro turno.",
-      "custo_mp_estimado": 10,
-      "limite": "Experimental, não permanente. Uso1/combate compartilhado com técnica original, não acumula seus bônus. +9 em um único primeiro golpe com espada bem-sucedido, sem multiplicação por impacto ou projétil. Duração de três turnos incluindo ativação, sem HP gasto. Falha final após rerrolagens dissiparia energia sem bônus, custo10MP. Necessário validar golpe e descarga, sustentação e reprodução independente; técnica original preservada. Primeira descarga validada em C815; falta reprodução independente e encerramento estável. Não adquirida permanentemente. C816 encerrou sem refluxo; ainda requer reprodução independente para aquisição permanente."
     }
   ],
   "maestrias": [
@@ -480,11 +471,11 @@
     {
       "id": "combate-arcano",
       "nome": "Combate Arcano",
-      "titulo": "Mestre do Combate Arcano",
-      "grau": 3,
-      "proximo_marco": "Validar uma técnica híbrida nova, repetível e adaptável.",
-      "justificativa": "Sincronia espada-magia, Convergência Controlada e aplicação real de voo e ataque. C836 Cadência Dupla I validada.",
-      "bonus": 3
+      "titulo": "Veterano do Combate Arcano",
+      "grau": 4,
+      "proximo_marco": "Domínio extraordinário sustentado em aplicações variadas e adversas, novas contribuições originais e reprodução.",
+      "justificativa": "Sincronia espada-magia, Convergência Controlada e aplicação real de voo e ataque. C836 Cadência Dupla I validada. C889: Convergência II e Cadência II permanentemente validadas após demonstrações C812–816/C836 e reprodução independente; adaptações de ataque, preparação, defesa e cura.",
+      "bonus": 4
     },
     {
       "id": "esquiva",
@@ -1343,6 +1334,42 @@
       "progresso": "C829 noite96: Ashborn entrou em casa, revisou conhecimentos e elaborou conceitos combinando disciplinas. DT22, INT15+MetamagiaII2+Sustentação Adaptativa I2 (estabilidade de estruturas combinadas), sorteio real container Python secrets d20=18 total37 excepcional, +25XP por síntese inédita. Princípio de Integração Multiescolar I, conceitual: separar funções de cada elemento, circuito de integração e dissipação independente. Esboços: Passo das Cinzas (Grávito-Eólica+Chamas Negras, deslocamento breve por alívio gravitacional e vento, rastro breve de chamas, não teleporte); Cárcere do Eclipse (gravidade+runas+Chamas Negras, contenção localizada e chamas confinadas, sem garantia de imobilização); Lâmina do Horizonte Negro (Esgrima+Vento+Chamas Negras+Projeção Arcana, arco cortante lançado pela espada, ataque à distância). Conceitos, sem custo, dano, duração, alcance, efeito, protótipo ativo ou magia aprendida. Nenhum MP/PE ou ativação de artefato.",
       "efeito_atual": "Três conceitos registrados, sem magia ou bônus.",
       "condicao_para_prosseguir": "Escolher projeto e desenvolver parâmetros e ensaios após recuperação."
+    },
+    {
+      "id": "convergencia-arcana-controlada-ii",
+      "nome": "Convergência Arcana Controlada II",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Validar evolução do protótipo C814–816.",
+      "progresso": "Dia116 fim da manhã→noite: Ashborn iniciou time skip autorizado. Comprou 1 lote de alimentos básicos consumidos em casa (1ouro), 2ouro de materiais comuns de treino (giz, tiras de fixação e reposição de acolchoamento, utilizados no período; sem item remanescente). Espaço de treino autorizado do Santuário, alvos inertes, interrupção de ensaios antes de perigo. Convergência II, sequência 30PE +15, reserva10PE para até duas falhas, nenhuma usada. DT26 d20=12 total49 e DT28 d20=19 total56, INT15+Combate Arcano III3+Mente Arcana2+Sustentação Adaptativa2+PE15. Três circuitos independentes de bancada (3x10MP), Corte Rúnico2 e Corte Chama Vazia9 em alvos inertes (11MP), 4 Voo III 28MP, 4 Levitação II 12MP, 5 Lume 5MP, 2 Lanças Chama Negra 12MP. Total98MP,30PE, +30XP pela reprodução de ativação e descarga/encerramento, distinta da primeira demonstração C814–816. Sem dano/lesão, sem novo poder ainda. Treino elementar de circulação e observação não invasiva de fontes conhecidas, sem manifestação nova. Jantar doméstico e noite adequada, MP restaurado, PE10 permanece primeira noite. Dia117: reprodução independente Convergência II DT25 d20=14+INT15+Combate Arcano III3+Mente Arcana2+Sustentação Adaptativa2=36 excepcional, sem PE, treino físico/mágico/híbrido, descarga única e dissipação após três ciclos; +30XP pela validação inédita. Convergência Arcana Controlada II: técnica ativa 10MP (não feitiço com desconto), +3 nos acertos de ataques com espada por três turnos incluindo ativação, +9 de dano uma única vez no primeiro golpe com espada que acerte; 1/combate, substitui versão anterior, não acumula. Descarga não multiplica por número de impactos, +9 integra dano do golpe antes da mitigação conforme perfil, não afeta projéteis sem espada. Sem HP gasto; estruturas encerradas ao final do prazo. Três circuitos 30MP, 2 Cortes Rúnicos4MP, Corte Chama Vazia9MP, 4 Voo28MP, 4 Levitação12MP, 2 Lanças12MP, 3 Projéteis3MP =98MP. Condicionamento de carga e resistência DT18 d20=2+RES11+AtletismoII2=15 falha, encerrou esforço físico intenso, sem lesão e sem promoção. Leitura de postura Instinto da Lâmina DT22 d20=15+DES10+EsgrimaIII3=28 sucesso +15XP por demonstração inédita; Réquiem DT22 d20=11+DES10+EsgrimaIII3=24 sucesso +20XP por contra-ataque controlado contra alvo de treino após desvio/aparo simulado, sem bônus permanente ou ação extra. Treino de precisão e guarda rotineiro sem XP repetido. 1ouro lote alimentação doméstica, refeições e noite adequada, MP máximo; segunda noite restaura PE50.",
+      "efeito_atual": "Convergência Arcana Controlada II: técnica ativa 10MP (não feitiço com desconto), +3 nos acertos de ataques com espada por três turnos incluindo ativação, +9 de dano uma única vez no primeiro golpe com espada que acerte; 1/combate, substitui versão anterior, não acumula. Descarga não multiplica por número de impactos, +9 integra dano do golpe antes da mitigação conforme perfil, não afeta projéteis sem espada. Sem HP gasto; estruturas encerradas ao final do prazo.",
+      "condicao_para_prosseguir": "Concluída; técnica ativa preserva limites."
+    },
+    {
+      "id": "cadencia-dupla-ii",
+      "nome": "Cadência Dupla II",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Permitir duas ações principais nas combinações compatíveis.",
+      "progresso": "Dia118: sequência Cadência com 40PE +20, reserva10PE até duas falhas, não consumida. Égide+ataque DT26 d20=6 total48; Restauração+ataque DT25 d20=20 total60 crítico; Convergência II+ataque DT28 d20=16 total58 excepcional. INT15+Combate Arcano III3+Mente Arcana2 e Sustentação Adaptativa2 apenas ensaios Égide/Convergência, +PE20. Duas séries de cada combinação em alvos inertes (2x(15+2)=34MP, 2x(4+2)=12MP, 2x(10+2)=24MP); Restauração aplicada a si sem ferimento, não criou HP. 4 Levitação12MP,2 Voo14MP,4 Lume4MP; total100MP. Theron observou parte, sem bônus numérico. +45XP pelas três novas combinações (15 cada), aquisição ainda depende de reprodução sem PE. Refeições domésticas, lote1ouro, noite118 adequada, MP máximo, PE10 primeira noite. Dia119 manhã: reprodução independente Cadência II DT27 d20=6+INT15+Combate ArcanoIII3+Mente Arcana2+Sustentação2=28 sucesso, DT28 d20=10+15+3+Mente2=30 sucesso, sem PE. Duas séries de cada combinação, 70MP, sustentações e transições reproduzidas, encerramento seguro; +60XP por validação independente das famílias de sustentação/preparação e restauração (30 cada), sem repetir XP de Cadência I. Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução. Combate Arcano IV promovido ao final dos testes e do dia, apoiado em histórico C812–816, C836 e C889 duas evoluções reproduzidas, bônus4 prospectivo, sem afetar testes anteriores.",
+      "efeito_atual": "Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução.",
+      "condicao_para_prosseguir": "Validar combinações de controle+ataque e duas ações não ofensivas antes de ampliar."
+    },
+    {
+      "id": "instinto-da-lamina-c889",
+      "nome": "Instinto da Lâmina",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "Leitura de distribuição de peso e abertura da guarda, reconhecimento de sinais de postura em simulação.",
+      "progresso": "DT22 d20=15+DES10+EsgrimaIII3=28, +15XP primeira demonstração.",
+      "efeito_atual": "Sem passiva permanente, bônus de DEF/acerto, previsão automática ou leitura mental. Reproduzir contra diferentes estilos.",
+      "condicao_para_prosseguir": "Reproduzir independentemente em condições variadas."
+    },
+    {
+      "id": "requiem-da-lamina-c889",
+      "nome": "Réquiem da Lâmina",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "Desvio/aparo e retorno preciso de lâmina em simulação, sem conjuração.",
+      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração.",
+      "efeito_atual": "Não concede ataque extra nem reação permanente; validar contra estilos diversos e definir gatilho/custo de reação antes de aprender.",
+      "condicao_para_prosseguir": "Reproduzir independentemente em condições variadas."
     }
   ],
   "inventario_guardado": [
@@ -2501,6 +2528,18 @@
         "Apresentar evidências e relatório para validação"
       ],
       "concluidas": 3
+    },
+    {
+      "nome": "As Runas do Aqueduto",
+      "ouro": 8,
+      "prazo": 119,
+      "status": "Concluída, validada e quitada — 8 ouro",
+      "etapas": [
+        "Confirmar oferta",
+        "Diagnosticar e reparar circuito isolado",
+        "Entregar parecer e receber pagamento"
+      ],
+      "concluidas": 3
     }
   ],
   "objetivos": [
@@ -2575,6 +2614,10 @@
     {
       "nome": "Consultar guarda — Salteadores",
       "texto": "Nova consulta opcional Dia116 sobre liberação dos bens e eventual resultado da apuração de recompensas. Nenhum direito ou pagamento garantido."
+    },
+    {
+      "nome": "Time skip — 60 dias de aprimoramento",
+      "texto": "C889: quatro noites116–119 concluídas, nível14, dois pontos livres, 56 dias restantes; Convergência II e Cadência II validadas, Instinto/Réquiem experimentais. Pausa para distribuição; não partir automaticamente."
     }
   ],
   "relacoes": [
@@ -2622,7 +2665,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia116 fim da manhã: Casa das Violetas, Mochila do Explorador adquirida por8ouro e em uso; conjunto couro DEF24, ouro115. Preparativos Nhalor pendentes.",
+      "texto": "Dia120 manhã: Casa das Violetas, após primeiro bloco de quatro noites de treinamento e missão Aqueduto. Nível14, dois pontos livres; restante do time skip em Luméria e arredores.",
       "atual": true
     },
     {
@@ -2742,7 +2785,8 @@
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação.",
     "C880: CI01 remete a RI04 folha12, antiga circunscrição Nhalor; não prova relação direta com Primeiro Limiar.",
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
-    "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
+    "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida.",
+    "C889: Convergência II e Cadência II validadas permanentemente; Instinto/Réquiem experimentais, Combate Arcano IV. Sem descoberta vincular."
   ],
-  "retomada": "Dia116 fim da manhã: Mochila do Explorador50L comprada por8ouro e em uso, bolsa pequena mantida. Retorno para casa, Serenya e Lyra no Santuário. Ouro115 HP135 MP100 PE40 XP970/1200 DEF24 RD7."
+  "retomada": "Dia120 manhã: primeiro bloco time skip (4 noites), nível14 XP15/1300 total7965, dois pontos livres; HP140 MP105 PE50 ouro117 DEF24 RD7. Pausa para escolha de atributos; 56 dias restantes, nenhuma partida."
 }
