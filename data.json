@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V672",
-  "cena": 880,
-  "proxima": 881,
+  "checkpoint": "V673",
+  "cena": 881,
+  "proxima": 882,
   "dia": 114,
-  "periodo": "Fim da manha",
+  "periodo": "Meio dia",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 100,
       "pe": 40,
       "pe_max": 50,
-      "xp_nivel": 920,
-      "xp_total": 7670,
+      "xp_nivel": 970,
+      "xp_total": 7720,
       "ouro": 135,
       "xp_proximo_nivel": 1200
     },
@@ -998,14 +998,15 @@
       "id": "notas-consulta-ci01-c17-c880",
       "nome": "Anotações da Consulta CI-01 e C-17",
       "categoria": "documento",
-      "descricao": "Anotações pessoais seletivas sobre recebimento histórico RV117, remissão RI04 folha12 e princípios técnicos de continuidade verificável.",
+      "descricao": "Anotações pessoais seletivas sobre recebimento histórico RV117, remissão RI04 folha12 e princípios técnicos de continuidade verificável. C881: referências RI04 folha12 e esboço das duas linhas de reconhecimento.",
       "restricoes": [
         "Sem original, cópia integral, nome individual protegido, localização atual, prova de identidade ou método seguro validado."
       ],
       "propriedades": [
         "Recebimento histórico do anexo RV117 na CI01 e conferência posterior sob custódia restrita.",
         "RI04 folha12; antiga circunscrição de Nhalor, sem localização moderna.",
-        "Três verificações: assinatura antes, continuidade durante, identidade/estabilidade depois. Interromper diante de divergência; separar alimentação e leitura; estabilidade não prova identidade."
+        "Três verificações: assinatura antes, continuidade durante, identidade/estabilidade depois. Interromper diante de divergência; separar alimentação e leitura; estabilidade não prova identidade.",
+        "RI04 folha12: via serviço a montante, passagem estreita entre formações rochosas, marco de pedra três sulcos horizontais, distinta dos caminhos de vigília ritual."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2443,7 +2444,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C880: recebimento histórico RV117 confirmado, conferência posterior ainda em custódia restrita; remissão RI04 folha12, antiga circunscrição Nhalor. Verificar disponibilidade RI04; conteúdo nominal, localização moderna e estado atual desconhecidos."
+      "texto": "C881 RI04 folha12 consultada: via de serviço a montante, passagem rochosa estreita, marco pedra três sulcos horizontais. Recebimento histórico RV117 confirmado C880; localização moderna, estado, nome protegido desconhecidos. CI07 não identificada."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -2459,7 +2460,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C879 esboço preliminar com fontes C832–834: Luméria a nordeste até Copa Serena (~3dias montado favoráveis); referência de colunas junto à bifurcação de riacho em Nhalor. Marco/templo sem localização atual confirmada. Planejar12–15dias de provisões, pesquisar relatos recentes, estradas, abastecimento e contatos; viagem não iniciada."
+      "texto": "C881 esboço: Luméria→Copa Serena (~3dias montado favoráveis), orientação local em Nhalor, procurar bifurcação de riacho e duas colunas; via CI01 separada como linha de busca sem posição relativa comprovada. Preparar logística, nenhuma viagem."
     },
     {
       "nome": "Lar em Luméria",
@@ -2555,8 +2556,18 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia114 manhã: venda de espólios quitada C875, 45ouro recebidos. C879 nos Arquivos, preparativos para expedição futura; consulta guarda opcional Dia116.",
+      "texto": "Dia114 meio-dia: Arquivos, esboço expedição Nhalor em preparação; venda C875 quitada, consulta guarda opcional Dia116.",
       "atual": true
+    },
+    {
+      "nome": "Vila da Copa Serena",
+      "texto": "Destino planejado, carta regional indica nordeste ~3dias montado; não percorrido.",
+      "atual": false
+    },
+    {
+      "nome": "Nhalor — buscas documentais",
+      "texto": "Primeiro Limiar: bifurcação/duas colunas; CI01: via serviço a montante/passagem rochosa/marco três sulcos. Sem localização moderna ou rota final comprovada.",
+      "atual": false
     },
     {
       "nome": "Currais do Vale Baixo",
@@ -2664,7 +2675,8 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação.",
     "C880: CI01 remete a RI04 folha12, antiga circunscrição Nhalor; não prova relação direta com Primeiro Limiar.",
-    "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional."
+    "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
+    "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
   ],
-  "retomada": "Dia114 fim da manhã: consulta CI01 e C17 concluída, +75XP, -10PE, anotações em posse. Recebimento histórico RV117 confirmado; RI04 folha12 associa CI01 à antiga circunscrição de Nhalor. C17 três verificações e isolamento; identidade e localização atual não confirmadas. Verificar RI04 e preparativos. Ouro135 HP122 MP100 PE40 XP920/1200."
+  "retomada": "Dia114 meio-dia: RI04 consultado, referências CI01 a via de serviço a montante, passagem rochosa e marco três sulcos. Esboço de busca dos dois locais em Nhalor sem localização atual; CI07 não identificada. +50XP, sem PE. Ouro135 HP122 MP100 PE40 XP970/1200."
 }
