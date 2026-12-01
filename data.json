@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V681",
-  "cena": 889,
-  "proxima": 890,
+  "checkpoint": "V682",
+  "cena": 890,
+  "proxima": 891,
   "dia": 120,
   "periodo": "Manha",
   "personagem": {
@@ -12,12 +12,12 @@
     "nivel": 14,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 140,
-      "hp_max": 140,
-      "mp": 105,
-      "mp_max": 105,
-      "pe": 50,
-      "pe_max": 50,
+      "hp": 145,
+      "hp_max": 145,
+      "mp": 107,
+      "mp_max": 107,
+      "pe": 55,
+      "pe_max": 55,
       "xp_nivel": 15,
       "xp_total": 7965,
       "ouro": 117,
@@ -26,11 +26,11 @@
     "atributos": {
       "for": 6,
       "des": 10,
-      "int": 15,
-      "res": 11,
+      "int": 16,
+      "res": 12,
       "def": 24,
-      "rd": 7,
-      "pontos_livres": 2
+      "rd": 8,
+      "pontos_livres": 0
     },
     "condicoes": [
       {
@@ -189,7 +189,7 @@
       "id": "projetil-arcano",
       "nome": "Projétil Arcano",
       "mp": 1,
-      "efeito": "14 de dano mágico (base10, +4 potência INT15)",
+      "efeito": "15 de dano mágico (base10, +5 potência INT16)",
       "custo_variavel": false,
       "aperfeicoamentos": [
         {
@@ -214,7 +214,7 @@
       "id": "chama-errante",
       "nome": "Chama Errante",
       "mp": 4,
-      "efeito": "19 de dano de fogo (base15, +4 potência INT15)",
+      "efeito": "20 de dano de fogo (base15, +5 potência INT16)",
       "custo_variavel": false,
       "aperfeicoamentos": [
         {
@@ -235,14 +235,14 @@
       "id": "restauracao",
       "nome": "Restauração",
       "mp": 4,
-      "efeito": "Cura 17 HP (base13, +4 potência INT15) ou retarda temporariamente corrupção, não a cura",
+      "efeito": "Cura 18 HP (base13, +5 potência INT16) ou retarda temporariamente corrupção, não a cura",
       "custo_variavel": false
     },
     {
       "id": "corte-runico",
       "nome": "Corte Rúnico",
       "mp": 2,
-      "efeito": "20 de dano mágico com espada (base16, +4 potência INT15)",
+      "efeito": "21 de dano mágico com espada (base16, +5 potência INT16)",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -256,7 +256,7 @@
       "id": "corte-da-chama-vazia",
       "nome": "Corte da Chama Vazia",
       "mp": 9,
-      "efeito": "27 de dano híbrido fogo/Vazio (base23, +4 potência INT15)",
+      "efeito": "28 de dano híbrido fogo/Vazio (base23, +5 potência INT16)",
       "limite": "1x por combate",
       "custo_variavel": false,
       "critico": {
@@ -298,7 +298,7 @@
       "id": "lanca-de-chama-negra-i",
       "nome": "Lança de Chama Negra I",
       "mp": 6,
-      "efeito": "23 de dano mágico de Chama Negra (base19 +4 potência INT15) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
+      "efeito": "24 de dano mágico de Chama Negra (base19 +5 potência INT16) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -2617,7 +2617,7 @@
     },
     {
       "nome": "Time skip — 60 dias de aprimoramento",
-      "texto": "C889: quatro noites116–119 concluídas, nível14, dois pontos livres, 56 dias restantes; Convergência II e Cadência II validadas, Instinto/Réquiem experimentais. Pausa para distribuição; não partir automaticamente."
+      "texto": "C889: quatro noites116–119 concluídas; nível14, Convergência II e Cadência II validadas, Instinto/Réquiem experimentais. C890: dois pontos aplicados INT16 RES12. 56 dias restantes; retomar dia120, não partir automaticamente."
     }
   ],
   "relacoes": [
@@ -2665,7 +2665,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia120 manhã: Casa das Violetas, após primeiro bloco de quatro noites de treinamento e missão Aqueduto. Nível14, dois pontos livres; restante do time skip em Luméria e arredores.",
+      "texto": "Dia120 manhã: Casa das Violetas, nível14, atributos distribuídos INT16 RES12; continuar 56 dias restantes de time skip em Luméria e arredores.",
       "atual": true
     },
     {
@@ -2788,5 +2788,5 @@
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida.",
     "C889: Convergência II e Cadência II validadas permanentemente; Instinto/Réquiem experimentais, Combate Arcano IV. Sem descoberta vincular."
   ],
-  "retomada": "Dia120 manhã: primeiro bloco time skip (4 noites), nível14 XP15/1300 total7965, dois pontos livres; HP140 MP105 PE50 ouro117 DEF24 RD7. Pausa para escolha de atributos; 56 dias restantes, nenhuma partida."
+  "retomada": "Dia120 manhã: Nv14, pontos distribuídos INT16 RES12, HP145 MP107 PE55 XP15/1300 ouro117 DEF24 RD8, 0 livres; potência elegível +5 sobre base. 56 dias restantes do time skip, nenhuma partida."
 }
