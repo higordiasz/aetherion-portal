@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "checkpoint": "V683",
-  "cena": 891,
-  "proxima": 892,
-  "dia": 142,
+  "checkpoint": "V684",
+  "cena": 892,
+  "proxima": 893,
+  "dia": 166,
   "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
     "heranca": "Herança das Sombras",
-    "nivel": 15,
+    "nivel": 16,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 150,
-      "hp_max": 150,
-      "mp": 112,
-      "mp_max": 112,
-      "pe": 55,
-      "pe_max": 55,
-      "xp_nivel": 10,
-      "xp_total": 9260,
-      "ouro": 183,
-      "xp_proximo_nivel": 1400
+      "hp": 160,
+      "hp_max": 160,
+      "mp": 119,
+      "mp_max": 119,
+      "pe": 60,
+      "pe_max": 60,
+      "xp_nivel": 40,
+      "xp_total": 10690,
+      "ouro": 152,
+      "xp_proximo_nivel": 1500
     },
     "atributos": {
       "for": 6,
       "des": 10,
-      "int": 16,
-      "res": 12,
+      "int": 17,
+      "res": 13,
       "def": 24,
-      "rd": 8,
+      "rd": 9,
       "pontos_livres": 2
     },
     "condicoes": [
@@ -95,6 +95,12 @@
         "nome": "Cadência Dupla III",
         "mp": 0,
         "efeito": "Cadência Dupla III: passiva, duas ações principais compatíveis por turno, incluindo dois ataques, ataque+preparação/cura/controle, duas não ofensivas. Cada ação mantém custo, teste, condições, alcance, concentração, duração, limites e usos próprios. Sem movimento ou reação extra, duplicação de efeitos incompatíveis/usos limitados, ou encadeamento de ações adicionais. Uma principal ordinária mais uma adicional pela técnica, registrar fonte. Substitui II."
+      },
+      {
+        "id": "instinto-da-lamina-i",
+        "nome": "Instinto da Lâmina I",
+        "mp": 0,
+        "efeito": "Instinto da Lâmina I: passiva marcial sem mana; +2 em testes específicos de leitura de postura e antecipação de movimentos físicos percebidos, não se soma automaticamente a ataques, DEF, esquiva ou reações, não concede leitura mental, acerto/esquiva automáticos ou ações adicionais."
       }
     ],
     "aperfeicoamentos": [
@@ -113,6 +119,14 @@
       {
         "id": "afinidade-elemental-i",
         "efeito": "Afinidade Elemental I: +1 em testes de aprendizado, pesquisa, projeto e integração dos oito elementos Chamas, Água, Terra, Vento, Gelo, Relâmpago, Luz e Gravidade. Não é bônus de acerto, dano, resistência, INT geral ou aprendizado automático; não duplica Integração Multiescolar."
+      },
+      {
+        "id": "olhos-do-veu-i",
+        "efeito": "Olhos do Véu I: passiva de percepção etérica e espiritual, indícios de atividade, resíduos e runas energizadas em alcance aproximado6m quando não ocultos por interferência; +2 em testes específicos de investigação dessas manifestações. Não visão absoluta, identidade, visão automática de espíritos ocultos, ilusões, interior de artefatos ou regiões além do limiar. Não altera vínculo ou percepção de terceiros."
+      },
+      {
+        "id": "ancora-da-alma-i",
+        "efeito": "Âncora da Alma I: passiva, +2 nos testes de retorno consciente ao corpo em investigação espiritual, bônus total +3 contra intrusão de identidade ou deslocamento espiritual involuntário; substitui o +2 de Alma Una no mesmo teste, não soma +2 adicional; sem imunidade, projeção livre, retorno garantido ou alteração do vínculo. Validada em referência e retorno controlado, sem atingir além da Orla."
       }
     ],
     "recuperacao": {
@@ -193,7 +207,7 @@
       "id": "projetil-arcano",
       "nome": "Projétil Arcano",
       "mp": 1,
-      "efeito": "15 de dano mágico (base10, +5 potência INT16)",
+      "efeito": "16 de dano mágico (base10, +6 INT17)",
       "custo_variavel": false,
       "aperfeicoamentos": [
         {
@@ -218,7 +232,7 @@
       "id": "chama-errante",
       "nome": "Chama Errante",
       "mp": 3,
-      "efeito": "20 de dano de fogo (base15, +5 potência INT16)",
+      "efeito": "21 de dano de fogo (base15, +6 INT17)",
       "custo_variavel": false,
       "aperfeicoamentos": [
         {
@@ -239,14 +253,14 @@
       "id": "restauracao",
       "nome": "Restauração",
       "mp": 3,
-      "efeito": "Cura 18 HP (base13, +5 potência INT16) ou retarda temporariamente corrupção, não a cura",
+      "efeito": "Cura 19 HP (base13, +6 INT17) ou retarda temporariamente corrupção, não a cura",
       "custo_variavel": false
     },
     {
       "id": "corte-runico",
       "nome": "Corte Rúnico",
       "mp": 1,
-      "efeito": "21 de dano mágico com espada (base16, +5 potência INT16)",
+      "efeito": "22 de dano mágico com espada (base16, +6 INT17)",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -260,7 +274,7 @@
       "id": "corte-da-chama-vazia",
       "nome": "Corte da Chama Vazia",
       "mp": 8,
-      "efeito": "28 de dano híbrido fogo/Vazio (base23, +5 potência INT16)",
+      "efeito": "29 de dano híbrido fogo/Vazio (base23, +6 INT17)",
       "limite": "1x por combate",
       "custo_variavel": false,
       "critico": {
@@ -302,7 +316,7 @@
       "id": "lanca-de-chama-negra-i",
       "nome": "Lança de Chama Negra I",
       "mp": 5,
-      "efeito": "24 de dano mágico de Chama Negra (base19 +5 potência INT16) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
+      "efeito": "25 de dano mágico de Chama Negra (base19 +6 INT17) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -340,7 +354,7 @@
       "id": "passo-das-cinzas-i",
       "nome": "Passo das Cinzas I",
       "mp": 6,
-      "efeito": "Passo das Cinzas I: avanço de até6m em terreno livre integrado ao movimento da rodada e corte ofensivo com espada em alcance corpo a corpo, um alvo; 26 dano mágico de Chamas Negras (base21+5 INT16), teste INT+Combate Arcano, crítico mágico; base10MP, líquido7 antes dia132 e6 depois. Uma ação principal; sem teleporte, movimento extra, atravessar obstáculos, esquiva automática ou ignição.",
+      "efeito": "Passo das Cinzas I: avanço de até6m em terreno livre integrado ao movimento da rodada e corte ofensivo com espada em alcance corpo a corpo, um alvo; 27 dano mágico de Chamas Negras (base21+6 INT17), teste INT+Combate Arcano, crítico mágico; base10MP, líquido7 antes dia132 e6 depois. Uma ação principal; sem teleporte, movimento extra, atravessar obstáculos, esquiva automática ou ignição.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -354,7 +368,7 @@
       "id": "lamina-da-tempestade-i",
       "nome": "Lâmina da Tempestade I",
       "mp": 7,
-      "efeito": "Lâmina da Tempestade I: descarga elétrica através da espada, um alvo corpo a corpo; 27 dano elétrico (base22+5 INT16), teste INT+Relâmpago, crítico mágico, base11MP líquido7. Sem dano básico adicional, cadeia ou paralisia automática.",
+      "efeito": "Lâmina da Tempestade I: descarga elétrica através da espada, um alvo corpo a corpo; 28 dano elétrico (base22+6 INT17), teste INT+Relâmpago, crítico mágico, base11MP líquido7. Sem dano básico adicional, cadeia ou paralisia automática.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -368,7 +382,7 @@
       "id": "veredito-celeste-i",
       "nome": "Veredito Celeste I",
       "mp": 9,
-      "efeito": "Veredito Celeste I: descarga elétrica concentrada contra um alvo visível a até15m; 30 dano elétrico (base25+5 INT16), teste INT+Relâmpago, crítico mágico, base13MP líquido9. Sem cadeia, atordoamento ou dano contínuo automático.",
+      "efeito": "Veredito Celeste I: descarga elétrica concentrada contra um alvo visível a até15m; 31 dano elétrico (base25+6 INT17), teste INT+Relâmpago, crítico mágico, base13MP líquido9. Sem cadeia, atordoamento ou dano contínuo automático.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -377,6 +391,55 @@
         "margem": 19,
         "multiplicador": 2
       }
+    },
+    {
+      "id": "edito-gravitacional-i",
+      "nome": "Édito Gravitacional I",
+      "mp": 8,
+      "efeito": "Édito Gravitacional I: uma ação principal, alvo terrestre de porte compatível visível até10m, até2 turnos; pressão localizada, restringe deslocamento se INT+Grávito-Eólica superar DT10+RES do alvo; alvo pode gastar ação principal para testar RES contra DT do efeito (17+3=20 na aquisição; usar INT+grau Grávito-Eólica vigente). Não impede automaticamente ataque, conjuração ou reação, não garante derrubada, afeta apenas alvo compatível e não estrutura inteira. Base12MP líquido8.",
+      "custo_variavel": false
+    },
+    {
+      "id": "presas-do-inverno-i",
+      "nome": "Presas do Inverno I",
+      "mp": 10,
+      "efeito": "Presas do Inverno I: uma ação principal, três estacas disparadas na mesma ação, cada uma contra alvo visível até12m, podem concentrar ou distribuir; cada estaca teste INT+Gelo independente, 13 dano mágico de gelo (total39, base total33+6 INT17 repartido; futuros aumentos elegíveis no total e não multiplicados por estaca), crítico mágico por acerto; base14MP líquido10. Não concede três ações, acerto automático, congelamento, dano persistente ou estacas armazenadas.",
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
+    },
+    {
+      "id": "ruptura-infernal-i",
+      "nome": "Ruptura Infernal I",
+      "mp": 14,
+      "efeito": "Ruptura Infernal I: explosão radial instantânea de Chamas Negras centrada na palma, raio4m; 34 dano mágico (base28+6 INT17) por alvo atingido, teste INT+Chamas contra DEF individual, perfil crítico mágico. Base18MP líquido14. Válvula antirrefluxo validada em ensaios isolados e reprodução; sem HP de refluxo na conjuração normal bem-sucedida, falha crítica interrompe antes da descarga se isolamento íntegro, situações anormais podem exigir controle. Área indiscriminada, não imuniza aliados/estruturas nem garante ignição, dano persistente ou efeito extra.",
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
+    },
+    {
+      "id": "pulso-da-vida-i",
+      "nome": "Pulso da Vida I",
+      "mp": 8,
+      "efeito": "Pulso da Vida I: uma ação principal, um alvo vivo tocado, incluindo o próprio conjurador. Cura9HP por turno durante3 turnos, primeiro pulso na ativação, total27 (base total21+6 INT17, aumento futuro apenas total), limitado a HP máximo; não acumula aplicações simultâneas no mesmo alvo; interrompe se estrutura sofrer ruptura, sem cura de condições, ressurreição ou regeneração de membros. Base12MP líquido8.",
+      "custo_variavel": false
+    },
+    {
+      "id": "purificacao-da-aurora-i",
+      "nome": "Purificação da Aurora I",
+      "mp": 10,
+      "efeito": "Purificação da Aurora I: uma ação principal em alvo consentinte/tocado, avalia e tenta neutralizar impureza etérica simples superficial mediante teste INT+Restaurativa, DT conforme natureza/resistência fixada antes. Base14MP líquido10. Não garante diagnóstico total, cura de veneno/doença, maldição, corrupção abissal, possessão, purificação de artefato ou ruptura de vínculo. Neutralização e reprodução em impurezas simples de referência, nenhuma cura universal.",
+      "custo_variavel": false
     }
   ],
   "prototipos": [
@@ -430,15 +493,6 @@
       "efeito": "Mão direita de Vaelith moveu folha e tocou mão de Ashborn por poucos segundos.",
       "custo_mp_estimado": 16,
       "limite": "Custo da etapa isolada, depende da sustentação anterior; primeira demonstração localizada, sem corpo completo, duração definitiva ou libertação."
-    },
-    {
-      "id": "ruptura-infernal",
-      "nome": "Ruptura Infernal",
-      "status": "experimental",
-      "observacao": "DT25, d20 real7+INT14+ChamasIII3+Sustentação Adaptativa I2=26 sucesso; 5PE reservados não gastos. 18MP e6HP de refluxo, +20XP por primeira demonstração. C865 segunda manifestação28/25,15MP líquidos (base18),34 dano mágico,6HP refluxo. Nenhuma validação antirrefluxo ou aquisição permanente. C891 isolamento53/27, cargas54/29 sem refluxo em bancada; reprodução natural1 falhou, encerramento seguro. Experimental, base18 líquido14 após IV.",
-      "efeito": "Primeira manifestação: explosão instantânea radial de Chamas Negras, raio4m centrado na palma, 34 de dano mágico à criatura dentro da área; refluxo6HP ao conjurador.",
-      "custo_mp_estimado": 18,
-      "limite": "Experimental, sem aquisição permanente ou conjuração segura garantida. Parâmetros do ensaio C782: sucesso34 mágico em raio4m, refluxo6HP; excepcional sem refluxo; falha dissipação sem dano ao alvo, refluxo12HP. Área indiscriminada; sem imunidade automática de aliados/conjurador, dano contínuo, ignição automática ou dano extra à couraça. Exige pesquisa, isolamento do conjurador e reprodução validada; custo/dano/raio definitivos pendentes."
     }
   ],
   "maestrias": [
@@ -481,20 +535,20 @@
     {
       "id": "espiritual",
       "nome": "Magia Espiritual",
-      "titulo": "Mestre dos Espíritos",
-      "grau": 3,
-      "proximo_marco": "Demonstrar domínio em situações variadas e adversas, múltiplos avanços validados e adaptação avançada.",
-      "justificativa": "Estudo aprofundado, manifestações visuais/auditivas reproduzidas, materialização parcial C709, diagnóstico passivo reproduzido C724 e adaptação significativa da Janela C732 com12min de comunicação direta e encerramento seguro.",
-      "bonus": 3
+      "titulo": "Veterano da Magia Espiritual",
+      "grau": 4,
+      "proximo_marco": "Aplicações variadas, refinamento e reprodução independente de técnicas relevantes.",
+      "justificativa": "Estudo aprofundado, manifestações visuais/auditivas reproduzidas, materialização parcial C709, diagnóstico passivo reproduzido C724 e adaptação significativa da Janela C732 com12min de comunicação direta e encerramento seguro. C892 Olhos do Véu e Âncora da Alma, percepção/retorno independentes, pesquisa vincular inerte; sem conhecimento absoluto.",
+      "bonus": 4
     },
     {
       "id": "restaurativa",
       "nome": "Magia Restaurativa",
-      "titulo": "Aprendiz da Restauração",
-      "grau": 1,
-      "proximo_marco": "Estudar mecanismos e validar cura aprimorada.",
-      "justificativa": "Restauração funcional em si e terceiros, sem pesquisa avançada.",
-      "bonus": 1
+      "titulo": "Estudioso da Magia Restaurativa",
+      "grau": 2,
+      "proximo_marco": "Aplicações variadas, refinamento e reprodução independente de técnicas relevantes.",
+      "justificativa": "Restauração funcional em si e terceiros, sem pesquisa avançada. C892 Pulso da Vida, Purificação da Aurora e Restauração Vital experimental, supervisão e reprodução.",
+      "bonus": 2
     },
     {
       "id": "influencia-arcana",
@@ -724,11 +778,11 @@
     {
       "id": "gelo",
       "nome": "Gelo",
-      "titulo": "Aprendiz do Gelo",
-      "grau": 1,
-      "proximo_marco": "Aprofundar e validar aplicações próprias.",
-      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
-      "bonus": 1
+      "titulo": "Estudioso do Gelo",
+      "grau": 2,
+      "proximo_marco": "Aplicações variadas, refinamento e reprodução independente de técnicas relevantes.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional. C892 Presas do Inverno, formação e disparo de três estacas em ensaios reproduzidos.",
+      "bonus": 2
     },
     {
       "id": "relampago",
@@ -1139,8 +1193,8 @@
       "nome": "Percepção Liminar Assistida I",
       "categoria": "conhecimento_pratico_experimental_primeiro_acesso",
       "objetivo": "Examinar além dos sentidos com âncora corporal segura sem assumir projeção livre.",
-      "progresso": "C597 DT22 total31, DT30 total39, DT32 total39, DT30 total40, DT22 total34, gastou52MP e20PE para +10 em cinco testes, 10PE reservado para duas rerrolagens não usado; +55XP. C598 Dia45/47/49 sucesso, Orla Opaca como limite; dia50 falha interpretação/retorno causa6HP, dia51 falha alcance, nível8 +45XP global.",
-      "efeito_atual": "Percepção assistida repetida com alto esforço; sem Visão permanente, entidade externa ou projeção.",
+      "progresso": "C597 DT22 total31, DT30 total39, DT32 total39, DT30 total40, DT22 total34, gastou52MP e20PE para +10 em cinco testes, 10PE reservado para duas rerrolagens não usado; +55XP. C598 Dia45/47/49 sucesso, Orla Opaca como limite; dia50 falha interpretação/retorno causa6HP, dia51 falha alcance, nível8 +45XP global. C892 Olhos do Véu I: passiva de percepção etérica e espiritual, indícios de atividade, resíduos e runas energizadas em alcance aproximado6m quando não ocultos por interferência; +2 em testes específicos de investigação dessas manifestações. Não visão absoluta, identidade, visão automática de espíritos ocultos, ilusões, interior de artefatos ou regiões além do limiar. Não altera vínculo ou percepção de terceiros.",
+      "efeito_atual": "Olhos do Véu I: passiva de percepção etérica e espiritual, indícios de atividade, resíduos e runas energizadas em alcance aproximado6m quando não ocultos por interferência; +2 em testes específicos de investigação dessas manifestações. Não visão absoluta, identidade, visão automática de espíritos ocultos, ilusões, interior de artefatos ou regiões além do limiar. Não altera vínculo ou percepção de terceiros.",
       "condicao_para_prosseguir": "Recuperar HP e PE, elaborar contraprova segura antes de novo experimento profundo."
     },
     {
@@ -1166,8 +1220,8 @@
       "nome": "Ancoragem Autônoma de Retorno I",
       "categoria": "conhecimento_experimental_nao_magia",
       "objetivo": "Retornar do Limiar por referência própria, independente de auxílio ativo Vaelith.",
-      "progresso": "C600 teste retorno d20 14+INT12+PE17+Cartografia2=45/38, +10XP após falha de discriminação das ressonâncias.",
-      "efeito_atual": "Uma validação de retorno ao corpo na região conhecida, sem magia nem bônus permanente.",
+      "progresso": "C600 teste retorno d20 14+INT12+PE17+Cartografia2=45/38, +10XP após falha de discriminação das ressonâncias. C892 Âncora da Alma I: passiva, +2 nos testes de retorno consciente ao corpo em investigação espiritual, bônus total +3 contra intrusão de identidade ou deslocamento espiritual involuntário; substitui o +2 de Alma Una no mesmo teste, não soma +2 adicional; sem imunidade, projeção livre, retorno garantido ou alteração do vínculo. Validada em referência e retorno controlado, sem atingir além da Orla.",
+      "efeito_atual": "Âncora da Alma I: passiva, +2 nos testes de retorno consciente ao corpo em investigação espiritual, bônus total +3 contra intrusão de identidade ou deslocamento espiritual involuntário; substitui o +2 de Alma Una no mesmo teste, não soma +2 adicional; sem imunidade, projeção livre, retorno garantido ou alteração do vínculo. Validada em referência e retorno controlado, sem atingir além da Orla.",
       "condicao_para_prosseguir": "Recuperar MP/PE, validar repetição em condições seguras antes de confiar em regiões desconhecidas."
     },
     {
@@ -1290,11 +1344,11 @@
     {
       "id": "matriz-propria-identificacao-vincular",
       "nome": "Matriz Própria de Identificação Vincular",
-      "categoria": "fundamentacao_teorica_avancada",
+      "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Reproduzir método de investigação não destrutiva de vínculos",
-      "progresso": "Matriz, quatro pilares, esquema de alimentação e isolamento registrados; manuais e componentes recolhidos. Fonte, calibração e operação não validadas; protótipo não construído. C802: identificação30%, separação conceitual entre assinatura momentaneamente indistinguível e continuidade. Alimentação10%, caderno15%; sequência calibração/interrupção não determinada (22/25). Nenhuma montagem ou ativação. C803: Manual Identificação Vincular100% compreendido, transcrição e integração teórica dos quatro fundamentos, critérios de referência e interrupção; não valida funções dos pilares nem sequência de operação, alimentação, calibração física ou aplicação. C804: Caderno Custódia100% compreendido. Requisitos teóricos de aferição conjunta de integridade, estabilidade e continuidade, isolamento do processo sem ruptura, interrupção preventiva independente do vínculo, documentação e encaminhamento autorizado; configuração e operação ainda não validadas. C805: Manual Alimentação/Isolamento100% conteúdo disponível compreendido. Arquitetura teórica fonte externa→regulação→distribuição→matriz, isolamento/interrupção independentes; sequência de preparação, alimentação controlada, calibração e aferição compreendida em teoria. Fonte, compatibilidade dos componentes, configuração física e segurança ainda não comprovadas; nenhuma montagem. Matriz de Identificação e Estabilização Vincular — Projeto I (C806): síntese conceitual dos oito documentos, fonte etérica externa independente, regulação/distribuição/isolamento/interrupção, quatro fundamentos de identificação (suporte, assinatura, continuidade, referência), estabilização auxiliar e interrupção preventiva. Formulações de trabalho: E_fonte = soma(E_módulos) + E_perdas; ΔV=(I−I0,S−S0,C−C0), I integridade, S estabilidade, C continuidade, referências iniciais; hipótese A_original→A_dupla→A_nova, ancoragem simultânea temporária antes de transferência, retorno e consentimento. Variáveis, tolerâncias, compatibilidade, materiais, fonte e dupla ancoragem não validados; nenhuma lei arcana nova comprovada. Fases futuras: análise passiva de peças, seleção da fonte, projeto detalhado, bancada isolada sem consciência, calibração e reprodução com referências inertes, interrupção segura, só depois avaliação consensual de eventual diagnóstico. Não energizar artefatos nem interferir no selo/vínculo.",
-      "efeito_atual": "Projeto I conceitual, fundamentação documental dos oito volumes concluída; sem protótipo ou bônus.",
-      "condicao_para_prosseguir": "Analisar componentes passivamente, definir fonte/materiais, projetar bancada e validar com referências inertes. Limites e segurança não comprovados."
+      "progresso": "Matriz, quatro pilares, esquema de alimentação e isolamento registrados; manuais e componentes recolhidos. Fonte, calibração e operação não validadas; protótipo não construído. C802: identificação30%, separação conceitual entre assinatura momentaneamente indistinguível e continuidade. Alimentação10%, caderno15%; sequência calibração/interrupção não determinada (22/25). Nenhuma montagem ou ativação. C803: Manual Identificação Vincular100% compreendido, transcrição e integração teórica dos quatro fundamentos, critérios de referência e interrupção; não valida funções dos pilares nem sequência de operação, alimentação, calibração física ou aplicação. C804: Caderno Custódia100% compreendido. Requisitos teóricos de aferição conjunta de integridade, estabilidade e continuidade, isolamento do processo sem ruptura, interrupção preventiva independente do vínculo, documentação e encaminhamento autorizado; configuração e operação ainda não validadas. C805: Manual Alimentação/Isolamento100% conteúdo disponível compreendido. Arquitetura teórica fonte externa→regulação→distribuição→matriz, isolamento/interrupção independentes; sequência de preparação, alimentação controlada, calibração e aferição compreendida em teoria. Fonte, compatibilidade dos componentes, configuração física e segurança ainda não comprovadas; nenhuma montagem. Matriz de Identificação e Estabilização Vincular — Projeto I (C806): síntese conceitual dos oito documentos, fonte etérica externa independente, regulação/distribuição/isolamento/interrupção, quatro fundamentos de identificação (suporte, assinatura, continuidade, referência), estabilização auxiliar e interrupção preventiva. Formulações de trabalho: E_fonte = soma(E_módulos) + E_perdas; ΔV=(I−I0,S−S0,C−C0), I integridade, S estabilidade, C continuidade, referências iniciais; hipótese A_original→A_dupla→A_nova, ancoragem simultânea temporária antes de transferência, retorno e consentimento. Variáveis, tolerâncias, compatibilidade, materiais, fonte e dupla ancoragem não validados; nenhuma lei arcana nova comprovada. Fases futuras: análise passiva de peças, seleção da fonte, projeto detalhado, bancada isolada sem consciência, calibração e reprodução com referências inertes, interrupção segura, só depois avaliação consensual de eventual diagnóstico. Não energizar artefatos nem interferir no selo/vínculo. C892 C892 dias162–165: Matriz de Identificação e Estabilização Vincular — Projeto II, bancada reduzida inerte. Exame passivo de pranchas, módulos e instrumento CR04, originais não energizados; peças comuns adquiridas como consumíveis da pesquisa, alimentação de mana externa regulada em circuito próprio, leitura fisicamente separada e comparada a duas referências inertes. Distinguiu sinal de referência e alterações simuladas de continuidade/assinatura; interrupção verificável sem realimentação ou dano, reprodução independente nos dias163 e165. Resultados66/24 após rerrolar1→19,58/26,28/27,28/28,40/28,29/29. Bancada funcional somente para referências inertes, guardada no escritório, sem valor comercial ou equipamento portátil definido. Não mede identidade consciente, não valida dupla ancoragem, transferência, novo suporte, aplicação em Vaelith, selo ou funcionamento de artefatos originais. Próximo passo contraprova e critérios específicos para eventual leitura de vínculo, exigindo consentimento e decisão expressa; nenhum ensaio direto realizado.",
+      "efeito_atual": "C892 dias162–165: Matriz de Identificação e Estabilização Vincular — Projeto II, bancada reduzida inerte. Exame passivo de pranchas, módulos e instrumento CR04, originais não energizados; peças comuns adquiridas como consumíveis da pesquisa, alimentação de mana externa regulada em circuito próprio, leitura fisicamente separada e comparada a duas referências inertes. Distinguiu sinal de referência e alterações simuladas de continuidade/assinatura; interrupção verificável sem realimentação ou dano, reprodução independente nos dias163 e165. Resultados66/24 após rerrolar1→19,58/26,28/27,28/28,40/28,29/29. Bancada funcional somente para referências inertes, guardada no escritório, sem valor comercial ou equipamento portátil definido. Não mede identidade consciente, não valida dupla ancoragem, transferência, novo suporte, aplicação em Vaelith, selo ou funcionamento de artefatos originais. Próximo passo contraprova e critérios específicos para eventual leitura de vínculo, exigindo consentimento e decisão expressa; nenhum ensaio direto realizado.",
+      "condicao_para_prosseguir": "Validar leitura de vínculo somente com decisão/consentimento e contraprova."
     },
     {
       "id": "transferencia-vincular-controlada",
@@ -1316,20 +1370,20 @@
     {
       "id": "ruptura-infernal",
       "nome": "Ruptura Infernal",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Desenvolver explosão radial autoral de Chamas Negras por compressão e liberação instantânea; estabilizar contenção e proteger o conjurador.",
-      "progresso": "C782 primeira manifestação DT25 total26,18MP,6HP refluxo,34 dano mágico em criatura a2m, raio4m, +20XP. Nenhuma rerrolagem usada. C865 segunda manifestação em combate DT25 total28,15MP líquidos (base18),34 mágico em raio4m,6HP refluxo interno; repetibilidade de manifestação demonstrada, segurança/antirrefluxo ainda não validados. C891 +70XP, isolamento e duas descargas seguras, natural1 em reprodução; permanece experimental.",
-      "efeito_atual": "Base18 líquido14, 34 dano demonstrado, segurança permanente pendente.",
-      "condicao_para_prosseguir": "Reprodução independente em bancada."
+      "progresso": "C782 primeira manifestação DT25 total26,18MP,6HP refluxo,34 dano mágico em criatura a2m, raio4m, +20XP. Nenhuma rerrolagem usada. C865 segunda manifestação em combate DT25 total28,15MP líquidos (base18),34 mágico em raio4m,6HP refluxo interno; repetibilidade de manifestação demonstrada, segurança/antirrefluxo ainda não validados. C891 +70XP, isolamento e duas descargas seguras, natural1 em reprodução; permanece experimental. C892 Ruptura Infernal I: explosão radial instantânea de Chamas Negras centrada na palma, raio4m; 34 dano mágico (base28+6 INT17) por alvo atingido, teste INT+Chamas contra DEF individual, perfil crítico mágico. Base18MP líquido14. Válvula antirrefluxo validada em ensaios isolados e reprodução; sem HP de refluxo na conjuração normal bem-sucedida, falha crítica interrompe antes da descarga se isolamento íntegro, situações anormais podem exigir controle. Área indiscriminada, não imuniza aliados/estruturas nem garante ignição, dano persistente ou efeito extra.",
+      "efeito_atual": "Ruptura Infernal I: explosão radial instantânea de Chamas Negras centrada na palma, raio4m; 34 dano mágico (base28+6 INT17) por alvo atingido, teste INT+Chamas contra DEF individual, perfil crítico mágico. Base18MP líquido14. Válvula antirrefluxo validada em ensaios isolados e reprodução; sem HP de refluxo na conjuração normal bem-sucedida, falha crítica interrompe antes da descarga se isolamento íntegro, situações anormais podem exigir controle. Área indiscriminada, não imuniza aliados/estruturas nem garante ignição, dano persistente ou efeito extra.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
     },
     {
       "id": "ampliacao-sifao-eter-puro-ii",
       "nome": "Sifão de Éter Puro II",
-      "categoria": "conhecimento_teorico_sem_melhora_validada",
+      "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Ampliar capacidade de recuperação de até5 para até10MP por utilização, sem aumentar frequência.",
-      "progresso": "C785 projeto DT24 total33, modelo de ampliação de fluxo estruturado. Fonte pura não identificada, nenhum ensaio ativo, +15XP projeto teórico.",
-      "efeito_atual": "Sifão atual permanece até5MP,1 uso disponível por descanso longo; 10MP apenas meta de pesquisa.",
-      "condicao_para_prosseguir": "Identificar fonte comprovadamente pura com reserva suficiente, projetar isolamento e validar transferência reproduzível; não energizar Coração de Éter/Estilhaço Abissal sem protocolo seguro."
+      "progresso": "C785 projeto DT24 total33, modelo de ampliação de fluxo estruturado. Fonte pura não identificada, nenhum ensaio ativo, +15XP projeto teórico. C892 C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento.",
+      "efeito_atual": "C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento.",
+      "condicao_para_prosseguir": "Validar assimilação pessoal e reprodução segura."
     },
     {
       "id": "manto-da-egide-negra-i",
@@ -1388,20 +1442,20 @@
     {
       "id": "instinto-da-lamina-c889",
       "nome": "Instinto da Lâmina",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Leitura de distribuição de peso e abertura da guarda, reconhecimento de sinais de postura em simulação.",
-      "progresso": "DT22 d20=15+DES10+EsgrimaIII3=28, +15XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou.",
-      "efeito_atual": "Sem passiva permanente, bônus de DEF/acerto, previsão automática ou leitura mental. Reproduzir contra diferentes estilos.",
-      "condicao_para_prosseguir": "Reproduzir independentemente em condições variadas."
+      "progresso": "DT22 d20=15+DES10+EsgrimaIII3=28, +15XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou. C892 Instinto da Lâmina I: passiva marcial sem mana; +2 em testes específicos de leitura de postura e antecipação de movimentos físicos percebidos, não se soma automaticamente a ataques, DEF, esquiva ou reações, não concede leitura mental, acerto/esquiva automáticos ou ações adicionais.",
+      "efeito_atual": "Instinto da Lâmina I: passiva marcial sem mana; +2 em testes específicos de leitura de postura e antecipação de movimentos físicos percebidos, não se soma automaticamente a ataques, DEF, esquiva ou reações, não concede leitura mental, acerto/esquiva automáticos ou ações adicionais.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
     },
     {
       "id": "requiem-da-lamina-c889",
       "nome": "Réquiem da Lâmina",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Desvio/aparo e retorno preciso de lâmina em simulação, sem conjuração.",
-      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou.",
-      "efeito_atual": "Não concede ataque extra nem reação permanente; validar contra estilos diversos e definir gatilho/custo de reação antes de aprender.",
-      "condicao_para_prosseguir": "Reproduzir independentemente em condições variadas."
+      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou. C892 Falhas independentes15/24 e17/24, nenhum efeito aprendido.",
+      "efeito_atual": "Falhas independentes15/24 e17/24, nenhum efeito aprendido.",
+      "condicao_para_prosseguir": "Reproduzir com precisão sem PE."
     },
     {
       "id": "passo-das-cinzas-i",
@@ -1442,20 +1496,101 @@
     {
       "id": "edito-gravitacional-c891",
       "nome": "Édito Gravitacional",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Pressão gravitacional localizada em pesos inertes, dissipação controlada.",
-      "progresso": "48/25,26/26 +70XP",
-      "efeito_atual": "Sem alvo móvel/vivo, imobilização ou magia permanente.",
-      "condicao_para_prosseguir": "Validação restante."
+      "progresso": "48/25,26/26 +70XP C892 Édito Gravitacional I: uma ação principal, alvo terrestre de porte compatível visível até10m, até2 turnos; pressão localizada, restringe deslocamento se INT+Grávito-Eólica superar DT10+RES do alvo; alvo pode gastar ação principal para testar RES contra DT do efeito (17+3=20 na aquisição; usar INT+grau Grávito-Eólica vigente). Não impede automaticamente ataque, conjuração ou reação, não garante derrubada, afeta apenas alvo compatível e não estrutura inteira. Base12MP líquido8.",
+      "efeito_atual": "Édito Gravitacional I: uma ação principal, alvo terrestre de porte compatível visível até10m, até2 turnos; pressão localizada, restringe deslocamento se INT+Grávito-Eólica superar DT10+RES do alvo; alvo pode gastar ação principal para testar RES contra DT do efeito (17+3=20 na aquisição; usar INT+grau Grávito-Eólica vigente). Não impede automaticamente ataque, conjuração ou reação, não garante derrubada, afeta apenas alvo compatível e não estrutura inteira. Base12MP líquido8.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
     },
     {
       "id": "presas-do-inverno-c891",
       "nome": "Presas do Inverno",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Formação e suspensão de três estacas.",
-      "progresso": "Natural1→16,60/27 +35XP",
-      "efeito_atual": "Reprodução/disparo pendentes, sem magia permanente.",
-      "condicao_para_prosseguir": "Validação restante."
+      "progresso": "Natural1→16,60/27 +35XP C892 Presas do Inverno I: uma ação principal, três estacas disparadas na mesma ação, cada uma contra alvo visível até12m, podem concentrar ou distribuir; cada estaca teste INT+Gelo independente, 13 dano mágico de gelo (total39, base total33+6 INT17 repartido; futuros aumentos elegíveis no total e não multiplicados por estaca), crítico mágico por acerto; base14MP líquido10. Não concede três ações, acerto automático, congelamento, dano persistente ou estacas armazenadas.",
+      "efeito_atual": "Presas do Inverno I: uma ação principal, três estacas disparadas na mesma ação, cada uma contra alvo visível até12m, podem concentrar ou distribuir; cada estaca teste INT+Gelo independente, 13 dano mágico de gelo (total39, base total33+6 INT17 repartido; futuros aumentos elegíveis no total e não multiplicados por estaca), crítico mágico por acerto; base14MP líquido10. Não concede três ações, acerto automático, congelamento, dano persistente ou estacas armazenadas.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
+    },
+    {
+      "id": "restauracao-vital-c892",
+      "nome": "Restauração Vital",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "Estrutura restaurativa de potência superior, não adquirida.",
+      "progresso": "C892 57/22,53/25,21/25 natural1 falha; +55XP.",
+      "efeito_atual": "Reproduzir sem PE; Restauração original mantida.",
+      "condicao_para_prosseguir": "Reproduzir sem PE; Restauração original mantida."
+    },
+    {
+      "id": "pulso-da-vida-i",
+      "nome": "Pulso da Vida I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Pulso da Vida I: uma ação principal, um alvo vivo tocado, incluindo o próprio conjurador. Cura9HP por turno durante3 turnos, primeiro pulso na ativação, total27 (base total21+6 INT17, aumento futuro apenas total), limitado a HP máximo; não acumula aplicações simultâneas no mesmo alvo; interrompe se estrutura sofrer ruptura, sem cura de condições, ressurreição ou regeneração de membros. Base12MP líquido8.",
+      "progresso": "C892 36/24,52/26,35/27; +100XP.",
+      "efeito_atual": "Pulso da Vida I: uma ação principal, um alvo vivo tocado, incluindo o próprio conjurador. Cura9HP por turno durante3 turnos, primeiro pulso na ativação, total27 (base total21+6 INT17, aumento futuro apenas total), limitado a HP máximo; não acumula aplicações simultâneas no mesmo alvo; interrompe se estrutura sofrer ruptura, sem cura de condições, ressurreição ou regeneração de membros. Base12MP líquido8.",
+      "condicao_para_prosseguir": "Pulso da Vida I: uma ação principal, um alvo vivo tocado, incluindo o próprio conjurador. Cura9HP por turno durante3 turnos, primeiro pulso na ativação, total27 (base total21+6 INT17, aumento futuro apenas total), limitado a HP máximo; não acumula aplicações simultâneas no mesmo alvo; interrompe se estrutura sofrer ruptura, sem cura de condições, ressurreição ou regeneração de membros. Base12MP líquido8."
+    },
+    {
+      "id": "purificacao-da-aurora-i",
+      "nome": "Purificação da Aurora I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Purificação da Aurora I: uma ação principal em alvo consentinte/tocado, avalia e tenta neutralizar impureza etérica simples superficial mediante teste INT+Restaurativa, DT conforme natureza/resistência fixada antes. Base14MP líquido10. Não garante diagnóstico total, cura de veneno/doença, maldição, corrupção abissal, possessão, purificação de artefato ou ruptura de vínculo. Neutralização e reprodução em impurezas simples de referência, nenhuma cura universal.",
+      "progresso": "C892 50/24,40/26,27/27; +100XP.",
+      "efeito_atual": "Purificação da Aurora I: uma ação principal em alvo consentinte/tocado, avalia e tenta neutralizar impureza etérica simples superficial mediante teste INT+Restaurativa, DT conforme natureza/resistência fixada antes. Base14MP líquido10. Não garante diagnóstico total, cura de veneno/doença, maldição, corrupção abissal, possessão, purificação de artefato ou ruptura de vínculo. Neutralização e reprodução em impurezas simples de referência, nenhuma cura universal.",
+      "condicao_para_prosseguir": "Purificação da Aurora I: uma ação principal em alvo consentinte/tocado, avalia e tenta neutralizar impureza etérica simples superficial mediante teste INT+Restaurativa, DT conforme natureza/resistência fixada antes. Base14MP líquido10. Não garante diagnóstico total, cura de veneno/doença, maldição, corrupção abissal, possessão, purificação de artefato ou ruptura de vínculo. Neutralização e reprodução em impurezas simples de referência, nenhuma cura universal."
+    },
+    {
+      "id": "olhos-do-veu-i",
+      "nome": "Olhos do Véu I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Olhos do Véu I: passiva de percepção etérica e espiritual, indícios de atividade, resíduos e runas energizadas em alcance aproximado6m quando não ocultos por interferência; +2 em testes específicos de investigação dessas manifestações. Não visão absoluta, identidade, visão automática de espíritos ocultos, ilusões, interior de artefatos ou regiões além do limiar. Não altera vínculo ou percepção de terceiros.",
+      "progresso": "C892 69/24,55/26,33/27,36/28; +145XP.",
+      "efeito_atual": "Olhos do Véu I: passiva de percepção etérica e espiritual, indícios de atividade, resíduos e runas energizadas em alcance aproximado6m quando não ocultos por interferência; +2 em testes específicos de investigação dessas manifestações. Não visão absoluta, identidade, visão automática de espíritos ocultos, ilusões, interior de artefatos ou regiões além do limiar. Não altera vínculo ou percepção de terceiros.",
+      "condicao_para_prosseguir": "Olhos do Véu I: passiva de percepção etérica e espiritual, indícios de atividade, resíduos e runas energizadas em alcance aproximado6m quando não ocultos por interferência; +2 em testes específicos de investigação dessas manifestações. Não visão absoluta, identidade, visão automática de espíritos ocultos, ilusões, interior de artefatos ou regiões além do limiar. Não altera vínculo ou percepção de terceiros."
+    },
+    {
+      "id": "ancora-da-alma-i",
+      "nome": "Âncora da Alma I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Âncora da Alma I: passiva, +2 nos testes de retorno consciente ao corpo em investigação espiritual, bônus total +3 contra intrusão de identidade ou deslocamento espiritual involuntário; substitui o +2 de Alma Una no mesmo teste, não soma +2 adicional; sem imunidade, projeção livre, retorno garantido ou alteração do vínculo. Validada em referência e retorno controlado, sem atingir além da Orla.",
+      "progresso": "C892 53/27,62/28,31/29; +105XP.",
+      "efeito_atual": "Âncora da Alma I: passiva, +2 nos testes de retorno consciente ao corpo em investigação espiritual, bônus total +3 contra intrusão de identidade ou deslocamento espiritual involuntário; substitui o +2 de Alma Una no mesmo teste, não soma +2 adicional; sem imunidade, projeção livre, retorno garantido ou alteração do vínculo. Validada em referência e retorno controlado, sem atingir além da Orla.",
+      "condicao_para_prosseguir": "Âncora da Alma I: passiva, +2 nos testes de retorno consciente ao corpo em investigação espiritual, bônus total +3 contra intrusão de identidade ou deslocamento espiritual involuntário; substitui o +2 de Alma Una no mesmo teste, não soma +2 adicional; sem imunidade, projeção livre, retorno garantido ou alteração do vínculo. Validada em referência e retorno controlado, sem atingir além da Orla."
+    },
+    {
+      "id": "comparacao-passiva-artefatos-c892",
+      "nome": "Comparação passiva de artefatos",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "C892 dias160–161: Coração de Éter inspecionado passivamente separado do Estilhaço, sem alimentar o cristal. Testes53/25 e37/26: padrão interno cíclico visual/etérico repetível sob comparação com referência externa independente, serve somente como referência observacional de regularidade. Não confirma geração, armazenamento, transferência, pureza, fonte de mana, ancoragem ou segurança. Recolocado íntegro no mesmo compartimento, sem aproximação do Estilhaço. C892 dias160–161: Estilhaço Abissal inspecionado separadamente, sem energização. Testes62/28 e32/29: repetibilidade de irregularidade etérica detectável por comparação passiva com referência inerte, sem discriminar natureza, origem, fluxo/resíduo, grau de perigo, pureza ou identidade. Não confirma relação com Chamas Negras, corrupção ou Alma Una. Recolocado íntegro e separado; nenhuma absorção, consumo ou conexão.",
+      "progresso": "C892 53/25,62/28,37/26,32/29; +115XP.",
+      "efeito_atual": "Sem ativação, consumo, prova de pureza ou função.",
+      "condicao_para_prosseguir": "Sem ativação, consumo, prova de pureza ou função."
+    },
+    {
+      "id": "matriz-vincular-projeto-ii",
+      "nome": "Matriz Vincular — Projeto II",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "C892 dias162–165: Matriz de Identificação e Estabilização Vincular — Projeto II, bancada reduzida inerte. Exame passivo de pranchas, módulos e instrumento CR04, originais não energizados; peças comuns adquiridas como consumíveis da pesquisa, alimentação de mana externa regulada em circuito próprio, leitura fisicamente separada e comparada a duas referências inertes. Distinguiu sinal de referência e alterações simuladas de continuidade/assinatura; interrupção verificável sem realimentação ou dano, reprodução independente nos dias163 e165. Resultados66/24 após rerrolar1→19,58/26,28/27,28/28,40/28,29/29. Bancada funcional somente para referências inertes, guardada no escritório, sem valor comercial ou equipamento portátil definido. Não mede identidade consciente, não valida dupla ancoragem, transferência, novo suporte, aplicação em Vaelith, selo ou funcionamento de artefatos originais. Próximo passo contraprova e critérios específicos para eventual leitura de vínculo, exigindo consentimento e decisão expressa; nenhum ensaio direto realizado.",
+      "progresso": "C892 66/24,58/26,28/27,28/28,40/28,29/29; +220XP.",
+      "efeito_atual": "Somente referências inertes, sem vínculo verdadeiro.",
+      "condicao_para_prosseguir": "Somente referências inertes, sem vínculo verdadeiro."
+    },
+    {
+      "id": "distincao-nome-assinatura-c892",
+      "nome": "Distinção documental entre nome e assinatura",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "C892 dia164: revisão dos oito documentos vinculares, RV117/RCA117/C17/CI01/RI04, CR04/ET02, Prancha I, Sete Chaves e registros históricos acessíveis. Testes57/25 e56/27: distinção documental entre designação nominal, rubrica funcional e assinatura/continuidade de referência; não são intercambiáveis. Nenhuma nova identificação individual, localização, nome verdadeiro, equivalência Vaelith/RV117 ou prova sobre origem. Anexo nominal RV117 e evidência independente continuam necessários; CI01 e Primeiro Limiar linhas distintas.",
+      "progresso": "C892 57/25,56/27; +60XP.",
+      "efeito_atual": "Sem nome verdadeiro, identidade ou localização confirmada.",
+      "condicao_para_prosseguir": "Sem nome verdadeiro, identidade ou localização confirmada."
+    },
+    {
+      "id": "sifao-referencia-inerte-c892",
+      "nome": "Regulação de Éter Puro — referência inerte",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento.",
+      "progresso": "C892 62/25,30/26,28/27; +95XP.",
+      "efeito_atual": "Sifão pessoal segue5MP; assimilação pendente.",
+      "condicao_para_prosseguir": "Sifão pessoal segue5MP; assimilação pendente."
     }
   ],
   "inventario_guardado": [
@@ -1564,7 +1699,8 @@
         "C655 recirculação interna observada NÃO demonstra reserva utilizável, fonte de éter PURO para Sifão, capacidade de transferir energia para outras peças, estabilizar sistema ativo ou preservar consciência/espírito de Vaelith; aplicações exigem novos instrumentos, testes de isolamento e protocolo seguro."
       ],
       "propriedades": [
-        "C655 observação PASSIVA pelo Ashborn no quarto da Pousada Dia77: tênues linhas luminosas internas seguem trajetos recorrentes reconhecíveis em ciclos sucessivos, com organização aparente de circulação etérica. Observação sem canalizar mana, sem extração, sem acoplamento com outro objeto; a repetibilidade do padrão VISUAL/arcano foi identificada por teste excepcional34/DT22."
+        "C655 observação PASSIVA pelo Ashborn no quarto da Pousada Dia77: tênues linhas luminosas internas seguem trajetos recorrentes reconhecíveis em ciclos sucessivos, com organização aparente de circulação etérica. Observação sem canalizar mana, sem extração, sem acoplamento com outro objeto; a repetibilidade do padrão VISUAL/arcano foi identificada por teste excepcional34/DT22.",
+        "C892 dias160–161: Coração de Éter inspecionado passivamente separado do Estilhaço, sem alimentar o cristal. Testes53/25 e37/26: padrão interno cíclico visual/etérico repetível sob comparação com referência externa independente, serve somente como referência observacional de regularidade. Não confirma geração, armazenamento, transferência, pureza, fonte de mana, ancoragem ou segurança. Recolocado íntegro no mesmo compartimento, sem aproximação do Estilhaço."
       ],
       "quantidade": 1,
       "equipado": false,
@@ -1580,7 +1716,9 @@
         "NÃO presumir ser fonte pura de éter para o Sifão",
         "C655 observação passiva INCONCLUSIVA não autoriza Sifão de Éter Puro, experimento direto de união com o Coração, fabricação de armas, encantamento, cura ou juízo de segurança; investigar em ambiente protegido e nunca presumir efeito pela associação ao Abismo."
       ],
-      "propriedades": [],
+      "propriedades": [
+        "C892 dias160–161: Estilhaço Abissal inspecionado separadamente, sem energização. Testes62/28 e32/29: repetibilidade de irregularidade etérica detectável por comparação passiva com referência inerte, sem discriminar natureza, origem, fluxo/resíduo, grau de perigo, pureza ou identidade. Não confirma relação com Chamas Negras, corrupção ou Alma Una. Recolocado íntegro e separado; nenhuma absorção, consumo ou conexão."
+      ],
       "quantidade": 1,
       "equipado": false,
       "local": "Casa das Violetas",
@@ -2667,6 +2805,18 @@
         "Entregar prova e parecer"
       ],
       "concluidas": 3
+    },
+    {
+      "nome": "O Cofre da Pedreira de Luar",
+      "ouro": 12,
+      "prazo": 151,
+      "status": "Concluída, validada e quitada — 12 ouro",
+      "etapas": [
+        "Confirmar oferta",
+        "Isolar e retirar cofre",
+        "Entregar cofre intacto e parecer"
+      ],
+      "concluidas": 3
     }
   ],
   "objetivos": [
@@ -2744,7 +2894,7 @@
     },
     {
       "nome": "Time skip — 60 dias de aprimoramento",
-      "texto": "C891 26/60 dias, manhã142, nível15, 2 pontos livres; Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito/Presas/Instinto/Réquiem/Ruptura pendentes. 34 dias restantes, não partir."
+      "texto": "C892 50/60 dias, manhã166, nível16 2 pontos livres. Novos: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos, Âncora. Restauração Vital, Réquiem e Sifão II pendentes. Bancada inerte Projeto II; nenhum nome confirmado. Restam10 dias, não partir."
     }
   ],
   "relacoes": [
@@ -2792,7 +2942,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia142 manhã: Casa das Violetas, após 22 dias de treino e 2 missões, nível15, 34 dias restantes.",
+      "texto": "Dia166 manhã: Casa das Violetas, 50/60 dias concluídos, nível16, último bloco de 10 dias pendente. Preparar expedição sem partir.",
       "atual": true
     },
     {
@@ -2914,7 +3064,8 @@
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida.",
     "C889: Convergência II e Cadência II validadas permanentemente; Instinto/Réquiem experimentais, Combate Arcano IV. Sem descoberta vincular.",
-    "C891: Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito e Presas experimentais. Mina: setor instável isolado, placa guardada."
+    "C891: Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito e Presas experimentais. Mina: setor instável isolado, placa guardada.",
+    "C892: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos e Âncora validados. Restauração Vital, Réquiem e Sifão II pendentes. Bancada reduzida inerte Projeto II, comparações passivas dos artefatos; sem identificação de Vaelith."
   ],
-  "retomada": "Dia142 manhã: 26/60 dias, nível15 XP10/1400 total9260, 2 pontos livres. HP150 MP112 PE55 ouro183 DEF24 RD8; 10rações, 2,5L água, 0forragem. Restam34 dias; não partir."
+  "retomada": "Dia166 manhã: 50/60 dias, nível16 XP40/1500 total10690, 2 pontos livres; HP160 MP119 PE60 ouro152 DEF24 RD9, INT17 RES13. Restam10 dias; não partir."
 }
