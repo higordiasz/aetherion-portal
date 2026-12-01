@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checkpoint": "V684",
-  "cena": 892,
-  "proxima": 893,
-  "dia": 166,
+  "checkpoint": "V685",
+  "cena": 893,
+  "proxima": 894,
+  "dia": 176,
   "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
@@ -12,25 +12,25 @@
     "nivel": 16,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 160,
-      "hp_max": 160,
+      "hp": 170,
+      "hp_max": 170,
       "mp": 119,
       "mp_max": 119,
-      "pe": 60,
-      "pe_max": 60,
-      "xp_nivel": 40,
-      "xp_total": 10690,
-      "ouro": 152,
+      "pe": 10,
+      "pe_max": 80,
+      "xp_nivel": 760,
+      "xp_total": 11410,
+      "ouro": 172,
       "xp_proximo_nivel": 1500
     },
     "atributos": {
       "for": 6,
       "des": 10,
       "int": 17,
-      "res": 13,
+      "res": 15,
       "def": 24,
-      "rd": 9,
-      "pontos_livres": 2
+      "rd": 11,
+      "pontos_livres": 0
     },
     "condicoes": [
       {
@@ -75,6 +75,12 @@
         "nome": "Corpo Temperado",
         "efeito": "+10 HP máximos e atuais; 1/combate, reação declarada antes do dano: +2 RD contra um golpe físico direto, mínimo1 dano.",
         "condicao": "Marco RES 10 — passiva"
+      },
+      {
+        "id": "vigor-superior",
+        "nome": "Vigor Superior",
+        "efeito": "+10 PE máximos e atuais; +2 em testes de resistência a fadiga física ou esforço prolongado, não em controle arcano.",
+        "condicao": "Marco RES 15 — passiva"
       }
     ],
     "tecnicas": [
@@ -101,6 +107,12 @@
         "nome": "Instinto da Lâmina I",
         "mp": 0,
         "efeito": "Instinto da Lâmina I: passiva marcial sem mana; +2 em testes específicos de leitura de postura e antecipação de movimentos físicos percebidos, não se soma automaticamente a ataques, DEF, esquiva ou reações, não concede leitura mental, acerto/esquiva automáticos ou ações adicionais."
+      },
+      {
+        "id": "requiem-da-lamina-i",
+        "nome": "Réquiem da Lâmina I",
+        "mp": 0,
+        "efeito": "Réquiem da Lâmina I: reação marcial, 1/combate, espada em mãos e ataque físico corpo a corpo percebido; declarar antes do dado inimigo, +3 DEF somente contra esse ataque. Não concede contra-ataque gratuito, dano, esquiva automática ou ação adicional. Não funciona contra magia ou ataques imperceptíveis."
       }
     ],
     "aperfeicoamentos": [
@@ -130,7 +142,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 2,
+      "noites": 1,
       "necessarias": 2
     },
     "criticos": {
@@ -439,6 +451,13 @@
       "nome": "Purificação da Aurora I",
       "mp": 10,
       "efeito": "Purificação da Aurora I: uma ação principal em alvo consentinte/tocado, avalia e tenta neutralizar impureza etérica simples superficial mediante teste INT+Restaurativa, DT conforme natureza/resistência fixada antes. Base14MP líquido10. Não garante diagnóstico total, cura de veneno/doença, maldição, corrupção abissal, possessão, purificação de artefato ou ruptura de vínculo. Neutralização e reprodução em impurezas simples de referência, nenhuma cura universal.",
+      "custo_variavel": false
+    },
+    {
+      "id": "restauracao-vital-i",
+      "nome": "Restauração Vital I",
+      "mp": 11,
+      "efeito": "Restauração Vital I: uma ação principal, toque em alvo vivo consentinte ou próprio conjurador; cura imediata de 32HP (base26+6 INT17), limitada ao HP máximo. Não remove condições, corrupção, doença, veneno nem restaura membros. Base15MP, líquido11 com Economia IV. Restauração comum preservada.",
       "custo_variavel": false
     }
   ],
@@ -882,7 +901,7 @@
       "propriedades": [
         "Duas unidades no checkpoint V229"
       ],
-      "quantidade": 10,
+      "quantidade": 15,
       "equipado": false
     },
     {
@@ -1153,6 +1172,20 @@
       "quantidade": 1,
       "equipado": false,
       "raridade": "comum"
+    },
+    {
+      "id": "forragem-viagem",
+      "nome": "Forragem de viagem",
+      "categoria": "consumivel",
+      "descricao": "Porção suplementar de alimento seco para montaria, complementa pastagem adequada; não representa alimentação diária completa.",
+      "restricoes": [
+        "Verificar pastagem, água e repouso do cavalo; consumir e descontar porções quando utilizadas."
+      ],
+      "propriedades": [
+        "Três porções compradas C840 por2ouro total."
+      ],
+      "quantidade": 5,
+      "equipado": false
     }
   ],
   "cavalos": 2,
@@ -1381,9 +1414,9 @@
       "nome": "Sifão de Éter Puro II",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Ampliar capacidade de recuperação de até5 para até10MP por utilização, sem aumentar frequência.",
-      "progresso": "C785 projeto DT24 total33, modelo de ampliação de fluxo estruturado. Fonte pura não identificada, nenhum ensaio ativo, +15XP projeto teórico. C892 C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento.",
-      "efeito_atual": "C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento.",
-      "condicao_para_prosseguir": "Validar assimilação pessoal e reprodução segura."
+      "progresso": "C785 projeto DT24 total33, modelo de ampliação de fluxo estruturado. Fonte pura não identificada, nenhum ensaio ativo, +15XP projeto teórico. C892 C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento. C893 45/27,56/28,34/29, circuito inerte reproduzido.",
+      "efeito_atual": "Sifão II: isolamento, válvula de corte e reprodução de transferência equivalente a10MP em referência inerte comprovadamente pura, sem assimilação pessoal, artefato ou MP recebido. Capacidade pessoal vigente 5MP 1/descanso longo; ensaio pessoal controlado exige decisão e fonte pura com reserva suficiente.",
+      "condicao_para_prosseguir": "Sifão II: isolamento, válvula de corte e reprodução de transferência equivalente a10MP em referência inerte comprovadamente pura, sem assimilação pessoal, artefato ou MP recebido. Capacidade pessoal vigente 5MP 1/descanso longo; ensaio pessoal controlado exige decisão e fonte pura com reserva suficiente."
     },
     {
       "id": "manto-da-egide-negra-i",
@@ -1451,11 +1484,11 @@
     {
       "id": "requiem-da-lamina-c889",
       "nome": "Réquiem da Lâmina",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Desvio/aparo e retorno preciso de lâmina em simulação, sem conjuração.",
-      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou. C892 Falhas independentes15/24 e17/24, nenhum efeito aprendido.",
-      "efeito_atual": "Falhas independentes15/24 e17/24, nenhum efeito aprendido.",
-      "condicao_para_prosseguir": "Reproduzir com precisão sem PE."
+      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou. C892 Falhas independentes15/24 e17/24, nenhum efeito aprendido. C893 31/24,24/24,29/24; validada.",
+      "efeito_atual": "Réquiem da Lâmina I: reação marcial, 1/combate, espada em mãos e ataque físico corpo a corpo percebido; declarar antes do dado inimigo, +3 DEF somente contra esse ataque. Não concede contra-ataque gratuito, dano, esquiva automática ou ação adicional. Não funciona contra magia ou ataques imperceptíveis.",
+      "condicao_para_prosseguir": "Réquiem da Lâmina I: reação marcial, 1/combate, espada em mãos e ataque físico corpo a corpo percebido; declarar antes do dado inimigo, +3 DEF somente contra esse ataque. Não concede contra-ataque gratuito, dano, esquiva automática ou ação adicional. Não funciona contra magia ou ataques imperceptíveis."
     },
     {
       "id": "passo-das-cinzas-i",
@@ -1514,11 +1547,11 @@
     {
       "id": "restauracao-vital-c892",
       "nome": "Restauração Vital",
-      "categoria": "conhecimento_pratico_experimental",
+      "categoria": "concluida_validada_aprendida",
       "objetivo": "Estrutura restaurativa de potência superior, não adquirida.",
-      "progresso": "C892 57/22,53/25,21/25 natural1 falha; +55XP.",
-      "efeito_atual": "Reproduzir sem PE; Restauração original mantida.",
-      "condicao_para_prosseguir": "Reproduzir sem PE; Restauração original mantida."
+      "progresso": "C892 57/22,53/25,21/25 natural1 falha; +55XP. C893 54/26 e43/25 natural20; validada.",
+      "efeito_atual": "Restauração Vital I: uma ação principal, toque em alvo vivo consentinte ou próprio conjurador; cura imediata de 32HP (base26+6 INT17), limitada ao HP máximo. Não remove condições, corrupção, doença, veneno nem restaura membros. Base15MP, líquido11 com Economia IV. Restauração comum preservada.",
+      "condicao_para_prosseguir": "Restauração Vital I: uma ação principal, toque em alvo vivo consentinte ou próprio conjurador; cura imediata de 32HP (base26+6 INT17), limitada ao HP máximo. Não remove condições, corrupção, doença, veneno nem restaura membros. Base15MP, líquido11 com Economia IV. Restauração comum preservada."
     },
     {
       "id": "pulso-da-vida-i",
@@ -1588,9 +1621,9 @@
       "nome": "Regulação de Éter Puro — referência inerte",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "C892 dias152–153: Sifão II, referência de éter puro do circuito de ensaio supervisionado, separada dos dois artefatos; 62/25,30/26,28/27. Fluxo equivalente a10MP regulado e reproduzido para referência inerte, nenhuma absorção pelo organismo ou MP ganho. Capacidade pessoal segue5MP 1/descanso longo, fonte comprovadamente pura; próxima fase assimilação controlada, estabilidade e reprodução sem PE, respeitar reserva de encerramento.",
-      "progresso": "C892 62/25,30/26,28/27; +95XP.",
-      "efeito_atual": "Sifão pessoal segue5MP; assimilação pendente.",
-      "condicao_para_prosseguir": "Sifão pessoal segue5MP; assimilação pendente."
+      "progresso": "C892 62/25,30/26,28/27; +95XP. C893 45/27,56/28,34/29; nenhuma assimilação.",
+      "efeito_atual": "Sifão II: isolamento, válvula de corte e reprodução de transferência equivalente a10MP em referência inerte comprovadamente pura, sem assimilação pessoal, artefato ou MP recebido. Capacidade pessoal vigente 5MP 1/descanso longo; ensaio pessoal controlado exige decisão e fonte pura com reserva suficiente.",
+      "condicao_para_prosseguir": "Sifão II: isolamento, válvula de corte e reprodução de transferência equivalente a10MP em referência inerte comprovadamente pura, sem assimilação pessoal, artefato ou MP recebido. Capacidade pessoal vigente 5MP 1/descanso longo; ensaio pessoal controlado exige decisão e fonte pura com reserva suficiente."
     }
   ],
   "inventario_guardado": [
@@ -2817,12 +2850,56 @@
         "Entregar cofre intacto e parecer"
       ],
       "concluidas": 3
+    },
+    {
+      "nome": "Reguladores do Armazém Comercial",
+      "ouro": 6,
+      "status": "Concluída, validada e quitada C893",
+      "etapas": [
+        "Aceite e briefing",
+        "Diagnóstico e execução",
+        "Validação e pagamento"
+      ],
+      "concluidas": 3
+    },
+    {
+      "nome": "Conferência de lacres de armazenamento",
+      "ouro": 4,
+      "status": "Concluída, validada e quitada C893",
+      "etapas": [
+        "Aceite e briefing",
+        "Diagnóstico e execução",
+        "Validação e pagamento"
+      ],
+      "concluidas": 3
+    },
+    {
+      "nome": "O Silêncio da Serra Fria",
+      "ouro": 9,
+      "status": "Concluída, validada e quitada C893",
+      "etapas": [
+        "Aceite e briefing",
+        "Diagnóstico e execução",
+        "Validação e pagamento"
+      ],
+      "concluidas": 3
+    },
+    {
+      "nome": "Comportas do Canal Comercial",
+      "ouro": 24,
+      "status": "Concluída, validada e quitada C893",
+      "etapas": [
+        "Aceite e briefing",
+        "Diagnóstico e execução",
+        "Validação e pagamento"
+      ],
+      "concluidas": 3
     }
   ],
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "Prancha I e protocolo escritos C767; comparação inconclusiva. Cotejar fontes independentes e validar com segurança. Vaelith não informada."
+      "texto": "Nome verdadeiro desconhecido; pedido de consulta nominal RV117 encaminhado C893, sem autorização. Sem intervenção no vínculo."
     },
     {
       "nome": "Investigar a CI-01",
@@ -2830,7 +2907,7 @@
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
-      "texto": "C806 Projeto I conceitual de Identificação e Estabilização Vincular, oito documentos100%; balanço energético, comparação de três parâmetros e hipótese de dupla ancoragem. Análise passiva dos componentes, fonte, projeto detalhado, bancada e validação com referências inertes pendentes. Nenhum ensaio. C880: C17 corrobora três verificações (assinatura, continuidade, identidade/estabilidade), separação alimentação/leitura e interrupção diante de divergência; sem teste funcional."
+      "texto": "Projeto II, bancada inerte reproduzida C892; nenhum ensaio vincular. Contraprova e consentimento antes de diagnóstico."
     },
     {
       "nome": "Cartografia comercial",
@@ -2942,7 +3019,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia166 manhã: Casa das Violetas, 50/60 dias concluídos, nível16, último bloco de 10 dias pendente. Preparar expedição sem partir.",
+      "texto": "Dia176 manhã, Casa das Violetas,60/60 dias concluídos, expedição ainda não iniciada.",
       "atual": true
     },
     {
@@ -3065,7 +3142,9 @@
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida.",
     "C889: Convergência II e Cadência II validadas permanentemente; Instinto/Réquiem experimentais, Combate Arcano IV. Sem descoberta vincular.",
     "C891: Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito e Presas experimentais. Mina: setor instável isolado, placa guardada.",
-    "C892: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos e Âncora validados. Restauração Vital, Réquiem e Sifão II pendentes. Bancada reduzida inerte Projeto II, comparações passivas dos artefatos; sem identificação de Vaelith."
+    "C892: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos e Âncora validados. Restauração Vital, Réquiem e Sifão II pendentes. Bancada reduzida inerte Projeto II, comparações passivas dos artefatos; sem identificação de Vaelith.",
+    "C893: Restauração Vital I e Réquiem da Lâmina I validadas; Sifão II circuito inerte, assimilação pessoal pendente.",
+    "C893: pedido específico de consulta nominal RV117 encaminhado; sem nome, posição moderna ou acesso confirmado."
   ],
-  "retomada": "Dia166 manhã: 50/60 dias, nível16 XP40/1500 total10690, 2 pontos livres; HP160 MP119 PE60 ouro152 DEF24 RD9, INT17 RES13. Restam10 dias; não partir."
+  "retomada": "Time skip de 60 dias concluído. Decidir expedição, preparativos financeiros e eventual ensaio pessoal controlado do Sifão II; não partir automaticamente."
 }
