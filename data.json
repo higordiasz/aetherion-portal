@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V670",
-  "cena": 878,
-  "proxima": 879,
+  "checkpoint": "V671",
+  "cena": 879,
+  "proxima": 880,
   "dia": 114,
   "periodo": "Manha",
   "personagem": {
@@ -2427,7 +2427,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C832 pedido CI01 localização/recebimento anexo e remissões encaminhado; RCA117/C17 campos protegidos também solicitados. Aguardar custodiante, sem prazo."
+      "texto": "C879: índices históricos CI01 autorizados, partes técnicas RCA117/C17 de integridade, isolamento e verificação posterior parcialmente liberadas. Identidade individual protegida. Consultar sob supervisão, sem taxa, sem retirar originais; conteúdo ainda não lido."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -2443,7 +2443,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C834 rota documental a nordeste de Luméria até Vila da Copa Serena (~3 dias montado em condições favoráveis); relato histórico de duas colunas junto à bifurcação de riacho em Nhalor. Identidade/estado atual do marco e templo desconhecidos; buscar orientação local. C835: preparar expedição sem data; avisar Bibliotecário antes da partida para esboço detalhado."
+      "texto": "C879 esboço preliminar com fontes C832–834: Luméria a nordeste até Copa Serena (~3dias montado favoráveis); referência de colunas junto à bifurcação de riacho em Nhalor. Marco/templo sem localização atual confirmada. Planejar12–15dias de provisões, pesquisar relatos recentes, estradas, abastecimento e contatos; viagem não iniciada."
     },
     {
       "nome": "Lar em Luméria",
@@ -2539,7 +2539,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia114 manhã: cotação45ouro pelos espólios, contraproposta50 recusada C874; nenhuma venda. Consulta opcional guarda Dia116.",
+      "texto": "Dia114 manhã: venda de espólios quitada C875, 45ouro recebidos. C879 nos Arquivos, preparativos para expedição futura; consulta guarda opcional Dia116.",
       "atual": true
     },
     {
@@ -2648,5 +2648,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: conversou com Serenya sobre preparativos de viagem futura mais longa; nenhuma moeda transferida. Encontrou Bibliotecário Cinzento, que perguntou se veio preparar expedição ou tratar de registros solicitados. Aguardar resposta. Ouro135 HP122 MP100 PE50 XP845/1200."
+  "retomada": "Dia114 manhã: despachos apresentados. CI01 autorizada para índices históricos; RCA117/C17 parcialmente autorizados para integridade, isolamento e verificação posterior; identidade protegida, conteúdo ainda não lido. Esboço preliminar a Copa Serena e planejamento 12–15dias de provisões, sem compra ou viagem. Aguardar próxima consulta. Ouro135 HP122 MP100 PE50 XP845/1200."
 }
