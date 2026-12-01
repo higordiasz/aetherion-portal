@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V675",
-  "cena": 883,
-  "proxima": 884,
+  "checkpoint": "V676",
+  "cena": 884,
+  "proxima": 885,
   "dia": 116,
   "periodo": "Manha",
   "personagem": {
@@ -1007,6 +1007,36 @@
         "RI04 folha12; antiga circunscrição de Nhalor, sem localização moderna.",
         "Três verificações: assinatura antes, continuidade durante, identidade/estabilidade depois. Interromper diante de divergência; separar alimentação e leitura; estabilidade não prova identidade.",
         "RI04 folha12: via serviço a montante, passagem estreita entre formações rochosas, marco de pedra três sulcos horizontais, distinta dos caminhos de vigília ritual."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "espada-apreendida-hortas",
+      "nome": "Espada comum apreendida",
+      "categoria": "arma",
+      "descricao": "Três espadas comuns usadas, funcionais, requerem ajustes para revenda.",
+      "restricoes": [
+        "Sem bônus especial ou estado superior presumido; não considerar venda efetuada antes de aceite e pagamento."
+      ],
+      "propriedades": [
+        "C849 recolhido no esconderijo dos suspeitos; quantidade 3.",
+        "C884: liberação formal assinada, propriedade de Ashborn e retirada efetiva; estado usado funcional, avaliação comercial superficial."
+      ],
+      "quantidade": 3,
+      "equipado": false
+    },
+    {
+      "id": "arco-apreendido-hortas",
+      "nome": "Arco apreendido",
+      "categoria": "arma",
+      "descricao": "Arco comum usado, funcional, requer ajustes para revenda.",
+      "restricoes": [
+        "Sem bônus especial ou estado superior presumido; não considerar venda efetuada antes de aceite e pagamento."
+      ],
+      "propriedades": [
+        "C849 recolhido no esconderijo dos suspeitos; quantidade 1.",
+        "C884: liberação formal assinada, propriedade de Ashborn e retirada efetiva; estado usado funcional, avaliação comercial superficial."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2333,7 +2363,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Posto de atendimento da guarda",
+  "local": "Luméria — Praça dos Artesãos",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2556,7 +2586,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia116 manhã: posto de atendimento da guarda. Autorizada retirada de 3 espadas e 1 arco, termo ainda não assinado; 14ouro e anotações retidos. Preparativos Nhalor pendentes.",
+      "texto": "Dia116 manhã: Praça dos Artesãos. Retiradas legalmente 3 espadas e 1 arco, oferta de venda19ouro ainda não aceita; bolsa14ouro retida. Preparativos Nhalor pendentes.",
       "atual": true
     },
     {
@@ -2678,5 +2708,5 @@
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
   ],
-  "retomada": "Dia116 manhã: caminhou ao Santuário com Serenya e Lyra, convidou irmã a visitas frequentes. Guarda autorizou retirada de 3 espadas e 1 arco mediante assinatura/entrega; ainda não recebidos, bolsa14ouro e anotações retidas, sem recompensa adicional. Ouro135 HP135 MP100 PE50 XP970/1200."
+  "retomada": "Dia116 manhã: três espadas e um arco recebidos legalmente da guarda, comerciante oferece19ouro pelo lote. Aguardar aceite ou negociação. Bolsa14ouro retida. Ouro135 HP135 MP100 PE50 XP970/1200."
 }
