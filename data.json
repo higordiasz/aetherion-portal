@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V669",
-  "cena": 877,
-  "proxima": 878,
+  "checkpoint": "V670",
+  "cena": 878,
+  "proxima": 879,
   "dia": 114,
   "periodo": "Manha",
   "personagem": {
@@ -2316,7 +2316,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Santuário, ala de cuidados",
+  "local": "Luméria — Arquivos do Santuário",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2503,7 +2503,7 @@
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "Coproprietária Casa das Violetas; reencontro C873 após viagem, cuidados básicos, noite e café juntos. Acolhimento de Lyra mantido, sem novo compromisso formal."
+      "texto": "Coproprietária Casa das Violetas; C878 soube da intenção de viagem mais longa e de deixar dinheiro em casa, sem valor ou transferência. Abraço e beijo recíprocos; espera jantar juntos hoje, sem horário combinado. Acolhimento de Lyra mantido."
     },
     {
       "nome": "Lyra",
@@ -2648,5 +2648,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: recusou os contratos por enquanto e encontrou Serenya em suas atividades no Santuário. Ela perguntou pela venda e planos do dia. Aguardar resposta. Ouro135 HP122 MP100 PE50 XP845/1200."
+  "retomada": "Dia114 manhã: conversou com Serenya sobre preparativos de viagem futura mais longa; nenhuma moeda transferida. Encontrou Bibliotecário Cinzento, que perguntou se veio preparar expedição ou tratar de registros solicitados. Aguardar resposta. Ouro135 HP122 MP100 PE50 XP845/1200."
 }
