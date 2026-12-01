@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "checkpoint": "V682",
-  "cena": 890,
-  "proxima": 891,
-  "dia": 120,
+  "checkpoint": "V683",
+  "cena": 891,
+  "proxima": 892,
+  "dia": 142,
   "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
     "heranca": "Herança das Sombras",
-    "nivel": 14,
+    "nivel": 15,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 145,
-      "hp_max": 145,
-      "mp": 107,
-      "mp_max": 107,
+      "hp": 150,
+      "hp_max": 150,
+      "mp": 112,
+      "mp_max": 112,
       "pe": 55,
       "pe_max": 55,
-      "xp_nivel": 15,
-      "xp_total": 7965,
-      "ouro": 117,
-      "xp_proximo_nivel": 1300
+      "xp_nivel": 10,
+      "xp_total": 9260,
+      "ouro": 183,
+      "xp_proximo_nivel": 1400
     },
     "atributos": {
       "for": 6,
@@ -30,7 +30,7 @@
       "res": 12,
       "def": 24,
       "rd": 8,
-      "pontos_livres": 0
+      "pontos_livres": 2
     },
     "condicoes": [
       {
@@ -91,10 +91,10 @@
         "efeito": "Convergência Arcana Controlada II: técnica ativa 10MP (não feitiço com desconto), +3 nos acertos de ataques com espada por três turnos incluindo ativação, +9 de dano uma única vez no primeiro golpe com espada que acerte; 1/combate, substitui versão anterior, não acumula. Descarga não multiplica por número de impactos, +9 integra dano do golpe antes da mitigação conforme perfil, não afeta projéteis sem espada. Sem HP gasto; estruturas encerradas ao final do prazo."
       },
       {
-        "id": "cadencia-dupla-ii",
-        "nome": "Cadência Dupla II",
+        "id": "cadencia-dupla-iii",
+        "nome": "Cadência Dupla III",
         "mp": 0,
-        "efeito": "Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução."
+        "efeito": "Cadência Dupla III: passiva, duas ações principais compatíveis por turno, incluindo dois ataques, ataque+preparação/cura/controle, duas não ofensivas. Cada ação mantém custo, teste, condições, alcance, concentração, duração, limites e usos próprios. Sem movimento ou reação extra, duplicação de efeitos incompatíveis/usos limitados, ou encadeamento de ações adicionais. Uma principal ordinária mais uma adicional pela técnica, registrar fonte. Substitui II."
       }
     ],
     "aperfeicoamentos": [
@@ -107,8 +107,12 @@
         "efeito": "+2 em testes futuros de pesquisa, projeto e desenvolvimento de magias em que estabilidade, recirculação ou sustentação adaptativa sejam diretamente pertinentes. Não é bônus universal de INT, acerto, dano, controle em combate ou conjuração comum; não altera feitiços automaticamente. Não duplicar o mesmo auxílio conceitual."
       },
       {
-        "id": "economia-eterica-iii",
-        "efeito": "Passiva universal pessoal -3MP no custo-base de toda magia atual e futura, mínimo1, sem perda de efeito; não acumula graus anteriores, custos já líquidos. Adicionais variáveis, HP/PE e técnicas não-magia não automaticamente reduzidos."
+        "id": "economia-eterica-iv",
+        "efeito": "Economia Etérica IV: passiva universal −4MP no custo-base de todas magias atuais e futuras, mínimo1, sem perda de efeito. Substitui III, não acumula graus; catálogo líquido. Adicionais variáveis, HP/PE e técnicas não-magia não automaticamente reduzidos."
+      },
+      {
+        "id": "afinidade-elemental-i",
+        "efeito": "Afinidade Elemental I: +1 em testes de aprendizado, pesquisa, projeto e integração dos oito elementos Chamas, Água, Terra, Vento, Gelo, Relâmpago, Luz e Gravidade. Não é bônus de acerto, dano, resistência, INT geral ou aprendizado automático; não duplica Integração Multiescolar."
       }
     ],
     "recuperacao": {
@@ -213,7 +217,7 @@
     {
       "id": "chama-errante",
       "nome": "Chama Errante",
-      "mp": 4,
+      "mp": 3,
       "efeito": "20 de dano de fogo (base15, +5 potência INT16)",
       "custo_variavel": false,
       "aperfeicoamentos": [
@@ -234,14 +238,14 @@
     {
       "id": "restauracao",
       "nome": "Restauração",
-      "mp": 4,
+      "mp": 3,
       "efeito": "Cura 18 HP (base13, +5 potência INT16) ou retarda temporariamente corrupção, não a cura",
       "custo_variavel": false
     },
     {
       "id": "corte-runico",
       "nome": "Corte Rúnico",
-      "mp": 2,
+      "mp": 1,
       "efeito": "21 de dano mágico com espada (base16, +5 potência INT16)",
       "custo_variavel": false,
       "critico": {
@@ -255,7 +259,7 @@
     {
       "id": "corte-da-chama-vazia",
       "nome": "Corte da Chama Vazia",
-      "mp": 9,
+      "mp": 8,
       "efeito": "28 de dano híbrido fogo/Vazio (base23, +5 potência INT16)",
       "limite": "1x por combate",
       "custo_variavel": false,
@@ -283,21 +287,21 @@
     {
       "id": "corte-do-elo",
       "nome": "Corte do Elo",
-      "mp": 9,
+      "mp": 8,
       "custo_variavel": true,
-      "efeito": "Separação espiritual experimental, custo-base efetivo9+MP variável, alto risco."
+      "efeito": "Separação espiritual experimental, custo-base efetivo8+MP variável, alto risco."
     },
     {
       "id": "levitacao-runica-ii",
       "nome": "Levitação Rúnica II",
-      "mp": 3,
+      "mp": 2,
       "efeito": "Permite levitar verticalmente o próprio corpo ou um objeto manejável e controlar subida e descida por até3 turnos; não concede deslocamento horizontal livre, transporte de outras pessoas ou de cargas pesadas.",
       "custo_variavel": false
     },
     {
       "id": "lanca-de-chama-negra-i",
       "nome": "Lança de Chama Negra I",
-      "mp": 6,
+      "mp": 5,
       "efeito": "24 de dano mágico de Chama Negra (base19 +5 potência INT16) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
       "custo_variavel": false,
       "critico": {
@@ -311,7 +315,7 @@
     {
       "id": "voo-gravito-eolico-i",
       "nome": "Voo Grávito-Eólico III",
-      "mp": 7,
+      "mp": 6,
       "efeito": "Voo individual até10 turnos, até10m/turno, altitude segura5m, curvas e pouso controlado.",
       "limite": "7MP efetivos; sem recast em pleno ar, viagem contínua, tempestades, passageiros ou esquiva automática.",
       "custo_variavel": false
@@ -319,7 +323,7 @@
     {
       "id": "lume-errante-longa-duracao-i",
       "nome": "Lume Errante — Longa Duração I",
-      "mp": 11,
+      "mp": 10,
       "efeito": "Esfera luminosa móvel acompanha conjurador, iluminação raio15m por até180min; dissipação segura ao término.",
       "limite": "14MP base; 11MP efetivos com Economia Etérica III (−3MP já incorporados, não descontar novamente). Até3h; não atravessa obstáculos, não concede visão absoluta ou proteção; sem manutenção ilimitada. Lume convencional continua disponível.",
       "custo_variavel": false
@@ -327,10 +331,52 @@
     {
       "id": "manto-da-egide-negra-i",
       "nome": "Manto da Égide Negra II",
-      "mp": 15,
+      "mp": 14,
       "efeito": "+10 DEF por até8 turnos; reserva cumulativa25 após RD aplicável; sustentação independente após esgotamento.",
-      "limite": "15MP efetivos,1x/combate, sem regeneração, reflexão, conversão MP, imunidade, absorção de custos/condições ou acúmulo com predecessoras.",
+      "limite": "14MP efetivos,1x/combate, sem regeneração, reflexão, conversão MP, imunidade, absorção de custos/condições ou acúmulo com predecessoras.",
       "custo_variavel": false
+    },
+    {
+      "id": "passo-das-cinzas-i",
+      "nome": "Passo das Cinzas I",
+      "mp": 6,
+      "efeito": "Passo das Cinzas I: avanço de até6m em terreno livre integrado ao movimento da rodada e corte ofensivo com espada em alcance corpo a corpo, um alvo; 26 dano mágico de Chamas Negras (base21+5 INT16), teste INT+Combate Arcano, crítico mágico; base10MP, líquido7 antes dia132 e6 depois. Uma ação principal; sem teleporte, movimento extra, atravessar obstáculos, esquiva automática ou ignição.",
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
+    },
+    {
+      "id": "lamina-da-tempestade-i",
+      "nome": "Lâmina da Tempestade I",
+      "mp": 7,
+      "efeito": "Lâmina da Tempestade I: descarga elétrica através da espada, um alvo corpo a corpo; 27 dano elétrico (base22+5 INT16), teste INT+Relâmpago, crítico mágico, base11MP líquido7. Sem dano básico adicional, cadeia ou paralisia automática.",
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
+    },
+    {
+      "id": "veredito-celeste-i",
+      "nome": "Veredito Celeste I",
+      "mp": 9,
+      "efeito": "Veredito Celeste I: descarga elétrica concentrada contra um alvo visível a até15m; 30 dano elétrico (base25+5 INT16), teste INT+Relâmpago, crítico mágico, base13MP líquido9. Sem cadeia, atordoamento ou dano contínuo automático.",
+      "custo_variavel": false,
+      "critico": {
+        "tipo": "magico",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 19,
+        "multiplicador": 2
+      }
     }
   ],
   "prototipos": [
@@ -389,7 +435,7 @@
       "id": "ruptura-infernal",
       "nome": "Ruptura Infernal",
       "status": "experimental",
-      "observacao": "DT25, d20 real7+INT14+ChamasIII3+Sustentação Adaptativa I2=26 sucesso; 5PE reservados não gastos. 18MP e6HP de refluxo, +20XP por primeira demonstração. C865 segunda manifestação28/25,15MP líquidos (base18),34 dano mágico,6HP refluxo. Nenhuma validação antirrefluxo ou aquisição permanente.",
+      "observacao": "DT25, d20 real7+INT14+ChamasIII3+Sustentação Adaptativa I2=26 sucesso; 5PE reservados não gastos. 18MP e6HP de refluxo, +20XP por primeira demonstração. C865 segunda manifestação28/25,15MP líquidos (base18),34 dano mágico,6HP refluxo. Nenhuma validação antirrefluxo ou aquisição permanente. C891 isolamento53/27, cargas54/29 sem refluxo em bancada; reprodução natural1 falhou, encerramento seguro. Experimental, base18 líquido14 após IV.",
       "efeito": "Primeira manifestação: explosão instantânea radial de Chamas Negras, raio4m centrado na palma, 34 de dano mágico à criatura dentro da área; refluxo6HP ao conjurador.",
       "custo_mp_estimado": 18,
       "limite": "Experimental, sem aquisição permanente ou conjuração segura garantida. Parâmetros do ensaio C782: sucesso34 mágico em raio4m, refluxo6HP; excepcional sem refluxo; falha dissipação sem dano ao alvo, refluxo12HP. Área indiscriminada; sem imunidade automática de aliados/conjurador, dano contínuo, ignição automática ou dano extra à couraça. Exige pesquisa, isolamento do conjurador e reprodução validada; custo/dano/raio definitivos pendentes."
@@ -687,11 +733,11 @@
     {
       "id": "relampago",
       "nome": "Relâmpago",
-      "titulo": "Aprendiz do Relâmpago",
-      "grau": 1,
-      "proximo_marco": "Aprofundar e validar aplicações próprias.",
-      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional.",
-      "bonus": 1
+      "titulo": "Mestre do Relâmpago",
+      "grau": 3,
+      "proximo_marco": "Aplicações práticas variadas e refinamento.",
+      "justificativa": "C836 teoria e prática elementar mínima, sem feitiço funcional. C891 duas magias autorais validadas por reprodução independente.",
+      "bonus": 3
     }
   ],
   "inventario": [
@@ -865,20 +911,6 @@
         "Entregue gratuitamente C840; comunicar responsável local após neutralização."
       ],
       "quantidade": 1,
-      "equipado": false
-    },
-    {
-      "id": "forragem-viagem",
-      "nome": "Forragem de viagem",
-      "categoria": "consumivel",
-      "descricao": "Porção suplementar de alimento seco para montaria, complementa pastagem adequada; não representa alimentação diária completa.",
-      "restricoes": [
-        "Verificar pastagem, água e repouso do cavalo; consumir e descontar porções quando utilizadas."
-      ],
-      "propriedades": [
-        "Três porções compradas C840 por2ouro total."
-      ],
-      "quantidade": 2,
       "equipado": false
     },
     {
@@ -1286,9 +1318,9 @@
       "nome": "Ruptura Infernal",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Desenvolver explosão radial autoral de Chamas Negras por compressão e liberação instantânea; estabilizar contenção e proteger o conjurador.",
-      "progresso": "C782 primeira manifestação DT25 total26,18MP,6HP refluxo,34 dano mágico em criatura a2m, raio4m, +20XP. Nenhuma rerrolagem usada. C865 segunda manifestação em combate DT25 total28,15MP líquidos (base18),34 mágico em raio4m,6HP refluxo interno; repetibilidade de manifestação demonstrada, segurança/antirrefluxo ainda não validados.",
-      "efeito_atual": "Protótipo experimental: raio4m,34 mágico, custo experimental18 base/15 líquido com Economia III, refluxo6HP em sucesso comum. Não permanente.",
-      "condicao_para_prosseguir": "Após combate e recuperação, estudar isolamento/antirrefluxo, testar em área segura sem aliados, reproduzir e validar estabilidade e parâmetros; não presumir aprendizado."
+      "progresso": "C782 primeira manifestação DT25 total26,18MP,6HP refluxo,34 dano mágico em criatura a2m, raio4m, +20XP. Nenhuma rerrolagem usada. C865 segunda manifestação em combate DT25 total28,15MP líquidos (base18),34 mágico em raio4m,6HP refluxo interno; repetibilidade de manifestação demonstrada, segurança/antirrefluxo ainda não validados. C891 +70XP, isolamento e duas descargas seguras, natural1 em reprodução; permanece experimental.",
+      "efeito_atual": "Base18 líquido14, 34 dano demonstrado, segurança permanente pendente.",
+      "condicao_para_prosseguir": "Reprodução independente em bancada."
     },
     {
       "id": "ampliacao-sifao-eter-puro-ii",
@@ -1322,8 +1354,8 @@
       "nome": "Princípio da Economia Etérica I",
       "categoria": "concluida_validada_aprendida",
       "objetivo": "Passiva pessoal transversal de controle de mana, aplicável a todas magias atuais e futuras após validação, sem perda de desempenho.",
-      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional. C829: jogador esclareceu explicitamente que objetivo Economia Etérica é passiva pessoal transversal, não modificação isolada por magia. Meta Grau I: -1MP em todas magias atuais e futuras após validação representativa entre escolas, mínimo1MP; custos especiais não-magia e HP/PE não reduzidos, componentes variáveis dependem de regra própria, não desconto cumulativo. Três magias já otimizadas C828 mantêm custos3/4/1, futura passiva não descontará novamente; preservar base histórica 4/5/2 ao implementar regra transversal. Não exigir teste individual de cada magia, validar famílias representativas e estabilidade. Não adquirir passiva agora; evolução ulterior possível mediante pesquisa. C836 graus I,II,III validados.",
-      "efeito_atual": "Economia Etérica III -3MP universal mínimo1, custos líquidos.",
+      "progresso": "C827 análise24/22 e modelagem35/25 excepcional, +35XP. Meta inicial -1MP em magias permanentes de famílias diversas, mínimo1MP; ainda não testada. C828 fim tarde96: ensaios controlados no quintal de economia de mana. Modificadores fixos INT15+MetamagiaII2+Sustentação Adaptativa2=19; 5PE reservados primeira falha, sem gasto antecipado. Projétil Arcano DT23, duas conjurações3MP, d20 reais15 e16, totais34 e35 excepcionais, potência equivalente14 mágico e precisão preservada em alvo inerte, 6MP, +20XP por validação e reprodução. Barreira Rúnica DT24, duas conjurações4MP, d20 reais7 e16, totais26 e35, sucesso e excepcional. Circuitos experimentais de pressão etérica6MP cada como C826, carga equivalente15 por ensaio, capacidade preservada e dissipação segura. Total20MP, +20XP por validação inédita. Sem dano. Lume Errante DT22, 1MP cada, primeira d20 real8 total27 sucesso, segunda2 total21 falha mecânica, 5PE gastos rerrolagem real7 total26 sucesso definitivo, sem custo MP duplicado. Duas manifestações raio6m por10min, 2MP, +15XP. Reserva PE esgotada. Levitação Rúnica II DT25, três ensaios5MP cada, d20 reais4,11,1 totais23 falha,30 sucesso,20 falha. Objeto pequeno inerte, controle até3 turnos na tentativa bem-sucedida; falhas interrompidas sem dano, não reproduzível. 15MP, +10XP por primeiro resultado de economia, custo permanente6MP preservado. Corte Rúnico DT24, d20 real7 total26 sucesso, 4MP, alvo inerte em espaço controlado, potência equivalente20 mágico, primeira demonstração, +10XP, reprodução pendente; custo permanente5MP preservado. Total47MP gastos, 5PE, +75XP. Encerrados todos efeitos, sem lesão ou dano propriedade, nenhuma noite completa. Validação de três magias permanentes: Projétil Arcano4→3MP, Barreira Rúnica5→4MP, Lume Errante2→1MP; efeitos originais e demais limites preservados. Princípio Economia Etérica I parcialmente validado na prática, sem redução universal; demais magias mantêm custo até validação transversal suficiente. Sem ativar artefatos ou conceder bônus adicional. C829: jogador esclareceu explicitamente que objetivo Economia Etérica é passiva pessoal transversal, não modificação isolada por magia. Meta Grau I: -1MP em todas magias atuais e futuras após validação representativa entre escolas, mínimo1MP; custos especiais não-magia e HP/PE não reduzidos, componentes variáveis dependem de regra própria, não desconto cumulativo. Três magias já otimizadas C828 mantêm custos3/4/1, futura passiva não descontará novamente; preservar base histórica 4/5/2 ao implementar regra transversal. Não exigir teste individual de cada magia, validar famílias representativas e estabilidade. Não adquirir passiva agora; evolução ulterior possível mediante pesquisa. C836 graus I,II,III validados. C891 +150XP, grauIV validado.",
+      "efeito_atual": "Economia Etérica IV: passiva universal −4MP no custo-base de todas magias atuais e futuras, mínimo1, sem perda de efeito. Substitui III, não acumula graus; catálogo líquido. Adicionais variáveis, HP/PE e técnicas não-magia não automaticamente reduzidos.",
       "condicao_para_prosseguir": "Concluída na meta atual."
     },
     {
@@ -1331,8 +1363,8 @@
       "nome": "Princípio de Integração Multiescolar I",
       "categoria": "conhecimento_teorico_sem_melhora_validada",
       "objetivo": "Integrar escolas arcanas complementares em magias complexas.",
-      "progresso": "C829 noite96: Ashborn entrou em casa, revisou conhecimentos e elaborou conceitos combinando disciplinas. DT22, INT15+MetamagiaII2+Sustentação Adaptativa I2 (estabilidade de estruturas combinadas), sorteio real container Python secrets d20=18 total37 excepcional, +25XP por síntese inédita. Princípio de Integração Multiescolar I, conceitual: separar funções de cada elemento, circuito de integração e dissipação independente. Esboços: Passo das Cinzas (Grávito-Eólica+Chamas Negras, deslocamento breve por alívio gravitacional e vento, rastro breve de chamas, não teleporte); Cárcere do Eclipse (gravidade+runas+Chamas Negras, contenção localizada e chamas confinadas, sem garantia de imobilização); Lâmina do Horizonte Negro (Esgrima+Vento+Chamas Negras+Projeção Arcana, arco cortante lançado pela espada, ataque à distância). Conceitos, sem custo, dano, duração, alcance, efeito, protótipo ativo ou magia aprendida. Nenhum MP/PE ou ativação de artefato.",
-      "efeito_atual": "Três conceitos registrados, sem magia ou bônus.",
+      "progresso": "C829 noite96: Ashborn entrou em casa, revisou conhecimentos e elaborou conceitos combinando disciplinas. DT22, INT15+MetamagiaII2+Sustentação Adaptativa I2 (estabilidade de estruturas combinadas), sorteio real container Python secrets d20=18 total37 excepcional, +25XP por síntese inédita. Princípio de Integração Multiescolar I, conceitual: separar funções de cada elemento, circuito de integração e dissipação independente. Esboços: Passo das Cinzas (Grávito-Eólica+Chamas Negras, deslocamento breve por alívio gravitacional e vento, rastro breve de chamas, não teleporte); Cárcere do Eclipse (gravidade+runas+Chamas Negras, contenção localizada e chamas confinadas, sem garantia de imobilização); Lâmina do Horizonte Negro (Esgrima+Vento+Chamas Negras+Projeção Arcana, arco cortante lançado pela espada, ataque à distância). Conceitos, sem custo, dano, duração, alcance, efeito, protótipo ativo ou magia aprendida. Nenhum MP/PE ou ativação de artefato. C891 Afinidade Elemental validada.",
+      "efeito_atual": "Afinidade Elemental I: +1 em testes de aprendizado, pesquisa, projeto e integração dos oito elementos Chamas, Água, Terra, Vento, Gelo, Relâmpago, Luz e Gravidade. Não é bônus de acerto, dano, resistência, INT geral ou aprendizado automático; não duplica Integração Multiescolar.",
       "condicao_para_prosseguir": "Escolher projeto e desenvolver parâmetros e ensaios após recuperação."
     },
     {
@@ -1345,20 +1377,20 @@
       "condicao_para_prosseguir": "Concluída; técnica ativa preserva limites."
     },
     {
-      "id": "cadencia-dupla-ii",
-      "nome": "Cadência Dupla II",
+      "id": "cadencia-dupla-iii",
+      "nome": "Cadência Dupla III",
       "categoria": "concluida_validada_aprendida",
       "objetivo": "Permitir duas ações principais nas combinações compatíveis.",
-      "progresso": "Dia118: sequência Cadência com 40PE +20, reserva10PE até duas falhas, não consumida. Égide+ataque DT26 d20=6 total48; Restauração+ataque DT25 d20=20 total60 crítico; Convergência II+ataque DT28 d20=16 total58 excepcional. INT15+Combate Arcano III3+Mente Arcana2 e Sustentação Adaptativa2 apenas ensaios Égide/Convergência, +PE20. Duas séries de cada combinação em alvos inertes (2x(15+2)=34MP, 2x(4+2)=12MP, 2x(10+2)=24MP); Restauração aplicada a si sem ferimento, não criou HP. 4 Levitação12MP,2 Voo14MP,4 Lume4MP; total100MP. Theron observou parte, sem bônus numérico. +45XP pelas três novas combinações (15 cada), aquisição ainda depende de reprodução sem PE. Refeições domésticas, lote1ouro, noite118 adequada, MP máximo, PE10 primeira noite. Dia119 manhã: reprodução independente Cadência II DT27 d20=6+INT15+Combate ArcanoIII3+Mente Arcana2+Sustentação2=28 sucesso, DT28 d20=10+15+3+Mente2=30 sucesso, sem PE. Duas séries de cada combinação, 70MP, sustentações e transições reproduzidas, encerramento seguro; +60XP por validação independente das famílias de sustentação/preparação e restauração (30 cada), sem repetir XP de Cadência I. Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução. Combate Arcano IV promovido ao final dos testes e do dia, apoiado em histórico C812–816, C836 e C889 duas evoluções reproduzidas, bônus4 prospectivo, sem afetar testes anteriores.",
-      "efeito_atual": "Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução.",
-      "condicao_para_prosseguir": "Validar combinações de controle+ataque e duas ações não ofensivas antes de ampliar."
+      "progresso": "Dia118: sequência Cadência com 40PE +20, reserva10PE até duas falhas, não consumida. Égide+ataque DT26 d20=6 total48; Restauração+ataque DT25 d20=20 total60 crítico; Convergência II+ataque DT28 d20=16 total58 excepcional. INT15+Combate Arcano III3+Mente Arcana2 e Sustentação Adaptativa2 apenas ensaios Égide/Convergência, +PE20. Duas séries de cada combinação em alvos inertes (2x(15+2)=34MP, 2x(4+2)=12MP, 2x(10+2)=24MP); Restauração aplicada a si sem ferimento, não criou HP. 4 Levitação12MP,2 Voo14MP,4 Lume4MP; total100MP. Theron observou parte, sem bônus numérico. +45XP pelas três novas combinações (15 cada), aquisição ainda depende de reprodução sem PE. Refeições domésticas, lote1ouro, noite118 adequada, MP máximo, PE10 primeira noite. Dia119 manhã: reprodução independente Cadência II DT27 d20=6+INT15+Combate ArcanoIII3+Mente Arcana2+Sustentação2=28 sucesso, DT28 d20=10+15+3+Mente2=30 sucesso, sem PE. Duas séries de cada combinação, 70MP, sustentações e transições reproduzidas, encerramento seguro; +60XP por validação independente das famílias de sustentação/preparação e restauração (30 cada), sem repetir XP de Cadência I. Cadência Dupla II: passiva, duas ações principais por turno nas combinações validadas: dois ataques independentes (físicos/mágicos conforme I) ou um ataque e uma ativação de Égide Negra, Restauração ou Convergência II, em ordem compatível com condições/alcance. Cada ação mantém custos, testes, limites e condições; não concede movimento ou reação extra, não encadeia ações, não duplica usos 1/combate, não permite duas ações não ofensivas ou controle não validado. Uma ação principal ordinária mais uma adicional explícita por técnica; registrar exceção com fonte Cadência Dupla II. Substitui I e conserva suas combinações ofensivas. Generalização a outras ações compatíveis requer nova reprodução. Combate Arcano IV promovido ao final dos testes e do dia, apoiado em histórico C812–816, C836 e C889 duas evoluções reproduzidas, bônus4 prospectivo, sem afetar testes anteriores. C891 +155XP, reproduções independentes.",
+      "efeito_atual": "Cadência Dupla III: passiva, duas ações principais compatíveis por turno, incluindo dois ataques, ataque+preparação/cura/controle, duas não ofensivas. Cada ação mantém custo, teste, condições, alcance, concentração, duração, limites e usos próprios. Sem movimento ou reação extra, duplicação de efeitos incompatíveis/usos limitados, ou encadeamento de ações adicionais. Uma principal ordinária mais uma adicional pela técnica, registrar fonte. Substitui II.",
+      "condicao_para_prosseguir": "Meta concluída."
     },
     {
       "id": "instinto-da-lamina-c889",
       "nome": "Instinto da Lâmina",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Leitura de distribuição de peso e abertura da guarda, reconhecimento de sinais de postura em simulação.",
-      "progresso": "DT22 d20=15+DES10+EsgrimaIII3=28, +15XP primeira demonstração.",
+      "progresso": "DT22 d20=15+DES10+EsgrimaIII3=28, +15XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou.",
       "efeito_atual": "Sem passiva permanente, bônus de DEF/acerto, previsão automática ou leitura mental. Reproduzir contra diferentes estilos.",
       "condicao_para_prosseguir": "Reproduzir independentemente em condições variadas."
     },
@@ -1367,9 +1399,63 @@
       "nome": "Réquiem da Lâmina",
       "categoria": "conhecimento_pratico_experimental",
       "objetivo": "Desvio/aparo e retorno preciso de lâmina em simulação, sem conjuração.",
-      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração.",
+      "progresso": "DT22 d20=11+DES10+EsgrimaIII3=24, +20XP primeira demonstração. C891 treino com PE bem-sucedido, reprodução independente falhou.",
       "efeito_atual": "Não concede ataque extra nem reação permanente; validar contra estilos diversos e definir gatilho/custo de reação antes de aprender.",
       "condicao_para_prosseguir": "Reproduzir independentemente em condições variadas."
+    },
+    {
+      "id": "passo-das-cinzas-i",
+      "nome": "Passo das Cinzas I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Passo das Cinzas I",
+      "progresso": "C891 criação e reprodução independente.",
+      "efeito_atual": "Passo das Cinzas I: avanço de até6m em terreno livre integrado ao movimento da rodada e corte ofensivo com espada em alcance corpo a corpo, um alvo; 26 dano mágico de Chamas Negras (base21+5 INT16), teste INT+Combate Arcano, crítico mágico; base10MP, líquido7 antes dia132 e6 depois. Uma ação principal; sem teleporte, movimento extra, atravessar obstáculos, esquiva automática ou ignição.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
+    },
+    {
+      "id": "afinidade-elemental-i",
+      "nome": "Afinidade Elemental I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Afinidade Elemental I",
+      "progresso": "C891 criação e reprodução independente.",
+      "efeito_atual": "Afinidade Elemental I: +1 em testes de aprendizado, pesquisa, projeto e integração dos oito elementos Chamas, Água, Terra, Vento, Gelo, Relâmpago, Luz e Gravidade. Não é bônus de acerto, dano, resistência, INT geral ou aprendizado automático; não duplica Integração Multiescolar.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
+    },
+    {
+      "id": "lamina-da-tempestade-i",
+      "nome": "Lâmina da Tempestade I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Lâmina da Tempestade I",
+      "progresso": "C891 criação e reprodução independente.",
+      "efeito_atual": "Lâmina da Tempestade I: descarga elétrica através da espada, um alvo corpo a corpo; 27 dano elétrico (base22+5 INT16), teste INT+Relâmpago, crítico mágico, base11MP líquido7. Sem dano básico adicional, cadeia ou paralisia automática.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
+    },
+    {
+      "id": "veredito-celeste-i",
+      "nome": "Veredito Celeste I",
+      "categoria": "concluida_validada_aprendida",
+      "objetivo": "Veredito Celeste I",
+      "progresso": "C891 criação e reprodução independente.",
+      "efeito_atual": "Veredito Celeste I: descarga elétrica concentrada contra um alvo visível a até15m; 30 dano elétrico (base25+5 INT16), teste INT+Relâmpago, crítico mágico, base13MP líquido9. Sem cadeia, atordoamento ou dano contínuo automático.",
+      "condicao_para_prosseguir": "Concluída no escopo validado."
+    },
+    {
+      "id": "edito-gravitacional-c891",
+      "nome": "Édito Gravitacional",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "Pressão gravitacional localizada em pesos inertes, dissipação controlada.",
+      "progresso": "48/25,26/26 +70XP",
+      "efeito_atual": "Sem alvo móvel/vivo, imobilização ou magia permanente.",
+      "condicao_para_prosseguir": "Validação restante."
+    },
+    {
+      "id": "presas-do-inverno-c891",
+      "nome": "Presas do Inverno",
+      "categoria": "conhecimento_pratico_experimental",
+      "objetivo": "Formação e suspensão de três estacas.",
+      "progresso": "Natural1→16,60/27 +35XP",
+      "efeito_atual": "Reprodução/disparo pendentes, sem magia permanente.",
+      "condicao_para_prosseguir": "Validação restante."
     }
   ],
   "inventario_guardado": [
@@ -2423,13 +2509,30 @@
       "equipado": false,
       "local": "Casa das Violetas",
       "compartimento": "Arquivos do escritório"
+    },
+    {
+      "id": "placa-estudo-mina-c891",
+      "nome": "Placa mineralizada para estudo",
+      "categoria": "material",
+      "descricao": "1 unidade(s), extração física C891.",
+      "restricoes": [
+        "Sem propriedade arcana, pureza ou preço futuro comprovado."
+      ],
+      "raridade": "comum",
+      "propriedades": [
+        "Coleta física observada C891."
+      ],
+      "quantidade": 1,
+      "equipado": false,
+      "local": "Casa das Violetas",
+      "compartimento": "Estante do escritório"
     }
   ],
   "inventario_custodia": [],
   "local": "Luméria — Casa das Violetas",
   "agua": {
-    "total": 0.6,
-    "tratada": 0.6,
+    "total": 2.5,
+    "tratada": 2.5,
     "bruta": 0
   },
   "missoes": [
@@ -2540,6 +2643,30 @@
         "Entregar parecer e receber pagamento"
       ],
       "concluidas": 3
+    },
+    {
+      "nome": "O Predador da Ravina",
+      "ouro": 24,
+      "prazo": 123,
+      "status": "Concluída, validada e quitada — 24 ouro",
+      "etapas": [
+        "Confirmar oferta",
+        "Investigar e neutralizar ameaça",
+        "Entregar prova e parecer"
+      ],
+      "concluidas": 3
+    },
+    {
+      "nome": "Os Túneis da Mina Esquecida",
+      "ouro": 42,
+      "prazo": 130,
+      "status": "Concluída, validada e quitada — 42 ouro",
+      "etapas": [
+        "Confirmar oferta",
+        "Investigar e neutralizar ameaça",
+        "Entregar prova e parecer"
+      ],
+      "concluidas": 3
     }
   ],
   "objetivos": [
@@ -2617,7 +2744,7 @@
     },
     {
       "nome": "Time skip — 60 dias de aprimoramento",
-      "texto": "C889: quatro noites116–119 concluídas; nível14, Convergência II e Cadência II validadas, Instinto/Réquiem experimentais. C890: dois pontos aplicados INT16 RES12. 56 dias restantes; retomar dia120, não partir automaticamente."
+      "texto": "C891 26/60 dias, manhã142, nível15, 2 pontos livres; Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito/Presas/Instinto/Réquiem/Ruptura pendentes. 34 dias restantes, não partir."
     }
   ],
   "relacoes": [
@@ -2665,7 +2792,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia120 manhã: Casa das Violetas, nível14, atributos distribuídos INT16 RES12; continuar 56 dias restantes de time skip em Luméria e arredores.",
+      "texto": "Dia142 manhã: Casa das Violetas, após 22 dias de treino e 2 missões, nível15, 34 dias restantes.",
       "atual": true
     },
     {
@@ -2786,7 +2913,8 @@
     "C880: CI01 remete a RI04 folha12, antiga circunscrição Nhalor; não prova relação direta com Primeiro Limiar.",
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida.",
-    "C889: Convergência II e Cadência II validadas permanentemente; Instinto/Réquiem experimentais, Combate Arcano IV. Sem descoberta vincular."
+    "C889: Convergência II e Cadência II validadas permanentemente; Instinto/Réquiem experimentais, Combate Arcano IV. Sem descoberta vincular.",
+    "C891: Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito e Presas experimentais. Mina: setor instável isolado, placa guardada."
   ],
-  "retomada": "Dia120 manhã: Nv14, pontos distribuídos INT16 RES12, HP145 MP107 PE55 XP15/1300 ouro117 DEF24 RD8, 0 livres; potência elegível +5 sobre base. 56 dias restantes do time skip, nenhuma partida."
+  "retomada": "Dia142 manhã: 26/60 dias, nível15 XP10/1400 total9260, 2 pontos livres. HP150 MP112 PE55 ouro183 DEF24 RD8; 10rações, 2,5L água, 0forragem. Restam34 dias; não partir."
 }
