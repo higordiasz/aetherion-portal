@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V671",
-  "cena": 879,
-  "proxima": 880,
+  "checkpoint": "V672",
+  "cena": 880,
+  "proxima": 881,
   "dia": 114,
-  "periodo": "Manha",
+  "periodo": "Fim da manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -16,10 +16,10 @@
       "hp_max": 135,
       "mp": 100,
       "mp_max": 100,
-      "pe": 50,
+      "pe": 40,
       "pe_max": 50,
-      "xp_nivel": 845,
-      "xp_total": 7595,
+      "xp_nivel": 920,
+      "xp_total": 7670,
       "ouro": 135,
       "xp_proximo_nivel": 1200
     },
@@ -112,7 +112,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 2,
+      "noites": 0,
       "necessarias": 2
     },
     "criticos": {
@@ -993,6 +993,22 @@
         "duas_maos": false,
         "bonus_def": 1
       }
+    },
+    {
+      "id": "notas-consulta-ci01-c17-c880",
+      "nome": "Anotações da Consulta CI-01 e C-17",
+      "categoria": "documento",
+      "descricao": "Anotações pessoais seletivas sobre recebimento histórico RV117, remissão RI04 folha12 e princípios técnicos de continuidade verificável.",
+      "restricoes": [
+        "Sem original, cópia integral, nome individual protegido, localização atual, prova de identidade ou método seguro validado."
+      ],
+      "propriedades": [
+        "Recebimento histórico do anexo RV117 na CI01 e conferência posterior sob custódia restrita.",
+        "RI04 folha12; antiga circunscrição de Nhalor, sem localização moderna.",
+        "Três verificações: assinatura antes, continuidade durante, identidade/estabilidade depois. Interromper diante de divergência; separar alimentação e leitura; estabilidade não prova identidade."
+      ],
+      "quantidade": 1,
+      "equipado": false
     }
   ],
   "cavalos": 2,
@@ -2427,11 +2443,11 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C879: índices históricos CI01 autorizados, partes técnicas RCA117/C17 de integridade, isolamento e verificação posterior parcialmente liberadas. Identidade individual protegida. Consultar sob supervisão, sem taxa, sem retirar originais; conteúdo ainda não lido."
+      "texto": "C880: recebimento histórico RV117 confirmado, conferência posterior ainda em custódia restrita; remissão RI04 folha12, antiga circunscrição Nhalor. Verificar disponibilidade RI04; conteúdo nominal, localização moderna e estado atual desconhecidos."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
-      "texto": "C806 Projeto I conceitual de Identificação e Estabilização Vincular, oito documentos100%; balanço energético, comparação de três parâmetros e hipótese de dupla ancoragem. Análise passiva dos componentes, fonte, projeto detalhado, bancada e validação com referências inertes pendentes. Nenhum ensaio."
+      "texto": "C806 Projeto I conceitual de Identificação e Estabilização Vincular, oito documentos100%; balanço energético, comparação de três parâmetros e hipótese de dupla ancoragem. Análise passiva dos componentes, fonte, projeto detalhado, bancada e validação com referências inertes pendentes. Nenhum ensaio. C880: C17 corrobora três verificações (assinatura, continuidade, identidade/estabilidade), separação alimentação/leitura e interrupção diante de divergência; sem teste funcional."
     },
     {
       "nome": "Cartografia comercial",
@@ -2596,7 +2612,7 @@
   "descobertas": [
     "RCA-117 recebido documentalmente na CR-04; registro RV-117 recuperado.",
     "Suporte descrito como lâmina de composição etérica, consciência sapiente, continuidade preservada. Identidade indeterminada.",
-    "Anexo nominal remetido à CI-01; recebimento e localização não confirmados.",
+    "C880: recebimento histórico do anexo RV117 pela CI01 confirmado; conferência posterior em custódia restrita. Localização moderna, conteúdo e estado atual desconhecidos.",
     "Matriz de identificação e circuito de alimentação documentados passivamente; nenhuma ativação.",
     "Porta dupla e grade abertas mecanicamente; arquivo reforçado aberto mecanicamente C749.",
     "Arquivo reforçado: Controle de Remessas e Retornos e fragmentos de protocolos de custódia encontrados; interpretação pendente, documentos recolhidos C750.",
@@ -2646,7 +2662,9 @@
     "C869: duas mortes confirmadas, duas presas de prova. Provável abrigo ~200m da clareira; nenhum rastro recente de terceira criatura semelhante no trecho. Fungos emitindo luz azul na entrada, aparentemente natural, composição desconhecida; interior não explorado.",
     "C870: covil termina em cavidade natural com duas áreas de repouso, sem outra ameaça observada; fungo não recolhido. Responsável avisado, provas preservadas, campo concluído.",
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
-    "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
+    "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação.",
+    "C880: CI01 remete a RI04 folha12, antiga circunscrição Nhalor; não prova relação direta com Primeiro Limiar.",
+    "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional."
   ],
-  "retomada": "Dia114 manhã: despachos apresentados. CI01 autorizada para índices históricos; RCA117/C17 parcialmente autorizados para integridade, isolamento e verificação posterior; identidade protegida, conteúdo ainda não lido. Esboço preliminar a Copa Serena e planejamento 12–15dias de provisões, sem compra ou viagem. Aguardar próxima consulta. Ouro135 HP122 MP100 PE50 XP845/1200."
+  "retomada": "Dia114 fim da manhã: consulta CI01 e C17 concluída, +75XP, -10PE, anotações em posse. Recebimento histórico RV117 confirmado; RI04 folha12 associa CI01 à antiga circunscrição de Nhalor. C17 três verificações e isolamento; identidade e localização atual não confirmadas. Verificar RI04 e preparativos. Ouro135 HP122 MP100 PE40 XP920/1200."
 }
