@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V679",
-  "cena": 887,
-  "proxima": 888,
+  "checkpoint": "V680",
+  "cena": 888,
+  "proxima": 889,
   "dia": 116,
-  "periodo": "Manha",
+  "periodo": "Fim da manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -20,7 +20,7 @@
       "pe_max": 50,
       "xp_nivel": 970,
       "xp_total": 7720,
-      "ouro": 123,
+      "ouro": 115,
       "xp_proximo_nivel": 1200
     },
     "atributos": {
@@ -1060,6 +1060,22 @@
         "duas_maos": false,
         "bonus_def": 2
       }
+    },
+    {
+      "id": "mochila-explorador-praca",
+      "nome": "Mochila do Explorador",
+      "categoria": "recipiente",
+      "descricao": "Alças reforçadas, bolsos externos e correias para equipamentos de acampamento.",
+      "restricoes": [
+        "Sem bônus mecânico, aumento da capacidade de carga por peso ou impermeabilidade total. Capacidade volumétrica aproximada50L."
+      ],
+      "propriedades": [
+        "Capacidade volumétrica aproximada 50 litros.",
+        "Oferta C887: 8ouro."
+      ],
+      "quantidade": 1,
+      "equipado": false,
+      "raridade": "comum"
     }
   ],
   "cavalos": 2,
@@ -2383,7 +2399,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Praça dos Artesãos",
+  "local": "Luméria — Casa das Violetas",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2606,7 +2622,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia116 manhã: Praça dos Artesãos. Conjunto couro equipado DEF24, três mochilas cotadas (3,6,8ouro), nenhuma comprada. Preparativos Nhalor pendentes.",
+      "texto": "Dia116 fim da manhã: Casa das Violetas, Mochila do Explorador adquirida por8ouro e em uso; conjunto couro DEF24, ouro115. Preparativos Nhalor pendentes.",
       "atual": true
     },
     {
@@ -2728,5 +2744,5 @@
     "C880: C17 confirma critérios documentais de assinatura antes, continuidade durante, identidade/estabilidade depois, isolamento de alimentação/leitura; sem validação operacional.",
     "C881: RI04 folha12 descreve via de serviço CI01 a montante, passagem rochosa e marco três sulcos; localização atual desconhecida."
   ],
-  "retomada": "Dia116 manhã: três mochilas cotadas, simples20L/3ouro, couro35L/6ouro, explorador50L/8ouro, nenhuma adquirida. Ouro123, HP135 MP100 PE40 XP970/1200 DEF24 RD7."
+  "retomada": "Dia116 fim da manhã: Mochila do Explorador50L comprada por8ouro e em uso, bolsa pequena mantida. Retorno para casa, Serenya e Lyra no Santuário. Ouro115 HP135 MP100 PE40 XP970/1200 DEF24 RD7."
 }
