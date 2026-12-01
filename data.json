@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V667",
-  "cena": 875,
-  "proxima": 876,
+  "checkpoint": "V668",
+  "cena": 876,
+  "proxima": 877,
   "dia": 114,
   "periodo": "Manha",
   "personagem": {
@@ -2316,7 +2316,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Praça dos Artesãos",
+  "local": "Luméria — Quadro Público de Serviços (Santuário)",
   "agua": {
     "total": 0.6,
     "tratada": 0.6,
@@ -2648,5 +2648,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: venda integral de26 unidades/porções concluída por45ouro, saldo135. HP122 MP100 PE50 XP845/1200 DEF15 RD7. Contratos quitados, cavalo Santuário, consulta guarda opcional Dia116. Aguardar escolha."
+  "retomada": "Dia114 manhã: no Quadro Público, três anúncios preliminares: Runas do Aqueduto 8ouro, Predador da Ravina 24ouro, Túneis da Mina Esquecida 42ouro. Nenhuma contratação. Aguardar escolha. Ouro135 HP122 MP100 PE50 XP845/1200."
 }
