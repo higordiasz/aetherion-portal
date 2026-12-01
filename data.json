@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V666",
-  "cena": 874,
-  "proxima": 875,
+  "checkpoint": "V667",
+  "cena": 875,
+  "proxima": 876,
   "dia": 114,
   "periodo": "Manha",
   "personagem": {
@@ -20,7 +20,7 @@
       "pe_max": 50,
       "xp_nivel": 845,
       "xp_total": 7595,
-      "ouro": 90,
+      "ouro": 135,
       "xp_proximo_nivel": 1200
     },
     "atributos": {
@@ -139,6 +139,14 @@
         }
       ]
     },
+    "defesa": {
+      "base": 5,
+      "destreza": 5,
+      "marcos": 2,
+      "natural": 12,
+      "equipamentos": 3,
+      "total": 15
+    },
     "equipamentos": {
       "slots": {
         "cabeca": "Cabeça",
@@ -174,14 +182,6 @@
         "lendario",
         "mitico"
       ]
-    },
-    "defesa": {
-      "base": 5,
-      "destreza": 5,
-      "marcos": 2,
-      "natural": 12,
-      "equipamentos": 3,
-      "total": 15
     }
   },
   "magias": [
@@ -719,19 +719,19 @@
       ],
       "quantidade": 1,
       "equipado": true,
-      "critico": {
-        "tipo": "fisico_corpo_a_corpo",
-        "margem_base": 20,
-        "multiplicador_base": 2,
-        "margem": 20,
-        "multiplicador": 2
-      },
       "equipamento": {
         "slots_permitidos": [
           "mao_principal",
           "mao_secundaria"
         ],
         "duas_maos": false
+      },
+      "critico": {
+        "tipo": "fisico_corpo_a_corpo",
+        "margem_base": 20,
+        "multiplicador_base": 2,
+        "margem": 20,
+        "multiplicador": 2
       }
     },
     {
@@ -904,118 +904,6 @@
         "Pedido de apuração de recompensas adicionais e eventual liberação dos bens registrado."
       ],
       "quantidade": 1,
-      "equipado": false
-    },
-    {
-      "id": "fragmento-couraca-fera-pedreiras",
-      "nome": "Fragmento de couraça da fera das pedreiras",
-      "categoria": "material",
-      "descricao": "Fragmentos naturais em bom estado recolhidos na toca; material rígido, sem propriedade mágica confirmada.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C859: 3. Peso unitário aproximado 0.25kg."
-      ],
-      "quantidade": 3,
-      "equipado": false
-    },
-    {
-      "id": "placa-couraca-fera-pedreiras",
-      "nome": "Placa de couraça da fera das pedreiras",
-      "categoria": "material",
-      "descricao": "Placas naturais preservadas extraídas cuidadosamente, rígidas, potencial uso em armaduras, sem RD ou encantamento conferido.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C859: 3. Peso unitário aproximado 1.6kg."
-      ],
-      "quantidade": 3,
-      "equipado": false
-    },
-    {
-      "id": "espinho-fera-pedreiras",
-      "nome": "Espinho dorsal da fera das pedreiras",
-      "categoria": "material",
-      "descricao": "Espinhos dorsais rígidos preservados, potencial manufatura, propriedades arcanas não avaliadas.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C859: 3. Peso unitário aproximado 0.55kg."
-      ],
-      "quantidade": 3,
-      "equipado": false
-    },
-    {
-      "id": "garra-fera-pedreiras",
-      "nome": "Garra da fera das pedreiras",
-      "categoria": "material",
-      "descricao": "Garras curvas aproveitáveis, extraídas da carcaça.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C859: 4. Peso unitário aproximado 0.18kg."
-      ],
-      "quantidade": 4,
-      "equipado": false
-    },
-    {
-      "id": "presa-fera-pedreiras",
-      "nome": "Presa da fera das pedreiras",
-      "categoria": "material",
-      "descricao": "Presas robustas preservadas, potencial manufatura.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou valor de venda garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C859: 2. Peso unitário aproximado 0.22kg."
-      ],
-      "quantidade": 2,
-      "equipado": false
-    },
-    {
-      "id": "pelagem-lupinos-bosque",
-      "nome": "Porção de pelagem cinzenta lupina",
-      "categoria": "material",
-      "descricao": "Porções aproveitáveis de pelagem espessa, uma de cada criatura abatida.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou preço garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C869: 2. Peso unitário aproximado 1.6kg."
-      ],
-      "quantidade": 2,
-      "equipado": false
-    },
-    {
-      "id": "garra-lupinos-bosque",
-      "nome": "Garra lupina do Bosque Cinzento",
-      "categoria": "material",
-      "descricao": "Garras rígidas recolhidas das duas carcaças.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou preço garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C869: 6. Peso unitário aproximado 0.08kg."
-      ],
-      "quantidade": 6,
-      "equipado": false
-    },
-    {
-      "id": "presa-lupinos-bosque",
-      "nome": "Presa lupina do Bosque Cinzento",
-      "categoria": "material",
-      "descricao": "Presas resistentes selecionadas para possível comércio artesanal.",
-      "restricoes": [
-        "Material bruto; limpeza, conservação e avaliação artesanal pendentes. Nenhum efeito arcano ou preço garantido."
-      ],
-      "propriedades": [
-        "Quantidade recolhida C869: 3. Peso unitário aproximado 0.1kg."
-      ],
-      "quantidade": 3,
       "equipado": false
     },
     {
@@ -2760,5 +2648,5 @@
     "C871: três relatórios aprovados, 79ouro recebidos, provas físicas entregues, comprovante guarda mantido para consulta opcional.",
     "C872: guarda confirma quatro detidos sob custódia, bens retidos e comparação preliminar sem recompensa ativa identificada. Nova consulta sugerida Dia116, sem promessa de liberação."
   ],
-  "retomada": "Dia114 manhã: contraproposta50ouro recusada, Comércio19/20; fabricante mantém45ouro por26 unidades/porções. Nenhuma venda, saldo90. HP122 MP100 PE50 XP845/1200. DEF atual15 (natural12 + equipamentos3), RD7; DEF22 pertence ao registro histórico da C874. Cavalo Santuário; consulta guarda opcional Dia116. Aguardar escolha."
+  "retomada": "Dia114 manhã: venda integral de26 unidades/porções concluída por45ouro, saldo135. HP122 MP100 PE50 XP845/1200 DEF15 RD7. Contratos quitados, cavalo Santuário, consulta guarda opcional Dia116. Aguardar escolha."
 }
