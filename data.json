@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V694",
-  "cena": 902,
-  "proxima": 903,
+  "checkpoint": "V695",
+  "cena": 903,
+  "proxima": 904,
   "dia": 180,
-  "periodo": "Meio tarde",
+  "periodo": "Fim tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -16,10 +16,10 @@
       "hp_max": 170,
       "mp": 109,
       "mp_max": 119,
-      "pe": 80,
+      "pe": 60,
       "pe_max": 80,
-      "xp_nivel": 1125,
-      "xp_total": 11775,
+      "xp_nivel": 1260,
+      "xp_total": 11910,
       "ouro": 18,
       "xp_proximo_nivel": 1500
     },
@@ -142,7 +142,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 2,
+      "noites": 0,
       "necessarias": 2
     },
     "criticos": {
@@ -1224,7 +1224,23 @@
         "Sem bônus mecânico ou propriedade arcana não demonstrada."
       ],
       "propriedades": [
-        "Cópias de trabalho de documentos próprios e sínteses seletivas permitidas; material de escrita, folhas livres, tinta e proteção simples contra umidade."
+        "Cópias de trabalho de documentos próprios e sínteses seletivas permitidas; material de escrita, folhas livres, tinta e proteção simples contra umidade.",
+        "C903: transcrição seletiva anexo RV117 encontrado N-03; designação conhecida Vaelith, nome de origem declarado Aeltharya, função anterior guardiã de um Limiar, lâmina etérica, assinatura não homologada para uso ritual. Ficha técnica três pulsações e duas camadas; identidade fortemente sustentada mas Nome Verdadeiro ritual não confirmado. Originais N-03."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "mapa-campo-nhalor-ashborn",
+      "nome": "Mapa de Campo de Nhalor",
+      "categoria": "mapa",
+      "descricao": "Mapa pessoal de campo detalhado, elaborado por Ashborn C903, atualizado para incluir rota Vila da Copa Serena→CI-01 e interior efetivamente reconhecido. Referência canônica mapas/mapa-campo-nhalor.json.",
+      "restricoes": [
+        "Sem escala, coordenadas ou distâncias medidas; não prova segurança futura, continuidade até Primeiro Limiar ou locais não visitados."
+      ],
+      "propriedades": [
+        "Marcos, via percorrida, sentido relativo, tempos aproximados, obstáculos observados, ponto de amarração e planta topológica dos setores percorridos.",
+        "Previsto para atualização cumulativa até Primeiro Limiar caso encontrado."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2742,7 +2758,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "CI-01 — sala de recepção, porta nominal",
+  "local": "CI-01 — custódia nominal, N-03",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -2941,11 +2957,11 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "Dossiê de campo preparado C894; nome desconhecido, pedido nominal RV117 ainda em análise. CI01 e Primeiro Limiar são linhas de busca independentes. Nenhuma intervenção."
+      "texto": "C903 forte evidência nominal: anexo RV117 identifica Vaelith, nome de origem Aeltharya, guardiã de Limiar, lâmina etérica e assinatura semelhante C767. Nome Verdadeiro ritual ainda não confirmado; investigar Primeiro Limiar e cotejo independente, sem intervenção."
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C902 índice interno confirma destinação histórica anexo individual RV117 para setor nominal compartimento N-03; porta de bronze fechada, painel a estudar, envelope e nome ainda não encontrados."
+      "texto": "C903 N-03 encontrado, anexo RV117 preservado em parte, nome de origem declarado Aeltharya e designação Vaelith. Originais N03; cotejo independente e eventual recolhimento pendentes."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3136,7 +3152,7 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C902 vestíbulo/corredor/recepção explorados; índice RV117→N-03, porta nominal fechada; Lume ativo, cavalo exterior.",
+      "texto": "C903 porta nominal aberta, N03 localizado, RV117 anexo encontrado; mapa de campo pessoal concluído.",
       "atual": true
     }
   ],
@@ -3209,7 +3225,8 @@
     "C898: rota física da CI01 e inscrição externa confirmadas; sem ingresso ou nome.",
     "C899: alternativa de acesso mecânico de manutenção identificada, sem acionamento. Porta fechada, segurança interna desconhecida.",
     "C901: mecanismo manual funcional após desobstrução, entrada CI01 aberta, interior não explorado.",
-    "C902: índice interno CI01 registra recebimento e encaminhamento RV117 ao compartimento N-03 do setor nominal; presença atual e identidade desconhecidas."
+    "C902: índice interno CI01 registra recebimento e encaminhamento RV117 ao compartimento N-03 do setor nominal; presença atual e identidade desconhecidas.",
+    "C903: mapa de campo Nhalor; custódia nominal aberta, RV117 anexo encontrado N03. Nome de origem declarado Aeltharya, designação Vaelith, guardiã de Limiar; assinatura semelhante C767, não homologada para uso ritual."
   ],
-  "retomada": "Dia180 meio da tarde, sala de recepção CI01, diante da porta fechada da custódia nominal. Lume Longa Duração I ativo, cerca145min restantes; cavalo amarrado exterior fora de vista direta. Índice interno confirma destinação histórica do RV117 ao N03, envelope individual restrito; presença atual e identidade desconhecidas. Decidir examinar painel/consultar instruções adicionais ou outra ação; não operar automaticamente."
+  "retomada": "Dia180 fim da tarde, sala nominal CI01 junto ao N-03, porta bronze e entrada externa abertas, cavalo amarrado exterior fora de vista. Lume ativo cerca60min restantes. Anexo RV117 encontrado, nome de origem Aeltharya e designação Vaelith registrados, guardiã de um Limiar, assinatura semelhante C767, sem homologação ritual. Identificação fortemente sustentada, Nome Verdadeiro não confirmado; decidir estudar ficha, recolher originais ou explorar demais nichos, não operar vínculo."
 }
