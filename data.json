@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V698",
-  "cena": 906,
-  "proxima": 907,
+  "checkpoint": "V699",
+  "cena": 907,
+  "proxima": 908,
   "dia": 181,
-  "periodo": "Meio dia",
+  "periodo": "Inicio tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 119,
       "pe": 60,
       "pe_max": 80,
-      "xp_nivel": 1365,
-      "xp_total": 12015,
+      "xp_nivel": 1435,
+      "xp_total": 12085,
       "ouro": 16,
       "xp_proximo_nivel": 1500
     },
@@ -2836,7 +2836,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Nhalor — Confluência das Duas Colunas",
+  "local": "Templo do Primeiro Limiar — exterior",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3035,7 +3035,7 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "C903 forte evidência nominal: anexo RV117 identifica Vaelith, nome de origem Aeltharya, guardiã de Limiar, lâmina etérica e assinatura semelhante C767. Nome Verdadeiro ritual ainda não confirmado; investigar Primeiro Limiar e cotejo independente, sem intervenção."
+      "texto": "C903 nome de origem Aeltharya registrado no RV117; C907 Primeiro Limiar localizado externamente. Nome Verdadeiro ritual ainda não confirmado."
     },
     {
       "nome": "Investigar a CI-01",
@@ -3055,7 +3055,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C906 confluência de riacho secundário e duas colunas encontradas, compatíveis com referências históricas; investigar alinhamento e marcos. Templo e Livro de Investiduras não localizados."
+      "texto": "C907 fachada identificada por inscrição; caminho mapeado desde as duas colunas. Investigar acesso, interior e livro de investiduras."
     },
     {
       "nome": "Lar em Luméria",
@@ -3236,6 +3236,11 @@
     {
       "nome": "Confluência das Duas Colunas",
       "texto": "C906 após cruzar Ponte Velha, margem oposta a montante; dois marcos observados, alinhamento não percorrido.",
+      "atual": false
+    },
+    {
+      "nome": "Templo do Primeiro Limiar",
+      "texto": "C907 exterior identificado após cerca40min desde confluência; porta fechada, interior desconhecido.",
       "atual": true
     }
   ],
@@ -3312,7 +3317,8 @@
     "C903: mapa de campo Nhalor; custódia nominal aberta, RV117 anexo encontrado N03. Nome de origem declarado Aeltharya, designação Vaelith, guardiã de Limiar; assinatura semelhante C767, não homologada para uso ritual.",
     "C904: original RV117 em custódia física Ashborn; armário T02 com dois volumes técnicos, prisma de aferição e três placas virgens; ainda não recolhidos nem validados.",
     "C905: tratado, caderno, prisma e três placas virgens recolhidos; nenhuma nova passagem confirmada, retirada pendente.",
-    "C906: confluência e duas colunas observadas e mapeadas; correspondência histórica provável, templo não confirmado."
+    "C906: confluência e duas colunas observadas e mapeadas; correspondência histórica provável, templo não confirmado.",
+    "C907: Templo do Primeiro Limiar identificado externamente por inscrição; rota mapeada, porta fechada."
   ],
-  "retomada": "Dia181 meio-dia, Nhalor, margem junto confluência das duas colunas, cavalo pelas rédeas. Uma coluna erguida e outra tombada parcialmente enterrada, alinhamento de pedras sob vegetação para interior da mata; sem exame próximo, passagem ou Templo confirmados. Mapa pessoal atualizado com rota observada. Decidir exame das colunas, alinhamento, segurança e prosseguimento. Nome Verdadeiro e Livro de Investiduras não confirmados; não ativar artefatos."
+  "retomada": "Dia181 início da tarde, exterior do Templo do Primeiro Limiar, identificado pela inscrição na fachada; porta de pedra fechada e inscrições no batente ainda não estudadas. Ashborn e Vaelith a poucos passos da entrada, cavalo pelas rédeas. Percurso mapeado desde confluência; decidir inspeção, segurança da montaria e acesso. Não presumir interior, mecanismo, livro, nome verdadeiro ou ausência de perigo."
 }
