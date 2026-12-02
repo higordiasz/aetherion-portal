@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V701",
-  "cena": 909,
-  "proxima": 910,
+  "checkpoint": "V702",
+  "cena": 910,
+  "proxima": 911,
   "dia": 181,
-  "periodo": "Inicio tarde",
+  "periodo": "Meio tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,23 +14,23 @@
     "recursos": {
       "hp": 175,
       "hp_max": 175,
-      "mp": 124,
-      "mp_max": 124,
-      "pe": 60,
+      "mp": 120,
+      "mp_max": 128,
+      "pe": 35,
       "pe_max": 80,
-      "xp_nivel": 10,
-      "xp_total": 12160,
+      "xp_nivel": 145,
+      "xp_total": 12295,
       "ouro": 16,
       "xp_proximo_nivel": 1600
     },
     "atributos": {
       "for": 6,
       "des": 10,
-      "int": 17,
+      "int": 19,
       "res": 15,
       "def": 24,
       "rd": 11,
-      "pontos_livres": 2
+      "pontos_livres": 0
     },
     "condicoes": [
       {
@@ -142,7 +142,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 1,
+      "noites": 0,
       "necessarias": 2
     },
     "criticos": {
@@ -219,7 +219,7 @@
       "id": "projetil-arcano",
       "nome": "Projétil Arcano",
       "mp": 1,
-      "efeito": "16 de dano mágico (base10, +6 INT17)",
+      "efeito": "18 de dano mágico (base10, +8 INT19)",
       "custo_variavel": false,
       "aperfeicoamentos": [
         {
@@ -244,7 +244,7 @@
       "id": "chama-errante",
       "nome": "Chama Errante",
       "mp": 3,
-      "efeito": "21 de dano de fogo (base15, +6 INT17)",
+      "efeito": "23 de dano de fogo (base15, +8 INT19)",
       "custo_variavel": false,
       "aperfeicoamentos": [
         {
@@ -265,14 +265,14 @@
       "id": "restauracao",
       "nome": "Restauração",
       "mp": 3,
-      "efeito": "Cura 19 HP (base13, +6 INT17) ou retarda temporariamente corrupção, não a cura",
+      "efeito": "Cura 21 HP (base13, +8 INT19) ou retarda temporariamente corrupção, não a cura",
       "custo_variavel": false
     },
     {
       "id": "corte-runico",
       "nome": "Corte Rúnico",
       "mp": 1,
-      "efeito": "22 de dano mágico com espada (base16, +6 INT17)",
+      "efeito": "24 de dano mágico com espada (base16, +8 INT19)",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -286,7 +286,7 @@
       "id": "corte-da-chama-vazia",
       "nome": "Corte da Chama Vazia",
       "mp": 8,
-      "efeito": "29 de dano híbrido fogo/Vazio (base23, +6 INT17)",
+      "efeito": "31 de dano híbrido fogo/Vazio (base23, +8 INT19)",
       "limite": "1x por combate",
       "custo_variavel": false,
       "critico": {
@@ -328,7 +328,7 @@
       "id": "lanca-de-chama-negra-i",
       "nome": "Lança de Chama Negra I",
       "mp": 5,
-      "efeito": "25 de dano mágico de Chama Negra (base19 +6 INT17) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
+      "efeito": "27 de dano mágico de Chama Negra (base19 +8 INT19) em um alvo visível mediante teste de acerto; sem área de efeito, dano contínuo ou ignição automática.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -366,7 +366,7 @@
       "id": "passo-das-cinzas-i",
       "nome": "Passo das Cinzas I",
       "mp": 6,
-      "efeito": "Passo das Cinzas I: avanço de até6m em terreno livre integrado ao movimento da rodada e corte ofensivo com espada em alcance corpo a corpo, um alvo; 27 dano mágico de Chamas Negras (base21+6 INT17), teste INT+Combate Arcano, crítico mágico; base10MP, líquido7 antes dia132 e6 depois. Uma ação principal; sem teleporte, movimento extra, atravessar obstáculos, esquiva automática ou ignição.",
+      "efeito": "Passo das Cinzas I: avanço de até6m em terreno livre integrado ao movimento da rodada e corte ofensivo com espada em alcance corpo a corpo, um alvo; 29 dano mágico de Chamas Negras (base21+8 INT19), teste INT+Combate Arcano, crítico mágico; base10MP, líquido7 antes dia132 e6 depois. Uma ação principal; sem teleporte, movimento extra, atravessar obstáculos, esquiva automática ou ignição.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -380,7 +380,7 @@
       "id": "lamina-da-tempestade-i",
       "nome": "Lâmina da Tempestade I",
       "mp": 7,
-      "efeito": "Lâmina da Tempestade I: descarga elétrica através da espada, um alvo corpo a corpo; 28 dano elétrico (base22+6 INT17), teste INT+Relâmpago, crítico mágico, base11MP líquido7. Sem dano básico adicional, cadeia ou paralisia automática.",
+      "efeito": "Lâmina da Tempestade I: descarga elétrica através da espada, um alvo corpo a corpo; 30 dano elétrico (base22+8 INT19), teste INT+Relâmpago, crítico mágico, base11MP líquido7. Sem dano básico adicional, cadeia ou paralisia automática.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -394,7 +394,7 @@
       "id": "veredito-celeste-i",
       "nome": "Veredito Celeste I",
       "mp": 9,
-      "efeito": "Veredito Celeste I: descarga elétrica concentrada contra um alvo visível a até15m; 31 dano elétrico (base25+6 INT17), teste INT+Relâmpago, crítico mágico, base13MP líquido9. Sem cadeia, atordoamento ou dano contínuo automático.",
+      "efeito": "Veredito Celeste I: descarga elétrica concentrada contra um alvo visível a até15m; 33 dano elétrico (base25+8 INT19), teste INT+Relâmpago, crítico mágico, base13MP líquido9. Sem cadeia, atordoamento ou dano contínuo automático.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -415,7 +415,7 @@
       "id": "presas-do-inverno-i",
       "nome": "Presas do Inverno I",
       "mp": 10,
-      "efeito": "Presas do Inverno I: uma ação principal, três estacas disparadas na mesma ação, cada uma contra alvo visível até12m, podem concentrar ou distribuir; cada estaca teste INT+Gelo independente, 13 dano mágico de gelo (total39, base total33+6 INT17 repartido; futuros aumentos elegíveis no total e não multiplicados por estaca), crítico mágico por acerto; base14MP líquido10. Não concede três ações, acerto automático, congelamento, dano persistente ou estacas armazenadas.",
+      "efeito": "Presas do Inverno I: uma ação principal, três estacas disparadas na mesma ação, cada uma contra alvo visível até12m, podem concentrar ou distribuir; cada estaca teste INT+Gelo independente, 14, 14 e 13 de dano mágico de gelo respectivamente (total41, base total33+8 INT19 repartido; futuros aumentos elegíveis no total e não multiplicados por estaca), crítico mágico por acerto; base14MP líquido10. Não concede três ações, acerto automático, congelamento, dano persistente ou estacas armazenadas.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -429,7 +429,7 @@
       "id": "ruptura-infernal-i",
       "nome": "Ruptura Infernal I",
       "mp": 14,
-      "efeito": "Ruptura Infernal I: explosão radial instantânea de Chamas Negras centrada na palma, raio4m; 34 dano mágico (base28+6 INT17) por alvo atingido, teste INT+Chamas contra DEF individual, perfil crítico mágico. Base18MP líquido14. Válvula antirrefluxo validada em ensaios isolados e reprodução; sem HP de refluxo na conjuração normal bem-sucedida, falha crítica interrompe antes da descarga se isolamento íntegro, situações anormais podem exigir controle. Área indiscriminada, não imuniza aliados/estruturas nem garante ignição, dano persistente ou efeito extra.",
+      "efeito": "Ruptura Infernal I: explosão radial instantânea de Chamas Negras centrada na palma, raio4m; 36 dano mágico (base28+8 INT19) por alvo atingido, teste INT+Chamas contra DEF individual, perfil crítico mágico. Base18MP líquido14. Válvula antirrefluxo validada em ensaios isolados e reprodução; sem HP de refluxo na conjuração normal bem-sucedida, falha crítica interrompe antes da descarga se isolamento íntegro, situações anormais podem exigir controle. Área indiscriminada, não imuniza aliados/estruturas nem garante ignição, dano persistente ou efeito extra.",
       "custo_variavel": false,
       "critico": {
         "tipo": "magico",
@@ -443,7 +443,7 @@
       "id": "pulso-da-vida-i",
       "nome": "Pulso da Vida I",
       "mp": 8,
-      "efeito": "Pulso da Vida I: uma ação principal, um alvo vivo tocado, incluindo o próprio conjurador. Cura9HP por turno durante3 turnos, primeiro pulso na ativação, total27 (base total21+6 INT17, aumento futuro apenas total), limitado a HP máximo; não acumula aplicações simultâneas no mesmo alvo; interrompe se estrutura sofrer ruptura, sem cura de condições, ressurreição ou regeneração de membros. Base12MP líquido8.",
+      "efeito": "Pulso da Vida I: uma ação principal, um alvo vivo tocado, incluindo o próprio conjurador. Cura10HP nos dois primeiros turnos e9HP no terceiro, primeiro pulso na ativação, total29 (base total21+8 INT19, aumento futuro apenas total), limitado a HP máximo; não acumula aplicações simultâneas no mesmo alvo; interrompe se estrutura sofrer ruptura, sem cura de condições, ressurreição ou regeneração de membros. Base12MP líquido8.",
       "custo_variavel": false
     },
     {
@@ -457,7 +457,7 @@
       "id": "restauracao-vital-i",
       "nome": "Restauração Vital I",
       "mp": 11,
-      "efeito": "Restauração Vital I: uma ação principal, toque em alvo vivo consentinte ou próprio conjurador; cura imediata de 32HP (base26+6 INT17), limitada ao HP máximo. Não remove condições, corrupção, doença, veneno nem restaura membros. Base15MP, líquido11 com Economia IV. Restauração comum preservada.",
+      "efeito": "Restauração Vital I: uma ação principal, toque em alvo vivo consentinte ou próprio conjurador; cura imediata de 34HP (base26+8 INT19), limitada ao HP máximo. Não remove condições, corrupção, doença, veneno nem restaura membros. Base15MP, líquido11 com Economia IV. Restauração comum preservada.",
       "custo_variavel": false
     }
   ],
@@ -2836,7 +2836,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Templo do Primeiro Limiar — painel externo",
+  "local": "Templo do Primeiro Limiar — entrada aberta",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3055,7 +3055,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C909 Testemunho limitado a acesso/consulta autorizados, derivação de manutenção identificada mas não investigada; entrada não acionada, interior desconhecido."
+      "texto": "C910 porta externa aberta, autorização integrada Vigília/Testemunho/Custódia reconhecida; selos monitorados estáveis. Investigar interior, livro e restrições independentes."
     },
     {
       "nome": "Lar em Luméria",
@@ -3240,7 +3240,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C909 circuito externo analisado; porta fechada, Testemunho não acionado por não ser acesso integral.",
+      "texto": "C910 porta externa aberta, autorização integrada registrada; interior ainda não percorrido.",
       "atual": true
     }
   ],
@@ -3320,7 +3320,8 @@
     "C906: confluência e duas colunas observadas e mapeadas; correspondência histórica provável, templo não confirmado.",
     "C907: Templo do Primeiro Limiar identificado externamente por inscrição; rota mapeada, porta fechada.",
     "C908 inscrições Vigília, Testemunho, Custódia e painel interpretados; possível consulta sem identificação nominal, não testada.",
-    "C909 Testemunho não concede acesso integral; derivação de manutenção identificada, ainda não investigada a fundo."
+    "C909 Testemunho não concede acesso integral; derivação de manutenção identificada, ainda não investigada a fundo.",
+    "C910 autorização integrada dos três modos obtida por interface temporária; porta externa aberta, selos monitorados preservados."
   ],
-  "retomada": "Dia181 início tarde, exterior do Primeiro Limiar, porta fechada, cavalo pelas rédeas. Testemunho não concede acesso integral pelas inscrições e ramais identificados; tentativa não realizada devido à condição do jogador. Derivação de manutenção comunica-se com núcleo de distribuição; investigar como funciona se escolhido, sem garantia de acesso total ou ausência de riscos. Alternativamente aceitar acesso parcial Testemunho. Nível17, 2 pontos livres a distribuir. Não presumir interior, livro, nome verdadeiro ou mecanismo funcional."
+  "retomada": "Dia181 meio tarde, exterior Primeiro Limiar, porta aberta e autorização integrada Vigília/Testemunho/Custódia mantida pelo núcleo após dissipação da interface temporária. Selos externos monitorados estáveis; restrições independentes internas, segurança, duração de autorização e estado do interior desconhecidos. Cavalo pelas rédeas junto a Ashborn; decidir acomodação, iluminação e ingresso. INT19, zero pontos livres. Não presumir livro, nome verdadeiro ou liberação vincular."
 }
