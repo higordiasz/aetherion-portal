@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V696",
-  "cena": 904,
-  "proxima": 905,
+  "checkpoint": "V697",
+  "cena": 905,
+  "proxima": 906,
   "dia": 180,
   "periodo": "Fim tarde",
   "personagem": {
@@ -1260,6 +1260,68 @@
       ],
       "quantidade": 1,
       "equipado": false
+    },
+    {
+      "id": "tratado-dos-selos-silenciosos-ci01",
+      "nome": "Tratado dos Selos Silenciosos",
+      "categoria": "grimorio",
+      "descricao": "Volume técnico antigo encadernado, incompleto nas últimas folhas; diagramas e capítulos sobre contenção, detecção de violação e isolamento de circuitos.",
+      "restricoes": [
+        "Não presumir completude, compatibilidade com selo de Vaelith ou funcionamento; exige estudo e validação."
+      ],
+      "propriedades": [
+        "Índice legível: isolamento de circuitos; lacres de conservação; leitura sem alimentação externa; resposta à violação e dissipação controlada.",
+        "Sem feitiço adquirido; conteúdo apenas folheado."
+      ],
+      "quantidade": 1,
+      "equipado": false,
+      "raridade": "raro"
+    },
+    {
+      "id": "caderno-de-calibracao-ci01",
+      "nome": "Caderno de Calibração e Isolamento",
+      "categoria": "documento",
+      "descricao": "Caderno técnico com tabelas incompletas de ensaios de leitura, comparação de referências inertes, interrupção e registro de divergências.",
+      "restricoes": [
+        "Sem procedimento completo homologado, sem resultado de teste individual ou novos feitiços. Estudo aprofundado necessário."
+      ],
+      "propriedades": [
+        "Índice e exemplos visíveis: comparar referência inerte antes/depois, isolamento de alimentação e leitura, registrar desvios e interromper em divergência; compatibilidade conceitual C17 e estudos de matriz."
+      ],
+      "quantidade": 1,
+      "equipado": false,
+      "raridade": "incomum"
+    },
+    {
+      "id": "prisma-de-afericao-ci01",
+      "nome": "Prisma de Aferição Etérica",
+      "categoria": "artefato",
+      "descricao": "Pequeno prisma translúcido incolor em suporte de bronze, com inscrições graduadas de referência e comparação, encontrado dentro de caixa forrada.",
+      "restricoes": [
+        "Não é fonte de mana comprovada; não usar Sifão, alimentar, conectar matriz ou ler Vaelith sem ensaio e autorização. Valor não avaliado."
+      ],
+      "propriedades": [
+        "Inscrições de referência e comparação de fluxos em três eixos; sem fluxo ativo perceptível em exame externo.",
+        "Geometria e indicações de uso compatíveis com instrumento passivo de aferição; função efetiva não validada."
+      ],
+      "quantidade": 1,
+      "equipado": false,
+      "raridade": "raro"
+    },
+    {
+      "id": "laminas-de-inscricao-virgens-ci01",
+      "nome": "Lâminas Virgens de Inscrição",
+      "categoria": "material_arcano",
+      "descricao": "Três pequenas placas de liga metálica de superfície lisa, armazenadas em invólucros individuais.",
+      "restricoes": [
+        "Composição, capacidade, pureza e valor não testados; não presumir propriedades ativas."
+      ],
+      "propriedades": [
+        "Três placas sem inscrição visível, bordas íntegras; compatibilidade aparente com suportes rúnicos de baixa escala."
+      ],
+      "quantidade": 3,
+      "equipado": false,
+      "raridade": "incomum"
     }
   ],
   "cavalos": 2,
@@ -2774,7 +2836,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "CI-01 — custódia nominal, T-02",
+  "local": "CI-01 — sala nominal, T-02",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -2977,7 +3039,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C904 originais RV117 protegidos na mochila; T02 contém tratado, caderno, prisma e três placas virgens ainda no local. Sem confirmação ritual ou passagem adicional."
+      "texto": "C905 RV117 e materiais técnicos T02 recolhidos em custódia física, setores acessíveis revistos; retirada pendente. Sem passagem adicional ou Nome Verdadeiro confirmado."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3168,7 +3230,7 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C904 original RV117 recolhido, T02 reconhecido com materiais técnicos; Lume 10min, cavalo exterior.",
+      "texto": "C905 materiais T02 recolhidos; setores acessíveis revistos, Lume cerca5min, retirada e retorno ao cavalo pendentes.",
       "atual": true
     }
   ],
@@ -3243,7 +3305,8 @@
     "C901: mecanismo manual funcional após desobstrução, entrada CI01 aberta, interior não explorado.",
     "C902: índice interno CI01 registra recebimento e encaminhamento RV117 ao compartimento N-03 do setor nominal; presença atual e identidade desconhecidas.",
     "C903: mapa de campo Nhalor; custódia nominal aberta, RV117 anexo encontrado N03. Nome de origem declarado Aeltharya, designação Vaelith, guardiã de Limiar; assinatura semelhante C767, não homologada para uso ritual.",
-    "C904: original RV117 em custódia física Ashborn; armário T02 com dois volumes técnicos, prisma de aferição e três placas virgens; ainda não recolhidos nem validados."
+    "C904: original RV117 em custódia física Ashborn; armário T02 com dois volumes técnicos, prisma de aferição e três placas virgens; ainda não recolhidos nem validados.",
+    "C905: tratado, caderno, prisma e três placas virgens recolhidos; nenhuma nova passagem confirmada, retirada pendente."
   ],
-  "retomada": "Dia180 fim tarde, sala nominal CI01 junto armário técnico T02, Lume cerca10min restante. Original RV117 em custódia física Ashborn na mochila; dossiê atualizado. Tratado, caderno, prisma e três placas virgens identificados, permanecem no local para decidir recolhimento; nenhum uso/estudo profundo. Cavalo amarrado exterior fora de vista. Portas observadas abertas, retirada ainda não feita. Confirmar nome Aeltharya independentemente."
+  "retomada": "Dia180 fim tarde, sala nominal CI01 junto T02, Lume cerca5min restante. RV117, tratado, caderno, prisma e três placas na mochila em custódia física; sem uso ou estudo profundo. Exploração dos setores acessíveis suficiente para encerrar visita; recipientes fechados não investigados, nenhuma passagem adicional confirmada. Decidir retirada, condição das portas, retorno ao cavalo e direção a Copa Serena; não presumir estado do cavalo, chegada à vila ou Nome Verdadeiro confirmado. Rota conhecida ~120min a pé na ida, sem tempo de retorno garantido."
 }
