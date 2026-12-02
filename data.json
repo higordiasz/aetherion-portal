@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V699",
-  "cena": 907,
-  "proxima": 908,
+  "checkpoint": "V700",
+  "cena": 908,
+  "proxima": 909,
   "dia": 181,
   "periodo": "Inicio tarde",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 119,
       "pe": 60,
       "pe_max": 80,
-      "xp_nivel": 1435,
-      "xp_total": 12085,
+      "xp_nivel": 1485,
+      "xp_total": 12135,
       "ouro": 16,
       "xp_proximo_nivel": 1500
     },
@@ -2836,7 +2836,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Templo do Primeiro Limiar — exterior",
+  "local": "Templo do Primeiro Limiar — painel externo",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3055,7 +3055,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C907 fachada identificada por inscrição; caminho mapeado desde as duas colunas. Investigar acesso, interior e livro de investiduras."
+      "texto": "C908 inscrições Vigília/Testemunho/Custódia e painel interpretados; tentativa de acesso Testemunho pendente. Interior e livro desconhecidos."
     },
     {
       "nome": "Lar em Luméria",
@@ -3240,7 +3240,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C907 exterior identificado após cerca40min desde confluência; porta fechada, interior desconhecido.",
+      "texto": "C908 porta fechada; inscrições e painel de acesso interpretados, modo Testemunho possível, ainda não tentado.",
       "atual": true
     }
   ],
@@ -3318,7 +3318,8 @@
     "C904: original RV117 em custódia física Ashborn; armário T02 com dois volumes técnicos, prisma de aferição e três placas virgens; ainda não recolhidos nem validados.",
     "C905: tratado, caderno, prisma e três placas virgens recolhidos; nenhuma nova passagem confirmada, retirada pendente.",
     "C906: confluência e duas colunas observadas e mapeadas; correspondência histórica provável, templo não confirmado.",
-    "C907: Templo do Primeiro Limiar identificado externamente por inscrição; rota mapeada, porta fechada."
+    "C907: Templo do Primeiro Limiar identificado externamente por inscrição; rota mapeada, porta fechada.",
+    "C908 inscrições Vigília, Testemunho, Custódia e painel interpretados; possível consulta sem identificação nominal, não testada."
   ],
-  "retomada": "Dia181 início da tarde, exterior do Templo do Primeiro Limiar, identificado pela inscrição na fachada; porta de pedra fechada e inscrições no batente ainda não estudadas. Ashborn e Vaelith a poucos passos da entrada, cavalo pelas rédeas. Percurso mapeado desde confluência; decidir inspeção, segurança da montaria e acesso. Não presumir interior, mecanismo, livro, nome verdadeiro ou ausência de perigo."
+  "retomada": "Dia181 início da tarde, diante da porta fechada do Primeiro Limiar, cavalo pelas rédeas. Inscrições Vigília/Testemunho/Custódia lidas, seletor e duas placas identificados. Hipótese: selecionar Testemunho, pressionar confirmação externa, verificar resposta estável e então segundo contato de liberação. Sem ativação, reserva local ou mecanismo validado; encaixe inferior manutenção não examinado em profundidade. Decidir tentativa, segurança da montaria ou investigação adicional. Não presumir acesso, interior, livro, nome verdadeiro ou ausência de risco."
 }
