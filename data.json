@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V692",
-  "cena": 900,
-  "proxima": 901,
+  "checkpoint": "V693",
+  "cena": 901,
+  "proxima": 902,
   "dia": 180,
   "periodo": "Meio tarde",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 119,
       "pe": 80,
       "pe_max": 80,
-      "xp_nivel": 1025,
-      "xp_total": 11675,
+      "xp_nivel": 1060,
+      "xp_total": 11710,
       "ouro": 18,
       "xp_proximo_nivel": 1500
     },
@@ -2742,7 +2742,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Nhalor — entrada da CI-01",
+  "local": "Nhalor — soleira externa da CI-01",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -2945,7 +2945,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C900 abertura manual22/23 falhou sem dano observado; sedimento na guia acessível, limpeza/reavaliação pendentes."
+      "texto": "C901 porta aberta pelo mecanismo de manutenção, sem conjuração ou credencial. Exploração interna e busca RV117 pendentes."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3136,7 +3136,7 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C900 tentativa manual falhou por1; porta fechada, sedimento visível na guia; mecanismo em repouso.",
+      "texto": "C901 abertura manual concluída após desobstrução; porta aberta, vestíbulo parcialmente visível, corredor escuro, sem ingresso.",
       "atual": true
     }
   ],
@@ -3207,7 +3207,8 @@
     "C896: arquivo comunitário Casa dos Registros, Ithran Valeverde, índice de manutenção com via de serviço e pedra de três cortes; ponte como referência local, correspondência RI04 hipotética.",
     "C897: via de serviço refinada documentalmente e remissão ritual a livro de investiduras, sem localização física ou nome. Via de serviço: folha de vistoria de passagem, do mesmo conjunto, descreve partir da Ponte Velha, acompanhar margem a montante até antigo desvio de drenagem revestido de pedra; deixar o caminho principal pela via que sobe entre duas paredes naturais de rocha, com pedra de três cortes horizontais no acesso. Registro histórico, sem distância, estado moderno ou identificação CI01. Correspondência estrutural forte com RI04, ainda não confirmação presencial.",
     "C898: rota física da CI01 e inscrição externa confirmadas; sem ingresso ou nome.",
-    "C899: alternativa de acesso mecânico de manutenção identificada, sem acionamento. Porta fechada, segurança interna desconhecida."
+    "C899: alternativa de acesso mecânico de manutenção identificada, sem acionamento. Porta fechada, segurança interna desconhecida.",
+    "C901: mecanismo manual funcional após desobstrução, entrada CI01 aberta, interior não explorado."
   ],
-  "retomada": "Dia180 meio tarde, CI01 exterior. Porta fechada, mecanismo em repouso, sedimento visível na guia acessível. Decidir limpeza e reavaliação ou outro método, sem repetição automática. Cavalo amarrado sob vista."
+  "retomada": "Dia180 meio tarde, entrada CI01 aberta, Ashborn e Vaelith na soleira externa, cavalo amarrado na clareira sob vista. Vestíbulo parcialmente iluminado e corredor escuro adiante. Decidir ingresso e investigação; RV117 e nome desconhecidos."
 }
