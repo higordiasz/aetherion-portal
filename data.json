@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V693",
-  "cena": 901,
-  "proxima": 902,
+  "checkpoint": "V694",
+  "cena": 902,
+  "proxima": 903,
   "dia": 180,
   "periodo": "Meio tarde",
   "personagem": {
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 170,
       "hp_max": 170,
-      "mp": 119,
+      "mp": 109,
       "mp_max": 119,
       "pe": 80,
       "pe_max": 80,
-      "xp_nivel": 1060,
-      "xp_total": 11710,
+      "xp_nivel": 1125,
+      "xp_total": 11775,
       "ouro": 18,
       "xp_proximo_nivel": 1500
     },
@@ -2742,7 +2742,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Nhalor — soleira externa da CI-01",
+  "local": "CI-01 — sala de recepção, porta nominal",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -2945,7 +2945,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C901 porta aberta pelo mecanismo de manutenção, sem conjuração ou credencial. Exploração interna e busca RV117 pendentes."
+      "texto": "C902 índice interno confirma destinação histórica anexo individual RV117 para setor nominal compartimento N-03; porta de bronze fechada, painel a estudar, envelope e nome ainda não encontrados."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3136,7 +3136,7 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C901 abertura manual concluída após desobstrução; porta aberta, vestíbulo parcialmente visível, corredor escuro, sem ingresso.",
+      "texto": "C902 vestíbulo/corredor/recepção explorados; índice RV117→N-03, porta nominal fechada; Lume ativo, cavalo exterior.",
       "atual": true
     }
   ],
@@ -3208,7 +3208,8 @@
     "C897: via de serviço refinada documentalmente e remissão ritual a livro de investiduras, sem localização física ou nome. Via de serviço: folha de vistoria de passagem, do mesmo conjunto, descreve partir da Ponte Velha, acompanhar margem a montante até antigo desvio de drenagem revestido de pedra; deixar o caminho principal pela via que sobe entre duas paredes naturais de rocha, com pedra de três cortes horizontais no acesso. Registro histórico, sem distância, estado moderno ou identificação CI01. Correspondência estrutural forte com RI04, ainda não confirmação presencial.",
     "C898: rota física da CI01 e inscrição externa confirmadas; sem ingresso ou nome.",
     "C899: alternativa de acesso mecânico de manutenção identificada, sem acionamento. Porta fechada, segurança interna desconhecida.",
-    "C901: mecanismo manual funcional após desobstrução, entrada CI01 aberta, interior não explorado."
+    "C901: mecanismo manual funcional após desobstrução, entrada CI01 aberta, interior não explorado.",
+    "C902: índice interno CI01 registra recebimento e encaminhamento RV117 ao compartimento N-03 do setor nominal; presença atual e identidade desconhecidas."
   ],
-  "retomada": "Dia180 meio tarde, entrada CI01 aberta, Ashborn e Vaelith na soleira externa, cavalo amarrado na clareira sob vista. Vestíbulo parcialmente iluminado e corredor escuro adiante. Decidir ingresso e investigação; RV117 e nome desconhecidos."
+  "retomada": "Dia180 meio da tarde, sala de recepção CI01, diante da porta fechada da custódia nominal. Lume Longa Duração I ativo, cerca145min restantes; cavalo amarrado exterior fora de vista direta. Índice interno confirma destinação histórica do RV117 ao N03, envelope individual restrito; presença atual e identidade desconhecidas. Decidir examinar painel/consultar instruções adicionais ou outra ação; não operar automaticamente."
 }
