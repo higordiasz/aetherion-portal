@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V711",
-  "cena": 919,
-  "proxima": 920,
+  "checkpoint": "V712",
+  "cena": 920,
+  "proxima": 921,
   "dia": 185,
   "periodo": "Fim tarde",
   "personagem": {
@@ -20,7 +20,7 @@
       "pe_max": 80,
       "xp_nivel": 985,
       "xp_total": 13135,
-      "ouro": 13,
+      "ouro": 9,
       "xp_proximo_nivel": 1600
     },
     "atributos": {
@@ -2844,7 +2844,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Entrada de Luméria",
+  "local": "Santuário de Luméria — jardim interno",
   "agua": {
     "total": 1,
     "tratada": 1,
@@ -3067,7 +3067,7 @@
     },
     {
       "nome": "Lar em Luméria",
-      "texto": "C882 descanso em casa noites114/115, primeira estadia voluntária de Lyra noite115, café dos três manhã116. Quarto reservado, estudos preservados, sem mudança definitiva ou nova compra; dinheiro doméstico ainda não transferido."
+      "texto": "C882 primeira estadia voluntária de Lyra; quarto reservado, sem mudança definitiva. C894 reserva doméstica de 130 ouro sob cuidados de Serenya, separada do saldo pessoal; nenhum gasto confirmado. C920 reencontro no Santuário, convivência ainda por combinar."
     },
     {
       "nome": "Ruptura Infernal",
@@ -3075,7 +3075,7 @@
     },
     {
       "nome": "Sifão de Éter Puro II",
-      "texto": "Modelo teórico de ampliação até10MP estruturado C785. Identificar fonte pura e validar transferência segura; habilidade atual permanece até5MP."
+      "texto": "C893 isolamento, válvula de corte e transferência equivalente a10MP reproduzidos em bancada inerte pura. Assimilação pessoal ainda não testada; habilidade vigente recupera até5MP por descanso longo."
     },
     {
       "nome": "Manto da Égide Negra II",
@@ -3083,23 +3083,23 @@
     },
     {
       "nome": "Convergência Arcana Controlada II",
-      "texto": "C814 ativação, C815 descarga+9 e C816 dissipação estável confirmadas. Expirada. Reprodução independente necessária para aprender permanentemente."
+      "texto": "C889 validação permanente: 10MP, +3 acerto com espada por três turnos, +9 dano uma vez no primeiro acerto, 1/combate."
     },
     {
       "nome": "Biblioteca pessoal",
       "texto": "C821 Vigília de Ferro: conteúdo acessível estudado, esquema avançado compreendido; Sete Chaves parcial, percentual histórico não definido. Dois conjuntos CR04 interpretação pendente, oito documentos100% C803–806."
     },
     {
-      "nome": "Controle de mana — Economia Etérica I",
-      "texto": "C836 Economia Etérica III permanente, -3MP mínimo1, custos líquidos."
+      "nome": "Controle de mana — Economia Etérica IV",
+      "texto": "Economia Etérica IV permanente: redução universal de 4MP, mínimo1, custos líquidos no catálogo; sem acumular versões."
     },
     {
       "nome": "Integração Multiescolar I",
       "texto": "C829 esboços Passo das Cinzas, Cárcere do Eclipse e Lâmina do Horizonte Negro; projetos conceituais sem parâmetros/efeitos validados."
     },
     {
-      "nome": "Cadência Dupla I",
-      "texto": "Passiva: até duas ações de ataque por turno, físico+físico, físico+magia ou magia+magia, sem penalidade no segundo. Cada ataque resolve acerto, dano, custo MP e limites próprios. Alvos podem diferir. Não dá ação utilitária extra, não duplica reação, movimento ou usos limitados; não encadeia ações adicionais."
+      "nome": "Cadência Dupla III",
+      "texto": "Cadência Dupla III permanente: duas ações principais compatíveis por turno, cada uma com custos e limites próprios; sem movimento ou reação extra."
     },
     {
       "nome": "Voo Grávito-Eólico III",
@@ -3107,15 +3107,15 @@
     },
     {
       "nome": "Fundamentos elementais",
-      "texto": "Água,Terra,Vento,Gelo,Relâmpago Aprendiz I; sem novas magias."
+      "texto": "Especializações registradas na ficha; Presas do Inverno, Lâmina da Tempestade e Veredito Celeste validadas. Água, Terra e Vento: fundamentos estudados."
     },
     {
       "nome": "Consultar guarda — Salteadores",
-      "texto": "Nova consulta opcional Dia116 sobre liberação dos bens e eventual resultado da apuração de recompensas. Nenhum direito ou pagamento garantido."
+      "texto": "C893 dia175: 14 ouro ainda retidos; sem recompensa extra confirmada."
     },
     {
       "nome": "Time skip — 60 dias de aprimoramento",
-      "texto": "C892 50/60 dias, manhã166, nível16 2 pontos livres. Novos: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos, Âncora. Restauração Vital, Réquiem e Sifão II pendentes. Bancada inerte Projeto II; nenhum nome confirmado. Restam10 dias, não partir."
+      "texto": "CONCLUÍDO C893, dia176 manhã, 60/60 dias. Expedição posterior encerrada com retorno a Luméria C919."
     },
     {
       "nome": "Restituição corporal de Vaelith",
@@ -3126,12 +3126,12 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C916 corpo físico independente; C919 retorno juntos, chegada a Luméria dia185, amor recíproco. Ainda não reencontrou Serenya, Lyra ou Theron."
+      "texto": "C916 corpo físico restaurado; C920 roupa própria de viagem comprada por4ouro, primeiro reencontro corpóreo com Serenya no jardim."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C895 despedida manhã177, permanece em Luméria; reserva130ouro autorizada sob seus cuidados, sem gasto ou notícia posterior confirmado."
+      "texto": "C920 reencontro no jardim interno, reconheceu Vaelith corpórea e está emocionada; diálogo em aberto."
     },
     {
       "nome": "Lyra",
@@ -3167,17 +3167,17 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Partida manhã177, reserva130ouro com Serenya.",
-      "atual": false
+      "texto": "C919 retorno dia185; C920 chegada ao jardim interno do Santuário, cavalos estabulados.",
+      "atual": true
     },
     {
       "nome": "Vila da Copa Serena",
-      "texto": "Noite180→181 na estalagem, checkout e partida manhã181.",
+      "texto": "C919 pernoite noite181, café e partida manhã182; roupa emprestada de Vaelith guardada para devolução.",
       "atual": false
     },
     {
       "nome": "Nhalor — buscas documentais",
-      "texto": "Primeiro Limiar: bifurcação/duas colunas; CI01: via serviço a montante/passagem rochosa/marco três sulcos. Sem localização moderna ou rota final comprovada.",
+      "texto": "CI-01 e Primeiro Limiar localizados; linhas de investigação distintas.",
       "atual": false
     },
     {
@@ -3247,13 +3247,13 @@
     },
     {
       "nome": "Confluência das Duas Colunas",
-      "texto": "C906 após cruzar Ponte Velha, margem oposta a montante; dois marcos observados, alinhamento não percorrido.",
+      "texto": "Rota conhecida percorrida no retorno C919.",
       "atual": false
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C916 Câmara de Vigília, corpo de Vaelith restaurado, retorno pendente.",
-      "atual": true
+      "texto": "C916 restituição corporal concluída; C919 saída e retorno pela rota conhecida.",
+      "atual": false
     }
   ],
   "descobertas": [
@@ -3339,7 +3339,9 @@
     "C913 funções documentais dos pilares e plano de restituição local; fonte e interrupção ainda não verificadas.",
     "C914 missão Libertar Vaelith concluída: Aeltharya livre e espiritualmente autônoma, ainda espectral.",
     "C915 referência corporal original Aeltharya encontrada; possibilidade de reconstituição local condicionada à aferição da reserva.",
-    "C916 Aeltharya viva e corpórea, livre e independente; restituição corporal concluída."
+    "C916 Aeltharya viva e corpórea, livre e independente; restituição corporal concluída.",
+    "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
+    "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 fim tarde, entrada de Luméria, Ashborn e Vaelith corpórea juntos, cavalo pelas rédeas, ainda não entraram no Santuário/casa nem reencontraram Serenya, Lyra ou Theron. HP175/175 MP128/128 PE80/80 XP985/1600 Nv17 ouro13, 12rações,3forragens,1L água tratada,2poções. Vaelith com roupa simples emprestada pela pousadeira de Copa Serena, capa de Ashborn devolvida. Próxima ação decidir aonde ir; não presumir notícias, reencontros ou consumo ulterior."
+  "retomada": "Dia185 fim tarde, jardim interno do Santuário de Luméria. Ashborn e Vaelith de mãos dadas encontram Serenya; ela reconhece a voz de Vaelith e pergunta se ele conseguiu. Vaelith confirma ser ela, corpórea, Serenya emocionada; ainda sem abraço/beijo/revelação detalhada ou resposta de Ashborn. Vaelith veste conjunto novo próprio (túnica clara, calças escuras, botas, cinto, capa verde-escura) comprado por4ouro; roupa emprestada guardada para devolução futura. Cavalos no Santuário. HP175 MP128 PE80 XP985/1600, ouro9, 12rações,3forragens,1L água tratada,2poções. Nenhuma noite185 completa. Aguardar resposta do jogador."
 }
