@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V695",
-  "cena": 903,
-  "proxima": 904,
+  "checkpoint": "V696",
+  "cena": 904,
+  "proxima": 905,
   "dia": 180,
   "periodo": "Fim tarde",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 119,
       "pe": 60,
       "pe_max": 80,
-      "xp_nivel": 1260,
-      "xp_total": 11910,
+      "xp_nivel": 1320,
+      "xp_total": 11970,
       "ouro": 18,
       "xp_proximo_nivel": 1500
     },
@@ -1225,7 +1225,8 @@
       ],
       "propriedades": [
         "Cópias de trabalho de documentos próprios e sínteses seletivas permitidas; material de escrita, folhas livres, tinta e proteção simples contra umidade.",
-        "C903: transcrição seletiva anexo RV117 encontrado N-03; designação conhecida Vaelith, nome de origem declarado Aeltharya, função anterior guardiã de um Limiar, lâmina etérica, assinatura não homologada para uso ritual. Ficha técnica três pulsações e duas camadas; identidade fortemente sustentada mas Nome Verdadeiro ritual não confirmado. Originais N-03."
+        "C903: transcrição seletiva anexo RV117 encontrado N-03; designação conhecida Vaelith, nome de origem declarado Aeltharya, função anterior guardiã de um Limiar, lâmina etérica, assinatura não homologada para uso ritual. Ficha técnica três pulsações e duas camadas; identidade fortemente sustentada mas Nome Verdadeiro ritual não confirmado. Originais N-03.",
+        "C904: procedência e conservação originais RV117 registradas; transcrição dos campos legíveis e traçado complementada, sem confirmação ritual."
       ],
       "quantidade": 1,
       "equipado": false
@@ -1241,6 +1242,21 @@
       "propriedades": [
         "Marcos, via percorrida, sentido relativo, tempos aproximados, obstáculos observados, ponto de amarração e planta topológica dos setores percorridos.",
         "Previsto para atualização cumulativa até Primeiro Limiar caso encontrado."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "anexo-nominal-rv117-ci01",
+      "nome": "Anexo Nominal RV-117 — Aeltharya",
+      "categoria": "evidencia_arqueologica",
+      "descricao": "Envelope rígido, folha nominal e ficha técnica originais, retirados de N-03; bordas deterioradas, campos relevantes legíveis.",
+      "restricoes": [
+        "Custódia física não equivale a propriedade legal. Não confirmar Nome Verdadeiro ritual, identidade individual absoluta, local do Limiar ou método de libertação. Não invocar nome ou testar vínculo sem decisão."
+      ],
+      "propriedades": [
+        "Designação conhecida Vaelith; nome de origem declarado Aeltharya; guardiã de um Limiar; suporte lâmina de composição etérica; assinatura de continuidade não homologada para uso ritual.",
+        "Ficha técnica três pulsações separadas por intervalo e duas camadas entrelaçadas, semelhante à observação C767."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2758,7 +2774,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "CI-01 — custódia nominal, N-03",
+  "local": "CI-01 — custódia nominal, T-02",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -2961,7 +2977,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C903 N-03 encontrado, anexo RV117 preservado em parte, nome de origem declarado Aeltharya e designação Vaelith. Originais N03; cotejo independente e eventual recolhimento pendentes."
+      "texto": "C904 originais RV117 protegidos na mochila; T02 contém tratado, caderno, prisma e três placas virgens ainda no local. Sem confirmação ritual ou passagem adicional."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3152,7 +3168,7 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C903 porta nominal aberta, N03 localizado, RV117 anexo encontrado; mapa de campo pessoal concluído.",
+      "texto": "C904 original RV117 recolhido, T02 reconhecido com materiais técnicos; Lume 10min, cavalo exterior.",
       "atual": true
     }
   ],
@@ -3226,7 +3242,8 @@
     "C899: alternativa de acesso mecânico de manutenção identificada, sem acionamento. Porta fechada, segurança interna desconhecida.",
     "C901: mecanismo manual funcional após desobstrução, entrada CI01 aberta, interior não explorado.",
     "C902: índice interno CI01 registra recebimento e encaminhamento RV117 ao compartimento N-03 do setor nominal; presença atual e identidade desconhecidas.",
-    "C903: mapa de campo Nhalor; custódia nominal aberta, RV117 anexo encontrado N03. Nome de origem declarado Aeltharya, designação Vaelith, guardiã de Limiar; assinatura semelhante C767, não homologada para uso ritual."
+    "C903: mapa de campo Nhalor; custódia nominal aberta, RV117 anexo encontrado N03. Nome de origem declarado Aeltharya, designação Vaelith, guardiã de Limiar; assinatura semelhante C767, não homologada para uso ritual.",
+    "C904: original RV117 em custódia física Ashborn; armário T02 com dois volumes técnicos, prisma de aferição e três placas virgens; ainda não recolhidos nem validados."
   ],
-  "retomada": "Dia180 fim da tarde, sala nominal CI01 junto ao N-03, porta bronze e entrada externa abertas, cavalo amarrado exterior fora de vista. Lume ativo cerca60min restantes. Anexo RV117 encontrado, nome de origem Aeltharya e designação Vaelith registrados, guardiã de um Limiar, assinatura semelhante C767, sem homologação ritual. Identificação fortemente sustentada, Nome Verdadeiro não confirmado; decidir estudar ficha, recolher originais ou explorar demais nichos, não operar vínculo."
+  "retomada": "Dia180 fim tarde, sala nominal CI01 junto armário técnico T02, Lume cerca10min restante. Original RV117 em custódia física Ashborn na mochila; dossiê atualizado. Tratado, caderno, prisma e três placas virgens identificados, permanecem no local para decidir recolhimento; nenhum uso/estudo profundo. Cavalo amarrado exterior fora de vista. Portas observadas abertas, retirada ainda não feita. Confirmar nome Aeltharya independentemente."
 }
