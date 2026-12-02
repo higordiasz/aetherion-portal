@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V688",
-  "cena": 896,
-  "proxima": 897,
-  "dia": 179,
-  "periodo": "Inicio noite",
+  "checkpoint": "V689",
+  "cena": 897,
+  "proxima": 898,
+  "dia": 180,
+  "periodo": "Meio dia",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,9 +18,9 @@
       "mp_max": 119,
       "pe": 80,
       "pe_max": 80,
-      "xp_nivel": 820,
-      "xp_total": 11470,
-      "ouro": 20,
+      "xp_nivel": 880,
+      "xp_total": 11530,
+      "ouro": 18,
       "xp_proximo_nivel": 1500
     },
     "atributos": {
@@ -2742,10 +2742,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Vila da Copa Serena — saída da Casa dos Registros",
+  "local": "Vila da Copa Serena — Casa dos Registros",
   "agua": {
-    "total": 3,
-    "tratada": 3,
+    "total": 5,
+    "tratada": 5,
     "bruta": 0
   },
   "missoes": [
@@ -2945,7 +2945,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C896: Livro dos Marcos e Passagens indica via serviço acima Ponte Velha de Pedra, referência 'pedra de três cortes', possível correspondência RI04. Ponte indicada ao norte pela via pública junto à margem; não verificada. Localização CI01 e nome desconhecidos."
+      "texto": "C897: vistoria histórica via de serviço acima Ponte Velha, desvio de drenagem revestido de pedra, passagem entre paredes rochosas, três cortes horizontais. Forte correspondência RI04, sem confirmação física ou localização CI01."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -2961,7 +2961,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C895 chegada a Copa Serena; procurar orientação local sobre bifurcação de riacho e duas colunas; localização desconhecida, busca ainda não iniciada."
+      "texto": "C897 inventário ritual: passagem dos vigias junto a duas colunas na confluência de riacho secundário; nomes remetidos a livro de investiduras do recinto ritual, não localizado. Sem identidade com Templo ou Vaelith comprovada."
     },
     {
       "nome": "Lar em Luméria",
@@ -3066,7 +3066,7 @@
     },
     {
       "nome": "Vila da Copa Serena",
-      "texto": "Dia179 início noite, saída da Casa dos Registros; nenhuma hospedagem.",
+      "texto": "Dia180 meio-dia, Casa dos Registros; consulta pública relevante concluída, hospedagem anterior encerrada.",
       "atual": true
     },
     {
@@ -3189,7 +3189,8 @@
     "C893: pedido específico de consulta nominal RV117 encaminhado; sem nome, posição moderna ou acesso confirmado.",
     "C894: dossiê de campo de identidade organizado com dados conhecidos; pedido nominal RV117 ainda em análise, sem nome ou identificação nova.",
     "C895: via regional Luméria→Copa Serena efetivamente percorrida em três jornadas montadas, sem incidente percebido; nenhuma localização interna confirmada.",
-    "C896: arquivo comunitário Casa dos Registros, Ithran Valeverde, índice de manutenção com via de serviço e pedra de três cortes; ponte como referência local, correspondência RI04 hipotética."
+    "C896: arquivo comunitário Casa dos Registros, Ithran Valeverde, índice de manutenção com via de serviço e pedra de três cortes; ponte como referência local, correspondência RI04 hipotética.",
+    "C897: via de serviço refinada documentalmente e remissão ritual a livro de investiduras, sem localização física ou nome. Via de serviço: folha de vistoria de passagem, do mesmo conjunto, descreve partir da Ponte Velha, acompanhar margem a montante até antigo desvio de drenagem revestido de pedra; deixar o caminho principal pela via que sobe entre duas paredes naturais de rocha, com pedra de três cortes horizontais no acesso. Registro histórico, sem distância, estado moderno ou identificação CI01. Correspondência estrutural forte com RI04, ainda não confirmação presencial."
   ],
-  "retomada": "Dia179 início da noite, saída Casa dos Registros de Copa Serena, cavalo pelas rédeas. Arquivo reabre amanhã; decidir repouso, nova consulta ou próximo passo. Ponte Velha de Pedra indicada ao norte pela estrada pública junto margem; via serviço acima da ponte e 'pedra de três cortes' hipótese RI04. Nenhum guia, hospedagem ou busca florestal iniciada."
+  "retomada": "Dia180 meio-dia, Casa dos Registros, consulta pública relevante concluída; cavalo no pátio sob vista, sem hospedagem ativa. Decidir reconhecimento independente da Ponte Velha/via de serviço ou outra ação. Livro de investiduras é pista nominal distinta, paradeiro desconhecido."
 }
