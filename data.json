@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "checkpoint": "V700",
-  "cena": 908,
-  "proxima": 909,
+  "checkpoint": "V701",
+  "cena": 909,
+  "proxima": 910,
   "dia": 181,
   "periodo": "Inicio tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
     "heranca": "Herança das Sombras",
-    "nivel": 16,
+    "nivel": 17,
     "aparencia": "Jovem espadachim arcano de cabelos negros, aspecto atlético, capa e roupas de mago/espadachim, cicatriz negra permanente da mão ao pescoço. Marca avermelhada do Abismo desapareceu C588. Retrato aprovado permanece referência histórica; não reintroduzir marca vermelha.",
     "recursos": {
-      "hp": 170,
-      "hp_max": 170,
-      "mp": 119,
-      "mp_max": 119,
+      "hp": 175,
+      "hp_max": 175,
+      "mp": 124,
+      "mp_max": 124,
       "pe": 60,
       "pe_max": 80,
-      "xp_nivel": 1485,
-      "xp_total": 12135,
+      "xp_nivel": 10,
+      "xp_total": 12160,
       "ouro": 16,
-      "xp_proximo_nivel": 1500
+      "xp_proximo_nivel": 1600
     },
     "atributos": {
       "for": 6,
@@ -30,7 +30,7 @@
       "res": 15,
       "def": 24,
       "rd": 11,
-      "pontos_livres": 0
+      "pontos_livres": 2
     },
     "condicoes": [
       {
@@ -3055,7 +3055,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C908 inscrições Vigília/Testemunho/Custódia e painel interpretados; tentativa de acesso Testemunho pendente. Interior e livro desconhecidos."
+      "texto": "C909 Testemunho limitado a acesso/consulta autorizados, derivação de manutenção identificada mas não investigada; entrada não acionada, interior desconhecido."
     },
     {
       "nome": "Lar em Luméria",
@@ -3240,7 +3240,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C908 porta fechada; inscrições e painel de acesso interpretados, modo Testemunho possível, ainda não tentado.",
+      "texto": "C909 circuito externo analisado; porta fechada, Testemunho não acionado por não ser acesso integral.",
       "atual": true
     }
   ],
@@ -3319,7 +3319,8 @@
     "C905: tratado, caderno, prisma e três placas virgens recolhidos; nenhuma nova passagem confirmada, retirada pendente.",
     "C906: confluência e duas colunas observadas e mapeadas; correspondência histórica provável, templo não confirmado.",
     "C907: Templo do Primeiro Limiar identificado externamente por inscrição; rota mapeada, porta fechada.",
-    "C908 inscrições Vigília, Testemunho, Custódia e painel interpretados; possível consulta sem identificação nominal, não testada."
+    "C908 inscrições Vigília, Testemunho, Custódia e painel interpretados; possível consulta sem identificação nominal, não testada.",
+    "C909 Testemunho não concede acesso integral; derivação de manutenção identificada, ainda não investigada a fundo."
   ],
-  "retomada": "Dia181 início da tarde, diante da porta fechada do Primeiro Limiar, cavalo pelas rédeas. Inscrições Vigília/Testemunho/Custódia lidas, seletor e duas placas identificados. Hipótese: selecionar Testemunho, pressionar confirmação externa, verificar resposta estável e então segundo contato de liberação. Sem ativação, reserva local ou mecanismo validado; encaixe inferior manutenção não examinado em profundidade. Decidir tentativa, segurança da montaria ou investigação adicional. Não presumir acesso, interior, livro, nome verdadeiro ou ausência de risco."
+  "retomada": "Dia181 início tarde, exterior do Primeiro Limiar, porta fechada, cavalo pelas rédeas. Testemunho não concede acesso integral pelas inscrições e ramais identificados; tentativa não realizada devido à condição do jogador. Derivação de manutenção comunica-se com núcleo de distribuição; investigar como funciona se escolhido, sem garantia de acesso total ou ausência de riscos. Alternativamente aceitar acesso parcial Testemunho. Nível17, 2 pontos livres a distribuir. Não presumir interior, livro, nome verdadeiro ou mecanismo funcional."
 }
