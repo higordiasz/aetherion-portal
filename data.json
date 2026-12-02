@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V691",
-  "cena": 899,
-  "proxima": 900,
+  "checkpoint": "V692",
+  "cena": 900,
+  "proxima": 901,
   "dia": 180,
   "periodo": "Meio tarde",
   "personagem": {
@@ -2945,7 +2945,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C899 inspeção externa: encaixe de credencial, guia/contrapeso e mecanismo de manutenção manual identificados; vestígio etérico sem fluxo ativo perceptível. Abertura e interior pendentes, RV117 desconhecido."
+      "texto": "C900 abertura manual22/23 falhou sem dano observado; sedimento na guia acessível, limpeza/reavaliação pendentes."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3136,7 +3136,7 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C899 inspeção externa: porta fechada, lingueta e manípulo de manutenção identificados, hipótese abertura manual não testada; cavalo amarrado.",
+      "texto": "C900 tentativa manual falhou por1; porta fechada, sedimento visível na guia; mecanismo em repouso.",
       "atual": true
     }
   ],
@@ -3209,5 +3209,5 @@
     "C898: rota física da CI01 e inscrição externa confirmadas; sem ingresso ou nome.",
     "C899: alternativa de acesso mecânico de manutenção identificada, sem acionamento. Porta fechada, segurança interna desconhecida."
   ],
-  "retomada": "Dia180 meio da tarde, diante da CI01. Cavalo amarrado na clareira sob vista. Porta fechada; hipótese de abertura manual: liberar lingueta de manutenção e acionar manípulo lentamente, interromper se houver resistência/reação. Decisão do jogador antes de operar; sem segurança garantida ou ingresso."
+  "retomada": "Dia180 meio tarde, CI01 exterior. Porta fechada, mecanismo em repouso, sedimento visível na guia acessível. Decidir limpeza e reavaliação ou outro método, sem repetição automática. Cavalo amarrado sob vista."
 }
