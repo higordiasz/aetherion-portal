@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V697",
-  "cena": 905,
-  "proxima": 906,
-  "dia": 180,
-  "periodo": "Fim tarde",
+  "checkpoint": "V698",
+  "cena": 906,
+  "proxima": 907,
+  "dia": 181,
+  "periodo": "Meio dia",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,13 +14,13 @@
     "recursos": {
       "hp": 170,
       "hp_max": 170,
-      "mp": 109,
+      "mp": 119,
       "mp_max": 119,
       "pe": 60,
       "pe_max": 80,
-      "xp_nivel": 1320,
-      "xp_total": 11970,
-      "ouro": 18,
+      "xp_nivel": 1365,
+      "xp_total": 12015,
+      "ouro": 16,
       "xp_proximo_nivel": 1500
     },
     "atributos": {
@@ -142,7 +142,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 0,
+      "noites": 1,
       "necessarias": 2
     },
     "criticos": {
@@ -901,7 +901,7 @@
       "propriedades": [
         "Duas unidades no checkpoint V229"
       ],
-      "quantidade": 21,
+      "quantidade": 20,
       "equipado": false
     },
     {
@@ -2836,7 +2836,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "CI-01 — sala nominal, T-02",
+  "local": "Nhalor — Confluência das Duas Colunas",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3039,7 +3039,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C905 RV117 e materiais técnicos T02 recolhidos em custódia física, setores acessíveis revistos; retirada pendente. Sem passagem adicional ou Nome Verdadeiro confirmado."
+      "texto": "C906 visita encerrada, RV117 e materiais T02 recolhidos, sem confirmação ritual; retirada concluída."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3055,7 +3055,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C897 inventário ritual: passagem dos vigias junto a duas colunas na confluência de riacho secundário; nomes remetidos a livro de investiduras do recinto ritual, não localizado. Sem identidade com Templo ou Vaelith comprovada."
+      "texto": "C906 confluência de riacho secundário e duas colunas encontradas, compatíveis com referências históricas; investigar alinhamento e marcos. Templo e Livro de Investiduras não localizados."
     },
     {
       "nome": "Lar em Luméria",
@@ -3160,7 +3160,7 @@
     },
     {
       "nome": "Vila da Copa Serena",
-      "texto": "Dia180 meio-dia, Casa dos Registros; consulta pública relevante concluída, hospedagem anterior encerrada.",
+      "texto": "Noite180→181 na estalagem, checkout e partida manhã181.",
       "atual": false
     },
     {
@@ -3230,7 +3230,12 @@
     },
     {
       "nome": "CI-01",
-      "texto": "C905 materiais T02 recolhidos; setores acessíveis revistos, Lume cerca5min, retirada e retorno ao cavalo pendentes.",
+      "texto": "C906 retirada concluída; retorno à vila e nova expedição.",
+      "atual": false
+    },
+    {
+      "nome": "Confluência das Duas Colunas",
+      "texto": "C906 após cruzar Ponte Velha, margem oposta a montante; dois marcos observados, alinhamento não percorrido.",
       "atual": true
     }
   ],
@@ -3306,7 +3311,8 @@
     "C902: índice interno CI01 registra recebimento e encaminhamento RV117 ao compartimento N-03 do setor nominal; presença atual e identidade desconhecidas.",
     "C903: mapa de campo Nhalor; custódia nominal aberta, RV117 anexo encontrado N03. Nome de origem declarado Aeltharya, designação Vaelith, guardiã de Limiar; assinatura semelhante C767, não homologada para uso ritual.",
     "C904: original RV117 em custódia física Ashborn; armário T02 com dois volumes técnicos, prisma de aferição e três placas virgens; ainda não recolhidos nem validados.",
-    "C905: tratado, caderno, prisma e três placas virgens recolhidos; nenhuma nova passagem confirmada, retirada pendente."
+    "C905: tratado, caderno, prisma e três placas virgens recolhidos; nenhuma nova passagem confirmada, retirada pendente.",
+    "C906: confluência e duas colunas observadas e mapeadas; correspondência histórica provável, templo não confirmado."
   ],
-  "retomada": "Dia180 fim tarde, sala nominal CI01 junto T02, Lume cerca5min restante. RV117, tratado, caderno, prisma e três placas na mochila em custódia física; sem uso ou estudo profundo. Exploração dos setores acessíveis suficiente para encerrar visita; recipientes fechados não investigados, nenhuma passagem adicional confirmada. Decidir retirada, condição das portas, retorno ao cavalo e direção a Copa Serena; não presumir estado do cavalo, chegada à vila ou Nome Verdadeiro confirmado. Rota conhecida ~120min a pé na ida, sem tempo de retorno garantido."
+  "retomada": "Dia181 meio-dia, Nhalor, margem junto confluência das duas colunas, cavalo pelas rédeas. Uma coluna erguida e outra tombada parcialmente enterrada, alinhamento de pedras sob vegetação para interior da mata; sem exame próximo, passagem ou Templo confirmados. Mapa pessoal atualizado com rota observada. Decidir exame das colunas, alinhamento, segurança e prosseguimento. Nome Verdadeiro e Livro de Investiduras não confirmados; não ativar artefatos."
 }
