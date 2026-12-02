@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V687",
-  "cena": 895,
-  "proxima": 896,
+  "checkpoint": "V688",
+  "cena": 896,
+  "proxima": 897,
   "dia": 179,
-  "periodo": "Fim tarde",
+  "periodo": "Inicio noite",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 119,
       "pe": 80,
       "pe_max": 80,
-      "xp_nivel": 795,
-      "xp_total": 11445,
+      "xp_nivel": 820,
+      "xp_total": 11470,
       "ouro": 20,
       "xp_proximo_nivel": 1500
     },
@@ -2742,7 +2742,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Vila da Copa Serena — entrada",
+  "local": "Vila da Copa Serena — saída da Casa dos Registros",
   "agua": {
     "total": 3,
     "tratada": 3,
@@ -2945,7 +2945,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C895 chegou a Copa Serena. Priorizar busca local da via de serviço a montante, passagem rochosa e pedra com três sulcos; recebimento histórico RV117 confirmado, localização atual desconhecida."
+      "texto": "C896: Livro dos Marcos e Passagens indica via serviço acima Ponte Velha de Pedra, referência 'pedra de três cortes', possível correspondência RI04. Ponte indicada ao norte pela via pública junto à margem; não verificada. Localização CI01 e nome desconhecidos."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3066,7 +3066,7 @@
     },
     {
       "nome": "Vila da Copa Serena",
-      "texto": "Chegada presencial fim da tarde179, três jornadas montadas; cavalo junto, hospedagem não contratada.",
+      "texto": "Dia179 início noite, saída da Casa dos Registros; nenhuma hospedagem.",
       "atual": true
     },
     {
@@ -3188,7 +3188,8 @@
     "C893: Restauração Vital I e Réquiem da Lâmina I validadas; Sifão II circuito inerte, assimilação pessoal pendente.",
     "C893: pedido específico de consulta nominal RV117 encaminhado; sem nome, posição moderna ou acesso confirmado.",
     "C894: dossiê de campo de identidade organizado com dados conhecidos; pedido nominal RV117 ainda em análise, sem nome ou identificação nova.",
-    "C895: via regional Luméria→Copa Serena efetivamente percorrida em três jornadas montadas, sem incidente percebido; nenhuma localização interna confirmada."
+    "C895: via regional Luméria→Copa Serena efetivamente percorrida em três jornadas montadas, sem incidente percebido; nenhuma localização interna confirmada.",
+    "C896: arquivo comunitário Casa dos Registros, Ithran Valeverde, índice de manutenção com via de serviço e pedra de três cortes; ponte como referência local, correspondência RI04 hipotética."
   ],
-  "retomada": "Dia179 fim da tarde, entrada de Vila da Copa Serena, primeira chegada presencial. Cavalo junto pelas rédeas, sem hospedagem contratada. Priorizar orientação local sobre CI01 e Primeiro Limiar separadamente, localizar hospedagem/estábulo e reabastecimento se desejar; não iniciar busca florestal automaticamente."
+  "retomada": "Dia179 início da noite, saída Casa dos Registros de Copa Serena, cavalo pelas rédeas. Arquivo reabre amanhã; decidir repouso, nova consulta ou próximo passo. Ponte Velha de Pedra indicada ao norte pela estrada pública junto margem; via serviço acima da ponte e 'pedra de três cortes' hipótese RI04. Nenhum guia, hospedagem ou busca florestal iniciada."
 }
