@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V702",
-  "cena": 910,
-  "proxima": 911,
+  "checkpoint": "V703",
+  "cena": 911,
+  "proxima": 912,
   "dia": 181,
   "periodo": "Meio tarde",
   "personagem": {
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 175,
       "hp_max": 175,
-      "mp": 120,
+      "mp": 110,
       "mp_max": 128,
       "pe": 35,
       "pe_max": 80,
-      "xp_nivel": 145,
-      "xp_total": 12295,
+      "xp_nivel": 240,
+      "xp_total": 12390,
       "ouro": 16,
       "xp_proximo_nivel": 1600
     },
@@ -1226,7 +1226,8 @@
       "propriedades": [
         "Cópias de trabalho de documentos próprios e sínteses seletivas permitidas; material de escrita, folhas livres, tinta e proteção simples contra umidade.",
         "C903: transcrição seletiva anexo RV117 encontrado N-03; designação conhecida Vaelith, nome de origem declarado Aeltharya, função anterior guardiã de um Limiar, lâmina etérica, assinatura não homologada para uso ritual. Ficha técnica três pulsações e duas camadas; identidade fortemente sustentada mas Nome Verdadeiro ritual não confirmado. Originais N-03.",
-        "C904: procedência e conservação originais RV117 registradas; transcrição dos campos legíveis e traçado complementada, sem confirmação ritual."
+        "C904: procedência e conservação originais RV117 registradas; transcrição dos campos legíveis e traçado complementada, sem confirmação ritual.",
+        "C911 cópia seletiva Livro de Investiduras, Aeltharya nome de investidura ritual, guardiã Primeiro Limiar, assinatura tríplice/duas camadas, remissão Câmara de Continuidade para reconhecimento/restituição/desligamento gradual; original arquivo. Convergência documental RV117 e C767, diagnóstico atual pendente."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2836,7 +2837,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Templo do Primeiro Limiar — entrada aberta",
+  "local": "Primeiro Limiar — Arquivo de Investiduras",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3035,7 +3036,7 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "C903 nome de origem Aeltharya registrado no RV117; C907 Primeiro Limiar localizado externamente. Nome Verdadeiro ritual ainda não confirmado."
+      "texto": "C911 Aeltharya nome ritual histórico confirmado em fonte independente, assinatura converge; investigar estação de reconhecimento e restituição da Câmara de Continuidade, diagnóstico atual consensual pendente."
     },
     {
       "nome": "Investigar a CI-01",
@@ -3055,7 +3056,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C910 porta externa aberta, autorização integrada Vigília/Testemunho/Custódia reconhecida; selos monitorados estáveis. Investigar interior, livro e restrições independentes."
+      "texto": "C911 salão e arquivo explorados, Livro de Investiduras localizado; Câmara de Continuidade e Vigília ainda não percorridas."
     },
     {
       "nome": "Lar em Luméria",
@@ -3240,7 +3241,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C910 porta externa aberta, autorização integrada registrada; interior ainda não percorrido.",
+      "texto": "C911 salão dos guardiões e arquivo percorridos, Livro localizado; Câmara de Continuidade não visitada.",
       "atual": true
     }
   ],
@@ -3321,7 +3322,8 @@
     "C907: Templo do Primeiro Limiar identificado externamente por inscrição; rota mapeada, porta fechada.",
     "C908 inscrições Vigília, Testemunho, Custódia e painel interpretados; possível consulta sem identificação nominal, não testada.",
     "C909 Testemunho não concede acesso integral; derivação de manutenção identificada, ainda não investigada a fundo.",
-    "C910 autorização integrada dos três modos obtida por interface temporária; porta externa aberta, selos monitorados preservados."
+    "C910 autorização integrada dos três modos obtida por interface temporária; porta externa aberta, selos monitorados preservados.",
+    "C911 Livro de Investiduras localizado, Aeltharya nome ritual histórico corroborado, remissão Câmara de Continuidade."
   ],
-  "retomada": "Dia181 meio tarde, exterior Primeiro Limiar, porta aberta e autorização integrada Vigília/Testemunho/Custódia mantida pelo núcleo após dissipação da interface temporária. Selos externos monitorados estáveis; restrições independentes internas, segurança, duração de autorização e estado do interior desconhecidos. Cavalo pelas rédeas junto a Ashborn; decidir acomodação, iluminação e ingresso. INT19, zero pontos livres. Não presumir livro, nome verdadeiro ou liberação vincular."
+  "retomada": "Dia181 meio tarde, Arquivo de Investiduras do Primeiro Limiar, diante do Livro de Investiduras aberto, Lume135min. Aeltharya nome de investidura ritual historicamente confirmado por fonte independente, assinatura tríplice/duas camadas converge RV117 e C767, confirmação atual consensual ainda necessária. Remissão à Câmara de Continuidade e estação de reconhecimento/restituição/desligamento gradual com interrupção em divergência; aparato e estado desconhecidos. Original permanece no arquivo; cópias no dossiê, mapa atualizado. Cavalo amarrado exterior fora de vista. Decidir examinar Câmara de Continuidade e possibilidade de procedimento local, sem presumir suporte, libertação, segurança ou intervenção sem consentimento."
 }
