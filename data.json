@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V703",
-  "cena": 911,
-  "proxima": 912,
+  "checkpoint": "V704",
+  "cena": 912,
+  "proxima": 913,
   "dia": 181,
-  "periodo": "Meio tarde",
+  "periodo": "Fim tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 128,
       "pe": 35,
       "pe_max": 80,
-      "xp_nivel": 240,
-      "xp_total": 12390,
+      "xp_nivel": 275,
+      "xp_total": 12425,
       "ouro": 16,
       "xp_proximo_nivel": 1600
     },
@@ -1227,7 +1227,8 @@
         "Cópias de trabalho de documentos próprios e sínteses seletivas permitidas; material de escrita, folhas livres, tinta e proteção simples contra umidade.",
         "C903: transcrição seletiva anexo RV117 encontrado N-03; designação conhecida Vaelith, nome de origem declarado Aeltharya, função anterior guardiã de um Limiar, lâmina etérica, assinatura não homologada para uso ritual. Ficha técnica três pulsações e duas camadas; identidade fortemente sustentada mas Nome Verdadeiro ritual não confirmado. Originais N-03.",
         "C904: procedência e conservação originais RV117 registradas; transcrição dos campos legíveis e traçado complementada, sem confirmação ritual.",
-        "C911 cópia seletiva Livro de Investiduras, Aeltharya nome de investidura ritual, guardiã Primeiro Limiar, assinatura tríplice/duas camadas, remissão Câmara de Continuidade para reconhecimento/restituição/desligamento gradual; original arquivo. Convergência documental RV117 e C767, diagnóstico atual pendente."
+        "C911 cópia seletiva Livro de Investiduras, Aeltharya nome de investidura ritual, guardiã Primeiro Limiar, assinatura tríplice/duas camadas, remissão Câmara de Continuidade para reconhecimento/restituição/desligamento gradual; original arquivo. Convergência documental RV117 e C767, diagnóstico atual pendente.",
+        "C912 cópia seletiva Protocolo de Restituição: reconhecimento, estabilização auxiliar independente, desligamento gradual, confirmação de autonomia e interrupção por divergência/instabilidade/perda de continuidade. Original placa metálica na bancada. Função dos pilares e estado do aparato não determinados."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2837,7 +2838,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Primeiro Limiar — Arquivo de Investiduras",
+  "local": "Primeiro Limiar — Câmara de Continuidade",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3036,7 +3037,7 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "C911 Aeltharya nome ritual histórico confirmado em fonte independente, assinatura converge; investigar estação de reconhecimento e restituição da Câmara de Continuidade, diagnóstico atual consensual pendente."
+      "texto": "C912 protocolo de restituição compreendido, quatro fases e interrupção; inspeção técnica inconclusiva. Investigar alimentação, isolamento, calibração e identidade atual consensual antes de ritual."
     },
     {
       "nome": "Investigar a CI-01",
@@ -3056,7 +3057,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C911 salão e arquivo explorados, Livro de Investiduras localizado; Câmara de Continuidade e Vigília ainda não percorridas."
+      "texto": "C912 Câmara de Continuidade visitada, protocolo escrito compreendido; estação não validada, Câmara de Vigília não percorrida."
     },
     {
       "nome": "Lar em Luméria",
@@ -3241,7 +3242,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C911 salão dos guardiões e arquivo percorridos, Livro localizado; Câmara de Continuidade não visitada.",
+      "texto": "C912 Câmara de Continuidade percorrida, plataforma/pilares/placa identificados. Aparato não ativado.",
       "atual": true
     }
   ],
@@ -3323,7 +3324,8 @@
     "C908 inscrições Vigília, Testemunho, Custódia e painel interpretados; possível consulta sem identificação nominal, não testada.",
     "C909 Testemunho não concede acesso integral; derivação de manutenção identificada, ainda não investigada a fundo.",
     "C910 autorização integrada dos três modos obtida por interface temporária; porta externa aberta, selos monitorados preservados.",
-    "C911 Livro de Investiduras localizado, Aeltharya nome ritual histórico corroborado, remissão Câmara de Continuidade."
+    "C911 Livro de Investiduras localizado, Aeltharya nome ritual histórico corroborado, remissão Câmara de Continuidade.",
+    "C912 Protocolo de Restituição compreendido, aparato ainda não validado; nenhum ritual iniciado."
   ],
-  "retomada": "Dia181 meio tarde, Arquivo de Investiduras do Primeiro Limiar, diante do Livro de Investiduras aberto, Lume135min. Aeltharya nome de investidura ritual historicamente confirmado por fonte independente, assinatura tríplice/duas camadas converge RV117 e C767, confirmação atual consensual ainda necessária. Remissão à Câmara de Continuidade e estação de reconhecimento/restituição/desligamento gradual com interrupção em divergência; aparato e estado desconhecidos. Original permanece no arquivo; cópias no dossiê, mapa atualizado. Cavalo amarrado exterior fora de vista. Decidir examinar Câmara de Continuidade e possibilidade de procedimento local, sem presumir suporte, libertação, segurança ou intervenção sem consentimento."
+  "retomada": "Dia181 fim tarde, Câmara de Continuidade, junto à bancada e placa Protocolo de Restituição, Lume100min. Câmara circular e três pilares/suporte observados, funções individuais e estado operacional desconhecidos após duas falhas críticas de inspeção; protocolo escrito compreendido (reconhecimento, estabilização, desligamento gradual, restituição, interrupção preventiva). Nenhum ritual/diagnóstico/ativação ou inserção de lâmina. Investigar por abordagem complementar: fontes técnicas/legendas, circuito de alimentação e isolamento, interrupção, calibração inerte e reconhecimento consensual de Vaelith. Nome ritual histórico Aeltharya, identidade atual ainda não confirmada, corpo físico não garantido. Cavalo exterior amarrado, fora de vista. Não presumir funcionamento, segurança ou consentimento específico."
 }
