@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V704",
-  "cena": 912,
-  "proxima": 913,
+  "checkpoint": "V705",
+  "cena": 913,
+  "proxima": 914,
   "dia": 181,
   "periodo": "Fim tarde",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 128,
       "pe": 35,
       "pe_max": 80,
-      "xp_nivel": 275,
-      "xp_total": 12425,
+      "xp_nivel": 340,
+      "xp_total": 12490,
       "ouro": 16,
       "xp_proximo_nivel": 1600
     },
@@ -1228,7 +1228,8 @@
         "C903: transcrição seletiva anexo RV117 encontrado N-03; designação conhecida Vaelith, nome de origem declarado Aeltharya, função anterior guardiã de um Limiar, lâmina etérica, assinatura não homologada para uso ritual. Ficha técnica três pulsações e duas camadas; identidade fortemente sustentada mas Nome Verdadeiro ritual não confirmado. Originais N-03.",
         "C904: procedência e conservação originais RV117 registradas; transcrição dos campos legíveis e traçado complementada, sem confirmação ritual.",
         "C911 cópia seletiva Livro de Investiduras, Aeltharya nome de investidura ritual, guardiã Primeiro Limiar, assinatura tríplice/duas camadas, remissão Câmara de Continuidade para reconhecimento/restituição/desligamento gradual; original arquivo. Convergência documental RV117 e C767, diagnóstico atual pendente.",
-        "C912 cópia seletiva Protocolo de Restituição: reconhecimento, estabilização auxiliar independente, desligamento gradual, confirmação de autonomia e interrupção por divergência/instabilidade/perda de continuidade. Original placa metálica na bancada. Função dos pilares e estado do aparato não determinados."
+        "C912 cópia seletiva Protocolo de Restituição: reconhecimento, estabilização auxiliar independente, desligamento gradual, confirmação de autonomia e interrupção por divergência/instabilidade/perda de continuidade. Original placa metálica na bancada. Função dos pilares e estado do aparato não determinados.",
+        "C913 instruções complementares dos pilares e plano escrito de restituição local; aferição inerte e retorno pré-desligamento descritos, funcionamento não verificado."
       ],
       "quantidade": 1,
       "equipado": false
@@ -3037,7 +3038,7 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "C912 protocolo de restituição compreendido, quatro fases e interrupção; inspeção técnica inconclusiva. Investigar alimentação, isolamento, calibração e identidade atual consensual antes de ritual."
+      "texto": "C913 funções documentais dos pilares e plano de restituição elaborados. Ensaio inerte, fonte e retorno, identidade atual e consentimento pendentes; possibilidade local condicionada a verificações."
     },
     {
       "nome": "Investigar a CI-01",
@@ -3057,7 +3058,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C912 Câmara de Continuidade visitada, protocolo escrito compreendido; estação não validada, Câmara de Vigília não percorrida."
+      "texto": "C913 Câmara de Continuidade estudada, funções documentais dos pilares conhecidas, aparato não validado; Câmara de Vigília não percorrida."
     },
     {
       "nome": "Lar em Luméria",
@@ -3242,7 +3243,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C912 Câmara de Continuidade percorrida, plataforma/pilares/placa identificados. Aparato não ativado.",
+      "texto": "C913 Câmara de Continuidade, plano de restituição pronto, nenhum ritual iniciado.",
       "atual": true
     }
   ],
@@ -3325,7 +3326,8 @@
     "C909 Testemunho não concede acesso integral; derivação de manutenção identificada, ainda não investigada a fundo.",
     "C910 autorização integrada dos três modos obtida por interface temporária; porta externa aberta, selos monitorados preservados.",
     "C911 Livro de Investiduras localizado, Aeltharya nome ritual histórico corroborado, remissão Câmara de Continuidade.",
-    "C912 Protocolo de Restituição compreendido, aparato ainda não validado; nenhum ritual iniciado."
+    "C912 Protocolo de Restituição compreendido, aparato ainda não validado; nenhum ritual iniciado.",
+    "C913 funções documentais dos pilares e plano de restituição local; fonte e interrupção ainda não verificadas."
   ],
-  "retomada": "Dia181 fim tarde, Câmara de Continuidade, junto à bancada e placa Protocolo de Restituição, Lume100min. Câmara circular e três pilares/suporte observados, funções individuais e estado operacional desconhecidos após duas falhas críticas de inspeção; protocolo escrito compreendido (reconhecimento, estabilização, desligamento gradual, restituição, interrupção preventiva). Nenhum ritual/diagnóstico/ativação ou inserção de lâmina. Investigar por abordagem complementar: fontes técnicas/legendas, circuito de alimentação e isolamento, interrupção, calibração inerte e reconhecimento consensual de Vaelith. Nome ritual histórico Aeltharya, identidade atual ainda não confirmada, corpo físico não garantido. Cavalo exterior amarrado, fora de vista. Não presumir funcionamento, segurança ou consentimento específico."
+  "retomada": "Dia181 fim tarde, Câmara de Continuidade, Lume60min, plano escrito de restituição pronto. Funções documentais pilares e modo de aferição inerte identificados; fonte/isolamento/interrupção não validados (falha crítica de rastreamento). Próxima ação possível: ensaio inerte e verificação de alimentação/retorno, +2 situacional no próximo teste de preparação/calibração seguindo plano, sem Lâmina ou Vaelith expostas; se estável, reconhecimento consensual antes de intervenção. MP110/128 PE35/80, sem gasto autorizado nesta cena. Vaelith quer tentar se seguro, consentimento específico necessário. Não iniciar ritual sem decisão, não presumir autonomia, corpo físico, fonte ou segurança. Cavalo exterior amarrado."
 }
