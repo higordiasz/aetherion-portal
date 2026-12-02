@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V709",
-  "cena": 917,
-  "proxima": 918,
+  "checkpoint": "V710",
+  "cena": 918,
+  "proxima": 919,
   "dia": 181,
   "periodo": "Inicio noite",
   "personagem": {
@@ -3126,7 +3126,7 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C914 autonomia, C916 corpo vivo independente, C917 primeiro abraço e beijo físicos recíprocos; amor reafirmado."
+      "texto": "C914 autonomia, C916 corpo físico independente, C917 primeiro abraço e beijo, C918 intimidade consensual por livre escolha; amor recíproco."
     },
     {
       "nome": "Serenya",
@@ -3341,5 +3341,5 @@
     "C915 referência corporal original Aeltharya encontrada; possibilidade de reconstituição local condicionada à aferição da reserva.",
     "C916 Aeltharya viva e corpórea, livre e independente; restituição corporal concluída."
   ],
-  "retomada": "Dia181 início noite, Câmara de Vigília. Ashborn e Vaelith permanecem juntos após primeiro abraço e beijo físicos recíprocos; Vaelith livre e viva, cabelos ruivos e olhos violetas, cobertura de tecido local, deseja conhecer lar e reencontrar Serenya e Lyra. MP2/128 PE15/80 HP175 XP985/1600. Nenhuma noite completa. Cavalo exterior amarrado fora de vista; pertences recolhidos, luz local. Aguardar decisão do jogador sobre permanecer, vestuário, explorar ou retirar-se. Não presumir viagem, contato com terceiros, casamento, poderes ou novas memórias."
+  "retomada": "Dia181 início noite, Câmara de Vigília. Ashborn e Vaelith juntos após primeiro momento de intimidade física consensual, amor recíproco e autonomia preservados. MP2/128 PE15/80 HP175 XP985/1600. Nenhuma noite completa. Pertences recolhidos, iluminação local, cavalo exterior amarrado fora de vista, vestuário prático de Vaelith pendente. Aguardar decisão do jogador sobre repouso, vestuário, exploração ou retirada; não presumir viagem, casamento ou contato com terceiros."
 }
