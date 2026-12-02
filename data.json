@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V710",
-  "cena": 918,
-  "proxima": 919,
-  "dia": 181,
-  "periodo": "Inicio noite",
+  "checkpoint": "V711",
+  "cena": 919,
+  "proxima": 920,
+  "dia": 185,
+  "periodo": "Fim tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,13 +14,13 @@
     "recursos": {
       "hp": 175,
       "hp_max": 175,
-      "mp": 2,
+      "mp": 128,
       "mp_max": 128,
-      "pe": 15,
+      "pe": 80,
       "pe_max": 80,
       "xp_nivel": 985,
       "xp_total": 13135,
-      "ouro": 16,
+      "ouro": 13,
       "xp_proximo_nivel": 1600
     },
     "atributos": {
@@ -142,7 +142,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 0,
+      "noites": 2,
       "necessarias": 2
     },
     "criticos": {
@@ -901,7 +901,7 @@
       "propriedades": [
         "Duas unidades no checkpoint V229"
       ],
-      "quantidade": 20,
+      "quantidade": 12,
       "equipado": false
     },
     {
@@ -1184,7 +1184,7 @@
       "propriedades": [
         "Três porções compradas C840 por2ouro total."
       ],
-      "quantidade": 7,
+      "quantidade": 3,
       "equipado": false
     },
     {
@@ -2844,10 +2844,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Primeiro Limiar — Câmara de Vigília",
+  "local": "Entrada de Luméria",
   "agua": {
-    "total": 4.2,
-    "tratada": 4.2,
+    "total": 1,
+    "tratada": 1,
     "bruta": 0
   },
   "missoes": [
@@ -3126,7 +3126,7 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C914 autonomia, C916 corpo físico independente, C917 primeiro abraço e beijo, C918 intimidade consensual por livre escolha; amor recíproco."
+      "texto": "C916 corpo físico independente; C919 retorno juntos, chegada a Luméria dia185, amor recíproco. Ainda não reencontrou Serenya, Lyra ou Theron."
     },
     {
       "nome": "Serenya",
@@ -3341,5 +3341,5 @@
     "C915 referência corporal original Aeltharya encontrada; possibilidade de reconstituição local condicionada à aferição da reserva.",
     "C916 Aeltharya viva e corpórea, livre e independente; restituição corporal concluída."
   ],
-  "retomada": "Dia181 início noite, Câmara de Vigília. Ashborn e Vaelith juntos após primeiro momento de intimidade física consensual, amor recíproco e autonomia preservados. MP2/128 PE15/80 HP175 XP985/1600. Nenhuma noite completa. Pertences recolhidos, iluminação local, cavalo exterior amarrado fora de vista, vestuário prático de Vaelith pendente. Aguardar decisão do jogador sobre repouso, vestuário, exploração ou retirada; não presumir viagem, casamento ou contato com terceiros."
+  "retomada": "Dia185 fim tarde, entrada de Luméria, Ashborn e Vaelith corpórea juntos, cavalo pelas rédeas, ainda não entraram no Santuário/casa nem reencontraram Serenya, Lyra ou Theron. HP175/175 MP128/128 PE80/80 XP985/1600 Nv17 ouro13, 12rações,3forragens,1L água tratada,2poções. Vaelith com roupa simples emprestada pela pousadeira de Copa Serena, capa de Ashborn devolvida. Próxima ação decidir aonde ir; não presumir notícias, reencontros ou consumo ulterior."
 }
