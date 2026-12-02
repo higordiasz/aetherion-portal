@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V689",
-  "cena": 897,
-  "proxima": 898,
+  "checkpoint": "V690",
+  "cena": 898,
+  "proxima": 899,
   "dia": 180,
-  "periodo": "Meio dia",
+  "periodo": "Meio tarde",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 119,
       "pe": 80,
       "pe_max": 80,
-      "xp_nivel": 880,
-      "xp_total": 11530,
+      "xp_nivel": 975,
+      "xp_total": 11625,
       "ouro": 18,
       "xp_proximo_nivel": 1500
     },
@@ -901,7 +901,7 @@
       "propriedades": [
         "Duas unidades no checkpoint V229"
       ],
-      "quantidade": 22,
+      "quantidade": 21,
       "equipado": false
     },
     {
@@ -2742,10 +2742,10 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Vila da Copa Serena — Casa dos Registros",
+  "local": "Nhalor — entrada da CI-01",
   "agua": {
-    "total": 5,
-    "tratada": 5,
+    "total": 4.2,
+    "tratada": 4.2,
     "bruta": 0
   },
   "missoes": [
@@ -2945,7 +2945,7 @@
     },
     {
       "nome": "Investigar a CI-01",
-      "texto": "C897: vistoria histórica via de serviço acima Ponte Velha, desvio de drenagem revestido de pedra, passagem entre paredes rochosas, três cortes horizontais. Forte correspondência RI04, sem confirmação física ou localização CI01."
+      "texto": "C898: entrada externa CI01 confirmada pela placa Custódia Documental — CI-01; via de serviço percorrida, porta fechada. Examinar acesso, buscar RV117 se possível, sem presumir conservação."
     },
     {
       "nome": "Matriz Própria de Identificação Vincular",
@@ -3067,7 +3067,7 @@
     {
       "nome": "Vila da Copa Serena",
       "texto": "Dia180 meio-dia, Casa dos Registros; consulta pública relevante concluída, hospedagem anterior encerrada.",
-      "atual": true
+      "atual": false
     },
     {
       "nome": "Nhalor — buscas documentais",
@@ -3123,6 +3123,21 @@
       "nome": "CR-04 · Câmara de Registro",
       "texto": "Exploração concluída; partida no retorno C753.",
       "atual": false
+    },
+    {
+      "nome": "Ponte Velha de Pedra",
+      "texto": "C898 confirmada, caminho ao norte de Copa Serena.",
+      "atual": false
+    },
+    {
+      "nome": "Via de serviço CI-01",
+      "texto": "Drenagem, passagem rochosa e marco três sulcos confirmados.",
+      "atual": false
+    },
+    {
+      "nome": "CI-01",
+      "texto": "Dia180 meio tarde, entrada identificada pela placa externa; porta fechada, sem ingresso.",
+      "atual": true
     }
   ],
   "descobertas": [
@@ -3190,7 +3205,8 @@
     "C894: dossiê de campo de identidade organizado com dados conhecidos; pedido nominal RV117 ainda em análise, sem nome ou identificação nova.",
     "C895: via regional Luméria→Copa Serena efetivamente percorrida em três jornadas montadas, sem incidente percebido; nenhuma localização interna confirmada.",
     "C896: arquivo comunitário Casa dos Registros, Ithran Valeverde, índice de manutenção com via de serviço e pedra de três cortes; ponte como referência local, correspondência RI04 hipotética.",
-    "C897: via de serviço refinada documentalmente e remissão ritual a livro de investiduras, sem localização física ou nome. Via de serviço: folha de vistoria de passagem, do mesmo conjunto, descreve partir da Ponte Velha, acompanhar margem a montante até antigo desvio de drenagem revestido de pedra; deixar o caminho principal pela via que sobe entre duas paredes naturais de rocha, com pedra de três cortes horizontais no acesso. Registro histórico, sem distância, estado moderno ou identificação CI01. Correspondência estrutural forte com RI04, ainda não confirmação presencial."
+    "C897: via de serviço refinada documentalmente e remissão ritual a livro de investiduras, sem localização física ou nome. Via de serviço: folha de vistoria de passagem, do mesmo conjunto, descreve partir da Ponte Velha, acompanhar margem a montante até antigo desvio de drenagem revestido de pedra; deixar o caminho principal pela via que sobe entre duas paredes naturais de rocha, com pedra de três cortes horizontais no acesso. Registro histórico, sem distância, estado moderno ou identificação CI01. Correspondência estrutural forte com RI04, ainda não confirmação presencial.",
+    "C898: rota física da CI01 e inscrição externa confirmadas; sem ingresso ou nome."
   ],
-  "retomada": "Dia180 meio-dia, Casa dos Registros, consulta pública relevante concluída; cavalo no pátio sob vista, sem hospedagem ativa. Decidir reconhecimento independente da Ponte Velha/via de serviço ou outra ação. Livro de investiduras é pista nominal distinta, paradeiro desconhecido."
+  "retomada": "Dia180 meio da tarde, diante da entrada externa identificada da CI-01, cavalo junto pelas rédeas. Porta fechada e encaixe metálico visível; decidir exame do acesso, perímetro ou outro passo. Nenhuma exploração interna realizada."
 }
