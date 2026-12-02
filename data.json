@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checkpoint": "V685",
-  "cena": 893,
-  "proxima": 894,
-  "dia": 176,
+  "checkpoint": "V686",
+  "cena": 894,
+  "proxima": 895,
+  "dia": 177,
   "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
@@ -16,11 +16,11 @@
       "hp_max": 170,
       "mp": 119,
       "mp_max": 119,
-      "pe": 10,
+      "pe": 80,
       "pe_max": 80,
       "xp_nivel": 760,
       "xp_total": 11410,
-      "ouro": 172,
+      "ouro": 20,
       "xp_proximo_nivel": 1500
     },
     "atributos": {
@@ -142,7 +142,7 @@
       }
     ],
     "recuperacao": {
-      "noites": 1,
+      "noites": 2,
       "necessarias": 2
     },
     "criticos": {
@@ -855,7 +855,7 @@
       "propriedades": [
         "C568 dois recipientes com ~2,5L total, parte água anterior e ~1,9L de nascente fervida/resfriada."
       ],
-      "quantidade": 2,
+      "quantidade": 4,
       "equipado": false
     },
     {
@@ -901,7 +901,7 @@
       "propriedades": [
         "Duas unidades no checkpoint V229"
       ],
-      "quantidade": 15,
+      "quantidade": 25,
       "equipado": false
     },
     {
@@ -1184,7 +1184,49 @@
       "propriedades": [
         "Três porções compradas C840 por2ouro total."
       ],
-      "quantidade": 5,
+      "quantidade": 10,
+      "equipado": false
+    },
+    {
+      "id": "pocao-vida",
+      "nome": "Poção de Vida",
+      "categoria": "consumivel",
+      "descricao": "Poção capaz de curar ferimentos.",
+      "restricoes": [
+        "Uma unidade consumida por uso"
+      ],
+      "propriedades": [
+        "+15 HP por unidade"
+      ],
+      "quantidade": 2,
+      "equipado": false
+    },
+    {
+      "id": "kit-acampamento-c894",
+      "nome": "Conjunto de acampamento",
+      "categoria": "equipamento",
+      "descricao": "Lona simples, manta de viagem, corda comum de10m, pederneira e panela pequena; conjunto transportado na montaria.",
+      "restricoes": [
+        "Sem bônus mecânico ou propriedade arcana não demonstrada."
+      ],
+      "propriedades": [
+        "Equipamento comum para abrigo improvisado, calor, preparo de alimento e tarefas de campo."
+      ],
+      "quantidade": 1,
+      "equipado": false
+    },
+    {
+      "id": "dossie-identidade-vaelith-c894",
+      "nome": "Dossiê de Campo — Identidade de Vaelith",
+      "categoria": "documento",
+      "descricao": "Dossiê de campo — Identidade de Vaelith, cópias pessoais seletivas do RV117, relação de anexos, controle de remessas, CR04/ET02, extratos RCA117 e C17, RI04 folha12, LV11 e esboço C881, Prancha I (três pulsações e duas camadas), princípios já conhecidos de Sete Chaves e Pactos Antigos, perguntas e páginas livres. Não constitui acesso a campos protegidos, original, nova descoberta ou artefato funcional.",
+      "restricoes": [
+        "Sem bônus mecânico ou propriedade arcana não demonstrada."
+      ],
+      "propriedades": [
+        "Cópias de trabalho de documentos próprios e sínteses seletivas permitidas; material de escrita, folhas livres, tinta e proteção simples contra umidade."
+      ],
+      "quantidade": 1,
       "equipado": false
     }
   ],
@@ -2702,8 +2744,8 @@
   "inventario_custodia": [],
   "local": "Luméria — Casa das Violetas",
   "agua": {
-    "total": 2.5,
-    "tratada": 2.5,
+    "total": 5,
+    "tratada": 5,
     "bruta": 0
   },
   "missoes": [
@@ -2899,7 +2941,7 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "Nome verdadeiro desconhecido; pedido de consulta nominal RV117 encaminhado C893, sem autorização. Sem intervenção no vínculo."
+      "texto": "Dossiê de campo preparado C894; nome desconhecido, pedido nominal RV117 ainda em análise. CI01 e Primeiro Limiar são linhas de busca independentes. Nenhuma intervenção."
     },
     {
       "nome": "Investigar a CI-01",
@@ -2983,7 +3025,7 @@
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "Coproprietária Casa das Violetas; C882 dois dias de descanso juntos, primeira estadia de Lyra e café dos três manhã116. Intenção de viagem futura e de deixar moedas em casa, sem transferência ou data de partida. C883: caminhou de mãos dadas com Ashborn e Lyra ao Santuário, retomou deveres."
+      "texto": "C894: coproprietária Casa das Violetas; recebeu130ouro de Ashborn em reserva doméstica sob seus cuidados, autorizada a utilizar conforme necessidades próprias e da casa/família. Nenhuma despesa dessa reserva ainda. Ashborn leva20ouro. Despedida/partida pendente manhã177."
     },
     {
       "nome": "Lyra",
@@ -3019,7 +3061,7 @@
     },
     {
       "nome": "Luméria",
-      "texto": "Dia176 manhã, Casa das Violetas,60/60 dias concluídos, expedição ainda não iniciada.",
+      "texto": "Manhã177 Casa das Violetas, expedição preparada; partida ainda não iniciada.",
       "atual": true
     },
     {
@@ -3144,7 +3186,8 @@
     "C891: Passo, EconomiaIV, CadênciaIII, AfinidadeI, Tempestade e Veredito validados. Édito e Presas experimentais. Mina: setor instável isolado, placa guardada.",
     "C892: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos e Âncora validados. Restauração Vital, Réquiem e Sifão II pendentes. Bancada reduzida inerte Projeto II, comparações passivas dos artefatos; sem identificação de Vaelith.",
     "C893: Restauração Vital I e Réquiem da Lâmina I validadas; Sifão II circuito inerte, assimilação pessoal pendente.",
-    "C893: pedido específico de consulta nominal RV117 encaminhado; sem nome, posição moderna ou acesso confirmado."
+    "C893: pedido específico de consulta nominal RV117 encaminhado; sem nome, posição moderna ou acesso confirmado.",
+    "C894: dossiê de campo de identidade organizado com dados conhecidos; pedido nominal RV117 ainda em análise, sem nome ou identificação nova."
   ],
-  "retomada": "Time skip de 60 dias concluído. Decidir expedição, preparativos financeiros e eventual ensaio pessoal controlado do Sifão II; não partir automaticamente."
+  "retomada": "Manhã177 na Casa das Violetas; expedição preparada, despedida/partida para Copa Serena ainda não executada. Leva20ouro,25rações,10forragens suplementares,5L água tratada,2poções de vida, kit e dossiê. Reserva doméstica130ouro com Serenya autorizada a usar; não somar ao ouro portátil."
 }
