@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V706",
-  "cena": 914,
-  "proxima": 915,
+  "checkpoint": "V707",
+  "cena": 915,
+  "proxima": 916,
   "dia": 181,
   "periodo": "Inicio noite",
   "personagem": {
@@ -18,8 +18,8 @@
       "mp_max": 128,
       "pe": 15,
       "pe_max": 80,
-      "xp_nivel": 690,
-      "xp_total": 12840,
+      "xp_nivel": 765,
+      "xp_total": 12915,
       "ouro": 16,
       "xp_proximo_nivel": 1600
     },
@@ -1230,7 +1230,8 @@
         "C911 cópia seletiva Livro de Investiduras, Aeltharya nome de investidura ritual, guardiã Primeiro Limiar, assinatura tríplice/duas camadas, remissão Câmara de Continuidade para reconhecimento/restituição/desligamento gradual; original arquivo. Convergência documental RV117 e C767, diagnóstico atual pendente.",
         "C912 cópia seletiva Protocolo de Restituição: reconhecimento, estabilização auxiliar independente, desligamento gradual, confirmação de autonomia e interrupção por divergência/instabilidade/perda de continuidade. Original placa metálica na bancada. Função dos pilares e estado do aparato não determinados.",
         "C913 instruções complementares dos pilares e plano escrito de restituição local; aferição inerte e retorno pré-desligamento descritos, funcionamento não verificado.",
-        "C914 protocolo executado e resultados anotados: identidade ritual Aeltharya e assinatura atual confirmadas, autonomia restituída após cessar campo auxiliar, sem perda de continuidade detectada."
+        "C914 protocolo executado e resultados anotados: identidade ritual Aeltharya e assinatura atual confirmadas, autonomia restituída após cessar campo auxiliar, sem perda de continuidade detectada.",
+        "C915 instruções e referência de reconstituição corporal original de Aeltharya anotadas, reserva própria indicada, estimativa condicionada12MP; originais permanecem na Câmara de Vigília."
       ],
       "quantidade": 1,
       "equipado": false
@@ -2841,7 +2842,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Primeiro Limiar — Câmara de Continuidade",
+  "local": "Primeiro Limiar — Câmara de Vigília",
   "agua": {
     "total": 4.2,
     "tratada": 4.2,
@@ -3060,7 +3061,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C914 ritual de restituição realizado com sucesso na Câmara de Continuidade, Vaelith livre. Câmara de Vigília não explorada."
+      "texto": "C915 Câmara de Vigília explorada; plataforma de reconstituição corporal e referência Aeltharya identificadas."
     },
     {
       "nome": "Lar em Luméria",
@@ -3113,6 +3114,10 @@
     {
       "nome": "Time skip — 60 dias de aprimoramento",
       "texto": "C892 50/60 dias, manhã166, nível16 2 pontos livres. Novos: Édito, Presas, Ruptura, Instinto, Pulso, Aurora, Olhos, Âncora. Restauração Vital, Réquiem e Sifão II pendentes. Bancada inerte Projeto II; nenhum nome confirmado. Restam10 dias, não partir."
+    },
+    {
+      "nome": "Restituição corporal de Vaelith",
+      "texto": "C915 referência corporal original localizada. Reserva local indicada, estimativa12MP pessoais condicionada à aferição e consentimento. Nenhum ritual iniciado."
     }
   ],
   "relacoes": [
@@ -3245,7 +3250,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C914 restituição concluída na Câmara de Continuidade, Lume5min.",
+      "texto": "C915 Câmara de Vigília, plataforma de reconstituição corporal, Lume expirado, luz ambiente.",
       "atual": true
     }
   ],
@@ -3330,7 +3335,8 @@
     "C911 Livro de Investiduras localizado, Aeltharya nome ritual histórico corroborado, remissão Câmara de Continuidade.",
     "C912 Protocolo de Restituição compreendido, aparato ainda não validado; nenhum ritual iniciado.",
     "C913 funções documentais dos pilares e plano de restituição local; fonte e interrupção ainda não verificadas.",
-    "C914 missão Libertar Vaelith concluída: Aeltharya livre e espiritualmente autônoma, ainda espectral."
+    "C914 missão Libertar Vaelith concluída: Aeltharya livre e espiritualmente autônoma, ainda espectral.",
+    "C915 referência corporal original Aeltharya encontrada; possibilidade de reconstituição local condicionada à aferição da reserva."
   ],
-  "retomada": "Dia181 início noite, Câmara de Continuidade. Vaelith/Aeltharya LIVRE, identidade e assinatura confirmadas, autonomia espiritual demonstrada após cessar campo e desvincular espada; ainda espectral, sem corpo físico ou visibilidade a terceiros confirmados. Lâmina íntegra repousa no receptáculo, instrumentos/documentos na bancada, recolher se escolhido. MP14/128 PE15/80 HP175 XP690/1600, Lume5min. Sem ativar Coração, Estilhaço ou Sifão. Cavalo amarrado exterior fora de vista, nenhuma noite completa. Momento livre de interação com Vaelith, verificar pertences/retirada quando jogador escolher. Não presumir corpo físico, telepatia antiga, novo vínculo, efeito sobre selos não monitorados ou recuperação de memórias antigas."
+  "retomada": "Dia181 início noite, Câmara de Vigília, diante da plataforma RECONSTITUIÇÃO DA FORMA ORIGINAL e referência corporal Aeltharya. Vaelith livre, espectral, acompanha espontaneamente fora da estação. Manual documenta reconstituição de corpo vivo independente, reserva etérica local indicada acima da marca mínima mas não testada sob carga. Estimativa condicionada12MP pessoais (2 aferição,4 configuração,6 condução/estabilização); 14MP e15PE disponíveis. Se jogador decidir, validar reserva/isolamento/retorno, confirmar consentimento e executar se condições seguras; nenhuma ativação nesta cena. Alternativamente descansar e recuperar mana. Lume expirado, iluminação ambiente dos cristais, pertences recolhidos, cavalo exterior amarrado fora de vista. Não presumir corpo físico ou fonte pura antes de êxito."
 }
