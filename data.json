@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V705",
-  "cena": 913,
-  "proxima": 914,
+  "checkpoint": "V706",
+  "cena": 914,
+  "proxima": 915,
   "dia": 181,
-  "periodo": "Fim tarde",
+  "periodo": "Inicio noite",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -14,12 +14,12 @@
     "recursos": {
       "hp": 175,
       "hp_max": 175,
-      "mp": 110,
+      "mp": 14,
       "mp_max": 128,
-      "pe": 35,
+      "pe": 15,
       "pe_max": 80,
-      "xp_nivel": 340,
-      "xp_total": 12490,
+      "xp_nivel": 690,
+      "xp_total": 12840,
       "ouro": 16,
       "xp_proximo_nivel": 1600
     },
@@ -818,14 +818,14 @@
       "id": "lamina-do-vazio",
       "nome": "Lâmina do Vazio",
       "categoria": "arma_artefato",
-      "descricao": "Espada que ancora o espírito de Vaelith.",
+      "descricao": "Espada de composição etérica, antigo suporte do espírito Vaelith. C914 libertação de Vaelith realizada, a espada não mais a ancora.",
       "restricoes": [
-        "Não supor libertação física de Vaelith"
+        "Não presumir novo vínculo, presença de Vaelith na espada ou comunicação por ela. Propriedades adicionais exigem evidência."
       ],
       "propriedades": [
         "+9 de dano físico",
         "Pode atingir incorpóreos",
-        "Vaelith está vinculada à arma"
+        "C914 desligamento espiritual de Vaelith concluído sem dano observável à espada; propriedades mecânicas intrínsecas anteriores não alteradas por decisão, não testadas novamente nesta cena."
       ],
       "quantidade": 1,
       "equipado": true,
@@ -1229,7 +1229,8 @@
         "C904: procedência e conservação originais RV117 registradas; transcrição dos campos legíveis e traçado complementada, sem confirmação ritual.",
         "C911 cópia seletiva Livro de Investiduras, Aeltharya nome de investidura ritual, guardiã Primeiro Limiar, assinatura tríplice/duas camadas, remissão Câmara de Continuidade para reconhecimento/restituição/desligamento gradual; original arquivo. Convergência documental RV117 e C767, diagnóstico atual pendente.",
         "C912 cópia seletiva Protocolo de Restituição: reconhecimento, estabilização auxiliar independente, desligamento gradual, confirmação de autonomia e interrupção por divergência/instabilidade/perda de continuidade. Original placa metálica na bancada. Função dos pilares e estado do aparato não determinados.",
-        "C913 instruções complementares dos pilares e plano escrito de restituição local; aferição inerte e retorno pré-desligamento descritos, funcionamento não verificado."
+        "C913 instruções complementares dos pilares e plano escrito de restituição local; aferição inerte e retorno pré-desligamento descritos, funcionamento não verificado.",
+        "C914 protocolo executado e resultados anotados: identidade ritual Aeltharya e assinatura atual confirmadas, autonomia restituída após cessar campo auxiliar, sem perda de continuidade detectada."
       ],
       "quantidade": 1,
       "equipado": false
@@ -1301,11 +1302,12 @@
       "categoria": "artefato",
       "descricao": "Pequeno prisma translúcido incolor em suporte de bronze, com inscrições graduadas de referência e comparação, encontrado dentro de caixa forrada.",
       "restricoes": [
-        "Não é fonte de mana comprovada; não usar Sifão, alimentar, conectar matriz ou ler Vaelith sem ensaio e autorização. Valor não avaliado."
+        "Não é fonte de mana comprovada; não usar Sifão ou extrapolar aplicação independente a vínculos sem ensaio. Valor não avaliado."
       ],
       "propriedades": [
         "Inscrições de referência e comparação de fluxos em três eixos; sem fluxo ativo perceptível em exame externo.",
-        "Geometria e indicações de uso compatíveis com instrumento passivo de aferição; função efetiva não validada."
+        "Geometria e indicações de uso compatíveis com instrumento passivo de aferição; função efetiva não validada.",
+        "C914 aferição comparativa passiva funcional na estação do Primeiro Limiar com referência inerte, sem uso como fonte de mana."
       ],
       "quantidade": 1,
       "equipado": false,
@@ -3038,7 +3040,7 @@
   "objetivos": [
     {
       "nome": "Libertação segura de Vaelith",
-      "texto": "C913 funções documentais dos pilares e plano de restituição elaborados. Ensaio inerte, fonte e retorno, identidade atual e consentimento pendentes; possibilidade local condicionada a verificações."
+      "texto": "CONCLUÍDA C914 — identidade Aeltharya confirmada, vínculo com Lâmina desfeito, autonomia espiritual restituída após cessar campo auxiliar. Ainda espectral; corpo físico é questão distinta."
     },
     {
       "nome": "Investigar a CI-01",
@@ -3058,7 +3060,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C913 Câmara de Continuidade estudada, funções documentais dos pilares conhecidas, aparato não validado; Câmara de Vigília não percorrida."
+      "texto": "C914 ritual de restituição realizado com sucesso na Câmara de Continuidade, Vaelith livre. Câmara de Vigília não explorada."
     },
     {
       "nome": "Lar em Luméria",
@@ -3116,8 +3118,8 @@
   "relacoes": [
     {
       "nome": "Vaelith",
-      "tipo": "Companheira espiritual",
-      "texto": "Amor recíproco. Vinculada à Lâmina do Vazio; manifestação física independente ainda não alcançada."
+      "tipo": "Companheira espiritual livre",
+      "texto": "C914 Aeltharya confirmada, autonomia restituída, livre da Lâmina do Vazio; amor recíproco preservado, ainda espectral."
     },
     {
       "nome": "Serenya",
@@ -3243,7 +3245,7 @@
     },
     {
       "nome": "Templo do Primeiro Limiar",
-      "texto": "C913 Câmara de Continuidade, plano de restituição pronto, nenhum ritual iniciado.",
+      "texto": "C914 restituição concluída na Câmara de Continuidade, Lume5min.",
       "atual": true
     }
   ],
@@ -3327,7 +3329,8 @@
     "C910 autorização integrada dos três modos obtida por interface temporária; porta externa aberta, selos monitorados preservados.",
     "C911 Livro de Investiduras localizado, Aeltharya nome ritual histórico corroborado, remissão Câmara de Continuidade.",
     "C912 Protocolo de Restituição compreendido, aparato ainda não validado; nenhum ritual iniciado.",
-    "C913 funções documentais dos pilares e plano de restituição local; fonte e interrupção ainda não verificadas."
+    "C913 funções documentais dos pilares e plano de restituição local; fonte e interrupção ainda não verificadas.",
+    "C914 missão Libertar Vaelith concluída: Aeltharya livre e espiritualmente autônoma, ainda espectral."
   ],
-  "retomada": "Dia181 fim tarde, Câmara de Continuidade, Lume60min, plano escrito de restituição pronto. Funções documentais pilares e modo de aferição inerte identificados; fonte/isolamento/interrupção não validados (falha crítica de rastreamento). Próxima ação possível: ensaio inerte e verificação de alimentação/retorno, +2 situacional no próximo teste de preparação/calibração seguindo plano, sem Lâmina ou Vaelith expostas; se estável, reconhecimento consensual antes de intervenção. MP110/128 PE35/80, sem gasto autorizado nesta cena. Vaelith quer tentar se seguro, consentimento específico necessário. Não iniciar ritual sem decisão, não presumir autonomia, corpo físico, fonte ou segurança. Cavalo exterior amarrado."
+  "retomada": "Dia181 início noite, Câmara de Continuidade. Vaelith/Aeltharya LIVRE, identidade e assinatura confirmadas, autonomia espiritual demonstrada após cessar campo e desvincular espada; ainda espectral, sem corpo físico ou visibilidade a terceiros confirmados. Lâmina íntegra repousa no receptáculo, instrumentos/documentos na bancada, recolher se escolhido. MP14/128 PE15/80 HP175 XP690/1600, Lume5min. Sem ativar Coração, Estilhaço ou Sifão. Cavalo amarrado exterior fora de vista, nenhuma noite completa. Momento livre de interação com Vaelith, verificar pertences/retirada quando jogador escolher. Não presumir corpo físico, telepatia antiga, novo vínculo, efeito sobre selos não monitorados ou recuperação de memórias antigas."
 }
