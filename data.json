@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V718",
-  "cena": 926,
-  "proxima": 927,
-  "dia": 185,
-  "periodo": "Noite",
+  "checkpoint": "V719",
+  "cena": 927,
+  "proxima": 928,
+  "dia": 186,
+  "periodo": "Manha",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -2844,7 +2844,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Luméria — Casa das Violetas",
+  "local": "Santuário de Luméria — Arquivos",
   "agua": {
     "total": 1,
     "tratada": 1,
@@ -3126,12 +3126,12 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C926 convivência acolhedora no lar, confiança e amor reafirmados; adormeceu junto a Ashborn e Serenya."
+      "texto": "C927 primeiro amanhecer e café dos três em casa; escolheu acompanhar Ashborn aos Arquivos, deseja aprender história/geografia e explorar futuramente capacidades próprias, sem nova magia."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C926 carinho e confiança reafirmados na convivência dos três; adormeceu junto a Ashborn e Vaelith."
+      "texto": "C927 café dos três e caminhada ao Santuário, ofereceu apresentar atividades a Vaelith; segue afazeres habituais."
     },
     {
       "nome": "Lyra",
@@ -3343,5 +3343,5 @@
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
     "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 noite, Casa das Violetas. Ashborn, Serenya e Vaelith adormeceram juntos após uma noite de convívio e carinho. Lyra e Theron no Santuário. Sono iniciado, manhã ainda não alcançada. HP175 MP128 PE80 XP985/1600 ouro9; reserva130ouro. Aguardar próxima decisão."
+  "retomada": "Dia186 manhã, área de consulta dos Arquivos do Santuário de Luméria. Ashborn e Vaelith juntos, ela deseja consultar história e geografia e futuramente explorar capacidades mágicas próprias, sem poderes ou estudo novo validado. Serenya em afazeres no Santuário; Lyra/Theron seguem rotina previamente combinada, não reencontrados nesta manhã. Café e descanso completo noite185 concluídos, sem gasto pessoal ou doméstico novo, recursos máximos. Escolher assunto de estudo de Ashborn e, se necessário, consultar bibliotecário sobre acesso. Nenhum livro específico ou acesso restrito confirmado. HP175 MP128 PE80 XP985/1600 ouro9, reserva130ouro. Última noite185, próximos marcos189 regional e200 estratégico."
 }
