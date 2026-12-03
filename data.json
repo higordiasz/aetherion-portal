@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V719",
-  "cena": 927,
-  "proxima": 928,
+  "checkpoint": "V720",
+  "cena": 928,
+  "proxima": 929,
   "dia": 186,
-  "periodo": "Manha",
+  "periodo": "Meio dia",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -18,8 +18,8 @@
       "mp_max": 128,
       "pe": 80,
       "pe_max": 80,
-      "xp_nivel": 985,
-      "xp_total": 13135,
+      "xp_nivel": 1035,
+      "xp_total": 13185,
       "ouro": 9,
       "xp_proximo_nivel": 1600
     },
@@ -3126,7 +3126,7 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C927 primeiro amanhecer e café dos três em casa; escolheu acompanhar Ashborn aos Arquivos, deseja aprender história/geografia e explorar futuramente capacidades próprias, sem nova magia."
+      "texto": "C928 estudou história, geografia e economia com Ashborn; deseja conhecer outras regiões junto dele, sem destino escolhido."
     },
     {
       "nome": "Serenya",
@@ -3341,7 +3341,9 @@
     "C915 referência corporal original Aeltharya encontrada; possibilidade de reconstituição local condicionada à aferição da reserva.",
     "C916 Aeltharya viva e corpórea, livre e independente; restituição corporal concluída.",
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
-    "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
+    "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto.",
+    "C928: Planícies dos Sete Ventos e Pouso das Três Luas, Cordilheira dos Cinzeiros e Baluarte da Rocha Cantante, Planalto de Korva, Costa de Miravel e Porto da Neblina Larga — referências documentais, nenhuma rota moderna confirmada.",
+    "C928: pesquisa econômica, casa confortável junto lago180–420ouro, terreno70–180ouro, valores referenciais; categorias de criaturas e lendas sem localização verificada."
   ],
-  "retomada": "Dia186 manhã, área de consulta dos Arquivos do Santuário de Luméria. Ashborn e Vaelith juntos, ela deseja consultar história e geografia e futuramente explorar capacidades mágicas próprias, sem poderes ou estudo novo validado. Serenya em afazeres no Santuário; Lyra/Theron seguem rotina previamente combinada, não reencontrados nesta manhã. Café e descanso completo noite185 concluídos, sem gasto pessoal ou doméstico novo, recursos máximos. Escolher assunto de estudo de Ashborn e, se necessário, consultar bibliotecário sobre acesso. Nenhum livro específico ou acesso restrito confirmado. HP175 MP128 PE80 XP985/1600 ouro9, reserva130ouro. Última noite185, próximos marcos189 regional e200 estratégico."
+  "retomada": "Dia186 meio-dia, Arquivos do Santuário. Ashborn e Vaelith concluíram manhã de leitura pública, novas referências documentais às Planícies dos Sete Ventos/Pouso das Três Luas, Cordilheira dos Cinzeiros/Baluarte da Rocha Cantante, Planalto de Korva e Costa de Miravel/Porto da Neblina Larga. Economia referencial e categorias de criaturas estudadas, sem localização lendária confirmada ou rotas seguras. Vaelith deseja conhecer o mundo com Ashborn. Possível próxima etapa: procurar informações de viajantes, comerciantes ou Associação sobre rotas, oportunidades e logística, sem escolher destino ou aceitar contrato automaticamente. HP175 MP128 PE80 XP1035/1600 ouro9; reserva130 separada. Nenhuma noite186 completa."
 }
