@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V712",
-  "cena": 920,
-  "proxima": 921,
+  "checkpoint": "V713",
+  "cena": 921,
+  "proxima": 922,
   "dia": 185,
   "periodo": "Fim tarde",
   "personagem": {
@@ -3126,12 +3126,12 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C916 corpo físico restaurado; C920 roupa própria de viagem comprada por4ouro, primeiro reencontro corpóreo com Serenya no jardim."
+      "texto": "C916 corpo vivo independente; C921 abraço e beijo recíprocos com Ashborn, primeiro contato amistoso com Serenya, confirma nome Aeltharya e prefere Vaelith."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C920 reencontro no jardim interno, reconheceu Vaelith corpórea e está emocionada; diálogo em aberto."
+      "texto": "C921 reencontro afetuoso com Ashborn, abraço e beijo recíprocos, conhece relato geral e nome Aeltharya por Vaelith; propôs conversa sobre convivência futura, ainda sem acordo."
     },
     {
       "nome": "Lyra",
@@ -3343,5 +3343,5 @@
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
     "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 fim tarde, jardim interno do Santuário de Luméria. Ashborn e Vaelith de mãos dadas encontram Serenya; ela reconhece a voz de Vaelith e pergunta se ele conseguiu. Vaelith confirma ser ela, corpórea, Serenya emocionada; ainda sem abraço/beijo/revelação detalhada ou resposta de Ashborn. Vaelith veste conjunto novo próprio (túnica clara, calças escuras, botas, cinto, capa verde-escura) comprado por4ouro; roupa emprestada guardada para devolução futura. Cavalos no Santuário. HP175 MP128 PE80 XP985/1600, ouro9, 12rações,3forragens,1L água tratada,2poções. Nenhuma noite185 completa. Aguardar resposta do jogador."
+  "retomada": "Dia185 fim tarde, jardim interno do Santuário, Ashborn, Serenya e Vaelith sentados perto da antiga árvore após abraço, beijos recíprocos e relato geral da expedição. Serenya conhece nome Aeltharya por confirmação da própria Vaelith, autonomia e corpo vivo independente, sem fórmula técnica. Serenya pergunta como será daqui para frente e propõe conversar juntos sobre a casa; resposta de Ashborn pendente, Vaelith aguarda. Sem mudança formal de relação, moradia ou compromisso. HP175 MP128 PE80 XP985/1600 ouro9. Cavalos estabulados; nenhuma noite185 completa."
 }
