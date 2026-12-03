@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkpoint": "V716",
-  "cena": 924,
-  "proxima": 925,
+  "checkpoint": "V717",
+  "cena": 925,
+  "proxima": 926,
   "dia": 185,
-  "periodo": "Fim tarde",
+  "periodo": "Noite",
   "personagem": {
     "nome": "Ashborn",
     "classe": "Espadachim Arcano",
@@ -3067,7 +3067,7 @@
     },
     {
       "nome": "Lar em Luméria",
-      "texto": "Casa das Violetas em copropriedade Ashborn/Serenya, reserva130ouro separada. C924 primeira chegada de Vaelith corpórea, acolhida; reunião dos cinco para jantar, ainda não preparado. Sonho compartilhado de casa junto ao lago, biblioteca, varanda e jardim; sem nova aquisição ou definição de quartos."
+      "texto": "Casa das Violetas em copropriedade Ashborn/Serenya, reserva130ouro separada. C925 primeiro jantar dos cinco, Vaelith acolhida; Lyra e Theron retornaram ao Santuário. Trio adulto no quarto principal, sem arranjo definitivo. Sonho compartilhado de casa junto ao lago; nenhuma nova aquisição."
     },
     {
       "nome": "Ruptura Infernal",
@@ -3126,22 +3126,22 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C916 corpo independente; C922 aceitou convite de convivência; C924 primeira entrada corpórea na Casa das Violetas, deseja aprender cozinha com Serenya."
+      "texto": "C925 primeiro jantar familiar, aprendeu preparo cotidiano com Serenya; aceitou companhia no quarto principal com Ashborn e Serenya, carinho voluntário."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C924 concluiu tarefas, acolheu Vaelith e os convidados em casa, propõe preparar jantar juntos."
+      "texto": "C925 preparou jantar com Vaelith, convivência amistosa; aceitou companhia dos dois no quarto principal, amor por Ashborn reafirmado."
     },
     {
       "nome": "Lyra",
       "tipo": "Irmã adotiva",
-      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C924 chegou para jantar em família e ofereceu mostrar quarto a Vaelith; estudos amanhã manhã preservados."
+      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C925 primeiro jantar dos cinco, mostrou estudos, retornou com Theron; estudos amanhã preservados."
     },
     {
       "nome": "Theron",
       "tipo": "Mentor",
-      "texto": "C924 aceitou convite de jantar e chegou à Casa das Violetas, expressou orgulho pela conquista de Ashborn."
+      "texto": "C925 jantar familiar, brindou à liberdade de Vaelith e aconselhou equilíbrio; acompanhou Lyra de volta ao Santuário."
     },
     {
       "nome": "Aldren",
@@ -3343,5 +3343,5 @@
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
     "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 fim tarde, sala da Casa das Violetas, Ashborn, Serenya, Vaelith, Lyra e Theron reunidos para jantar. Theron aceitou convite, Serenya concluiu tarefas e abriu casa; primeira entrada de Vaelith corpórea. Lyra ofereceu mostrar seu quarto, Vaelith aceitou, ainda na sala. Serenya propôs conferir mantimentos e preparar jantar juntos, Vaelith quer ajudar e aprender; nenhuma comida preparada/consumida, compra, gasto ou pernoite ainda. Aguardar decisão Ashborn. HP175 MP128 PE80 XP985/1600 ouro9; reserva130ouro separada, cavalos no Santuário, noite185 não completa."
+  "retomada": "Dia185 noite, quarto principal da Casa das Violetas. Após primeiro jantar dos cinco, Theron acompanhou Lyra de volta ao Santuário; estudos amanhã pela manhã combinados. Ashborn, Serenya e Vaelith estão juntos e acordados no quarto, carinho recíproco e convivência voluntária. Jantar doméstico consumido, sem custo de ouro ou estoque de viagem, cozinha organizada. Não presumir atividade sexual, romance entre Serenya e Vaelith, sono, amanhecer, quarto definitivo ou novo compromisso. HP175 MP128 PE80 XP985/1600 ouro9, reserva130ouro. Última noite completa184; marco estratégico185 ainda não atingido. Aguardar decisão Ashborn."
 }
