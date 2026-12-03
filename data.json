@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V717",
-  "cena": 925,
-  "proxima": 926,
+  "checkpoint": "V718",
+  "cena": 926,
+  "proxima": 927,
   "dia": 185,
   "periodo": "Noite",
   "personagem": {
@@ -3126,12 +3126,12 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C925 primeiro jantar familiar, aprendeu preparo cotidiano com Serenya; aceitou companhia no quarto principal com Ashborn e Serenya, carinho voluntário."
+      "texto": "C926 convivência acolhedora no lar, confiança e amor reafirmados; adormeceu junto a Ashborn e Serenya."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C925 preparou jantar com Vaelith, convivência amistosa; aceitou companhia dos dois no quarto principal, amor por Ashborn reafirmado."
+      "texto": "C926 carinho e confiança reafirmados na convivência dos três; adormeceu junto a Ashborn e Vaelith."
     },
     {
       "nome": "Lyra",
@@ -3343,5 +3343,5 @@
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
     "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 noite, quarto principal da Casa das Violetas. Após primeiro jantar dos cinco, Theron acompanhou Lyra de volta ao Santuário; estudos amanhã pela manhã combinados. Ashborn, Serenya e Vaelith estão juntos e acordados no quarto, carinho recíproco e convivência voluntária. Jantar doméstico consumido, sem custo de ouro ou estoque de viagem, cozinha organizada. Não presumir atividade sexual, romance entre Serenya e Vaelith, sono, amanhecer, quarto definitivo ou novo compromisso. HP175 MP128 PE80 XP985/1600 ouro9, reserva130ouro. Última noite completa184; marco estratégico185 ainda não atingido. Aguardar decisão Ashborn."
+  "retomada": "Dia185 noite, Casa das Violetas. Ashborn, Serenya e Vaelith adormeceram juntos após uma noite de convívio e carinho. Lyra e Theron no Santuário. Sono iniciado, manhã ainda não alcançada. HP175 MP128 PE80 XP985/1600 ouro9; reserva130ouro. Aguardar próxima decisão."
 }
