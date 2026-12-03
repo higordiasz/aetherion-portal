@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V714",
-  "cena": 922,
-  "proxima": 923,
+  "checkpoint": "V715",
+  "cena": 923,
+  "proxima": 924,
   "dia": 185,
   "periodo": "Fim tarde",
   "personagem": {
@@ -2844,7 +2844,7 @@
     }
   ],
   "inventario_custodia": [],
-  "local": "Santuário de Luméria — jardim interno",
+  "local": "Santuário de Luméria — mesa de estudo",
   "agua": {
     "total": 1,
     "tratada": 1,
@@ -3126,22 +3126,22 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C916 corpo vivo independente; C922 reafirma sonho de casa junto ao lago com Ashborn, aceita convite de Serenya para ficar na Casa das Violetas."
+      "texto": "C916 corpo vivo independente; C922 reafirma sonho de casa junto ao lago com Ashborn, aceita convite de Serenya para ficar na Casa das Violetas. C923 reencontra Lyra e Theron, abraço amistoso com Lyra."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C922 acolhe Vaelith na Casa das Violetas, convivência gradual, propõe jantar dos três após tarefas. Romance com Ashborn preservado."
+      "texto": "C922 acolhe Vaelith na Casa das Violetas, convivência gradual, propõe jantar dos três após tarefas. Romance com Ashborn preservado. C923 jantar aceito e convite de Lyra acordado, reencontro após tarefas."
     },
     {
       "nome": "Lyra",
       "tipo": "Irmã adotiva",
-      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C882 primeira estadia voluntária no quarto reservado noite115, café manhã116; estudos e horários habituais preservados. Sem mudança definitiva. Lume comum independente10min uma vez, variante avançada não dominada. C883: voltou ao Santuário de mãos dadas com irmão e Serenya, convidada a refeições e visitas mais frequentes; retomou estudos com Theron."
+      "texto": "Irmã adotiva,13 anos, vínculo exclusivamente fraternal. C923 reencontro, conhece Vaelith corpórea, aceitou jantar dos quatro na Casa das Violetas; Theron concorda, estudos amanhã manhã preservados."
     },
     {
       "nome": "Theron",
       "tipo": "Mentor",
-      "texto": "Mentor de Ashborn e Lyra. C882 combinou com Lyra manutenção dos horários e estudos durante primeira estadia na Casa das Violetas. C883: acolheu Lyra nos estudos e concordou com visitas frequentes sem abandonar exercícios."
+      "texto": "C923 ouviu relato geral da libertação e restituição, parabenizou ambos; autorizou Lyra a jantar com irmão, estudos amanhã preservados."
     },
     {
       "nome": "Aldren",
@@ -3343,5 +3343,5 @@
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
     "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 fim tarde, jardim interno do Santuário, Ashborn, Serenya e Vaelith juntos perto da antiga árvore. Os três desejam futuro com casa perto de lago, biblioteca, varanda e jardim; Serenya convidou Vaelith a ficar na Casa das Violetas e ela aceitou livremente, convivência gradual. Ainda não foram à casa nem definiram quartos, propriedade ou compromissos formais. Serenya precisa guardar ervas e avisar fim das tarefas; propôs jantar dos três em casa hoje, aguarda resposta de Ashborn. Lyra/Theron ainda não reencontrados. HP175 MP128 PE80 XP985/1600 ouro9. Nenhuma noite185 completa."
+  "retomada": "Dia185 fim tarde, Santuário de Luméria, mesa de estudo nas galerias. Ashborn, Vaelith, Lyra e Theron reunidos; Serenya guardando ervas e avisando fim das tarefas, combinou reencontrá-los. Lyra e Theron receberam relato geral sobre Primeiro Limiar e autonomia corpórea de Vaelith, ambos felizes; Lyra abraçou irmão e Vaelith, aceita jantar na Casa das Violetas hoje, Theron concorda desde que preserve estudos amanhã manhã. Jantar dos quatro aceito, sem saída, refeição, pernoite ou convite a Theron. Aguardar próxima decisão de Ashborn. HP175 MP128 PE80 XP985/1600 ouro9; nenhuma noite185 completa."
 }
