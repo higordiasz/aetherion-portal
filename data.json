@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "V713",
-  "cena": 921,
-  "proxima": 922,
+  "checkpoint": "V714",
+  "cena": 922,
+  "proxima": 923,
   "dia": 185,
   "periodo": "Fim tarde",
   "personagem": {
@@ -3067,7 +3067,7 @@
     },
     {
       "nome": "Lar em Luméria",
-      "texto": "C882 primeira estadia voluntária de Lyra; quarto reservado, sem mudança definitiva. C894 reserva doméstica de 130 ouro sob cuidados de Serenya, separada do saldo pessoal; nenhum gasto confirmado. C920 reencontro no Santuário, convivência ainda por combinar."
+      "texto": "Casa das Violetas em copropriedade Ashborn/Serenya, reserva130ouro separada. C922 Serenya convidou Vaelith a ficar, aceito; convivência gradual, jantar proposto, sem chegada ou pernoite ainda. Sonho de futuro lar junto a lago, biblioteca, varanda e jardim compartilhado; nenhuma nova aquisição."
     },
     {
       "nome": "Ruptura Infernal",
@@ -3126,12 +3126,12 @@
     {
       "nome": "Vaelith",
       "tipo": "Companheira livre e corpórea",
-      "texto": "C916 corpo vivo independente; C921 abraço e beijo recíprocos com Ashborn, primeiro contato amistoso com Serenya, confirma nome Aeltharya e prefere Vaelith."
+      "texto": "C916 corpo vivo independente; C922 reafirma sonho de casa junto ao lago com Ashborn, aceita convite de Serenya para ficar na Casa das Violetas."
     },
     {
       "nome": "Serenya",
       "tipo": "Relacionamento amoroso",
-      "texto": "C921 reencontro afetuoso com Ashborn, abraço e beijo recíprocos, conhece relato geral e nome Aeltharya por Vaelith; propôs conversa sobre convivência futura, ainda sem acordo."
+      "texto": "C922 acolhe Vaelith na Casa das Violetas, convivência gradual, propõe jantar dos três após tarefas. Romance com Ashborn preservado."
     },
     {
       "nome": "Lyra",
@@ -3343,5 +3343,5 @@
     "C919 retorno seguro a Luméria, dia185, Vaelith corpórea e autônoma.",
     "C920 Serenya reconhece Vaelith fisicamente no jardim interno do Santuário; diálogo em aberto."
   ],
-  "retomada": "Dia185 fim tarde, jardim interno do Santuário, Ashborn, Serenya e Vaelith sentados perto da antiga árvore após abraço, beijos recíprocos e relato geral da expedição. Serenya conhece nome Aeltharya por confirmação da própria Vaelith, autonomia e corpo vivo independente, sem fórmula técnica. Serenya pergunta como será daqui para frente e propõe conversar juntos sobre a casa; resposta de Ashborn pendente, Vaelith aguarda. Sem mudança formal de relação, moradia ou compromisso. HP175 MP128 PE80 XP985/1600 ouro9. Cavalos estabulados; nenhuma noite185 completa."
+  "retomada": "Dia185 fim tarde, jardim interno do Santuário, Ashborn, Serenya e Vaelith juntos perto da antiga árvore. Os três desejam futuro com casa perto de lago, biblioteca, varanda e jardim; Serenya convidou Vaelith a ficar na Casa das Violetas e ela aceitou livremente, convivência gradual. Ainda não foram à casa nem definiram quartos, propriedade ou compromissos formais. Serenya precisa guardar ervas e avisar fim das tarefas; propôs jantar dos três em casa hoje, aguarda resposta de Ashborn. Lyra/Theron ainda não reencontrados. HP175 MP128 PE80 XP985/1600 ouro9. Nenhuma noite185 completa."
 }
